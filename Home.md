@@ -9,6 +9,6 @@
 * Driving & Flying
 * Diving & Boating
 * Territories & Building Bases
-* Mod-specific Hints/Spoilers
+* Mod-specific Crafting/Hints/Spoilers
 * FACTION DETAILS _(not included in book)_
 * CLAN DETAILS _(not included in book)_
