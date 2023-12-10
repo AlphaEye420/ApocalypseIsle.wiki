@@ -5,10 +5,10 @@
 * Also in that book, you will find the lore that goes with the server AI, written by ChatGPT.
 ### WIKI TOPICS:
 * [Quests](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Quests)
-* Keycards
-* Driving & Flying
-* Diving & Boating
-* Territories & Building Bases
-* Mod-specific Crafting/Hints/Spoilers
-* FACTION DETAILS _(not included in book)_
-* CLAN DETAILS _(not included in book)_
+* [Keycards](https://github.com/AlphaEye420/ApocalypseIsle/wiki)
+* [Driving & Flying](https://github.com/AlphaEye420/ApocalypseIsle/wiki)
+* [Diving & Boating](https://github.com/AlphaEye420/ApocalypseIsle/wiki)
+* [Territories & Building Bases](https://github.com/AlphaEye420/ApocalypseIsle/wiki)
+* [Mod-specific Crafting/Hints/Spoilers](https://github.com/AlphaEye420/ApocalypseIsle/wiki)
+* [FACTION DETAILS](https://github.com/AlphaEye420/ApocalypseIsle/wiki) _(not included in book)_
+* [CLAN DETAILS](https://github.com/AlphaEye420/ApocalypseIsle/wiki) _(not included in book)_
