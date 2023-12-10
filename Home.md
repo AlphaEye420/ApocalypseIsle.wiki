@@ -3,7 +3,7 @@
 * You can find general information in the server book [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
 * Also in that book, you will find the lore that goes with the server AI, written by ChatGPT.
 ### WIKI TOPICS:
-* Quests
+* [Quests](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Quests)
 * Keycards
 * Driving & Flying
 * Diving & Boating
