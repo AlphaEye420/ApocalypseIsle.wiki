@@ -1,0 +1,13 @@
+## Welcome to the Apocalypse Isle wiki!
+* This wiki contains details about specific things a player can do on the server
+* You can find general information in the server book [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
+* Also in that book, you will find the lore that goes with the server AI, written by ChatGPT.
+### WIKI TOPICS:
+* Quests
+* Keycards
+* Driving & Flying
+* Diving & Boating
+* Territories & Building Bases
+* Mod-specific Hints/Spoilers
+* FACTION DETAILS _(not included in book)_
+* CLAN DETAILS _(not included in book)_
