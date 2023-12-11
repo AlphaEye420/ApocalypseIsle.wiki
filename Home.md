@@ -12,3 +12,5 @@
 * [Mod-specific Crafting/Hints/Spoilers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod-Specific-Hints)
 * [Quests](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Quests)
 * [Territories & Building Bases](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
+
+_This wiki is planned to be finished in early 2024_
