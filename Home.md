@@ -13,4 +13,4 @@
 * [Quests](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Quests)
 * [Territories & Building Bases](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
 
-_This wiki is planned to be finished in early 2024_
+_This wiki is planned to be finished in mid-2024_
