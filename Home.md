@@ -11,7 +11,7 @@
 * [AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details)
 * [Territories & Building Bases](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
 * [Vehicle Information](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion)
-* [Boats and Diving](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
+* [Diving & Boats](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
 * [Keycards](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Keycards)
 * [Server Event Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-Info)
 * Apocalypse Isle Lore!
