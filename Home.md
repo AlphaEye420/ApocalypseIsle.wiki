@@ -23,5 +23,5 @@ _This wiki is planned to be finished in mid-2024_
 
 ### [**DEER ISLE WEB-MAP**](https://dayz.ginfo.gg/deerIsle)
 
-### [_**Server Status & Mods on DZSA**_](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
+### [_**DZSA: Server Status & Mods**_](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
 
