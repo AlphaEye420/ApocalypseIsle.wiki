@@ -33,3 +33,5 @@ Also in the book, there is very detailed lore that goes with the server's AI set
 * Alpha & Beta Testing done by Ace Ironsight & Alpha Eye
 * CHEERS to all the mod developers that made the mods we use!!  _Especially to the dayz expansion team, and to John McLane for Deer Isle map!_
 * The main menu music was written by Steve Oxen and is called 'Behind You', permission granted royalty free for non-monetized use
+
+![AprilBook](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/a6c233fb-89a1-4e16-8bae-6b7c4185af36)
