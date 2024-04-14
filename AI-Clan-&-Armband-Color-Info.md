@@ -1,5 +1,3 @@
-[Wiki Home Page](https://github.com/AlphaEye420/ApocalypseIsle/wiki)
-
 # CLAN ARMBAND COLOR KEY & AI INFORMATION
 NOTE: ARMBAND COLORS correlate with server marker and keycard colors. 
 ### Clans verses Faction ??
