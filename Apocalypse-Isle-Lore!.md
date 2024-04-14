@@ -22,3 +22,5 @@ As the years went by, the people of Deer Isle faced many challenges, including e
 # APPENDIX: Rise of the Snake Clan
 # APPENDIX: Escalation: Deer-Wolf War Heats Up
 # APPENDIX: Deceit at Duskar Hill
+
+_All lore written by ChatGPT; edited by AlphaEye & AceIronsight_
