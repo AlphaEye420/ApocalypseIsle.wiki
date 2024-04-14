@@ -11,6 +11,6 @@
 # CLAN LORE: The Starks Clan
 # CLAN LORE: The Dark Knights
 # CLAN LORE :The Apocalypse Clan
-# APPENDIX: The Rise of the Snake Clan
+# APPENDIX: Rise of the Snake Clan
 # APPENDIX: Escalation: The Deer-Wolf War Heats Up
 # APPENDIX: Deceit at Duskar Hill
