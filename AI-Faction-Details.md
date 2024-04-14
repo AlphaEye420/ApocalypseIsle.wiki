@@ -1,3 +1,1 @@
-Placeholder
-
-[HOME](https://github.com/AlphaEye420/ApocalypseIsle/wiki)
+[Wiki Home Page](https://github.com/AlphaEye420/ApocalypseIsle/wiki)
