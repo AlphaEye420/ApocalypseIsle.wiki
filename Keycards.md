@@ -11,4 +11,4 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * Don't start the workbench until you have all the (9) supplies to build.
 * Combine the SOLDER KIT + HELPINGHAND KIT + WORKBENCH KIT to make the hologram.
 * Then add wooden planks, metal plates, metal wire, laptop, card-reader, and bolts and build the workbench with a hammer
-* **Using Workbench** To use the bench, open the left hand drawers.  Then, add the battery, solder, flux, and chip.  When you have everything installed, put the inactive card in your hand and look at the card reader for a prompt to activate (adds one use). YouTube has great video how-to's for 'DNA Keycards'
+* **Using Workbench**: To use the bench, open the left hand drawers.  Then, add the battery, solder, flux, and chip.  When you have everything installed, put the inactive card in your hand and look at the card reader for a prompt to activate (adds one use). YouTube has great video how-to's for 'DNA Keycards'
