@@ -24,5 +24,3 @@
 
 ### [_**DZSA: Server Status & Mods**_](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
 
-_This wiki is planned to be finished in mid-2024_
-
