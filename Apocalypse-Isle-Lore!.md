@@ -137,7 +137,7 @@ Featured in the server event: "The Rise of the Snake Clan" - see appendix below
 # APPENDIX: Escalation: Deer-Wolf War Heats Up
 [Audio Book Version](https://youtu.be/PAp-FrNIa24?si=dHuoks2F9iLnaOIn)
 
-**Chapter: Leak of Betrayal**
+### **Chapter: Leak of Betrayal**
 
 The moon hung low in the ink-black sky, casting an eerie glow over the desolate landscape that bore witness to the clandestine machinations of war. Deep within the heart of the ancient forest, a meeting unfolded between the enigmatic Dark Knights and an emissary of the Wolf Clan. Shadowed beneath the twisted canopy of ancient trees, the air thick with tension, the clandestine figures exchanged whispers that could reshape the course of the ongoing conflict. A chilling wind rustled through the leaves, carrying the scent of impending betrayal.
 
