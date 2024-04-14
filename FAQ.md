@@ -28,7 +28,7 @@ Non-Player Characters (NPC's) do not shoot or aim; press 'F' to interact; Trader
 ## What is the reputation score?
 The lower right hand corner of the HUD, and in the 'B' book under player status at the top, you can find your reputation.  THIS PERTAINS TO YOUR FACTION if you have one ~ Factions use reputation to increase the difficulty and rewards for completing successive quests.  You can only take the LORE QUESTS for your current faction if you have a high enough reputation, if you don't you will not even see an available quest.  They will just appear when you reach the reputation level 
 
-## What reputation levels are important?
+## What rep levels are important?
 Not all factions change levels at the same reputation, but generally: 100, 250, 500, 1000, 2500, 5000 are the possible levels new Lore Quests will emerge ~ 5k is max reputation and may earn a salary depending on your faction 
 
 ## Why do quests?  _SALARY!_
