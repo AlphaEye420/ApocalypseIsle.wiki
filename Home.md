@@ -6,7 +6,7 @@
 ### WIKI TOPICS:
 * [AI Clan & Armband Color Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info)
 * [AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details)
-* [Diving & Boating](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
+* [Diving & Boating]()
 * [Driving & Flying](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Drivers-&-Pilots)
 * [Keycards](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Keycards)
 * [Mod-specific Crafting/Hints/Spoilers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod-Specific-Hints)
