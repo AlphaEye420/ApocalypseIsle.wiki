@@ -5,7 +5,7 @@ Factions are how AI (and players should they join a faction) interact with each 
 **_FACTIONS LISTED BY LEVEL OF DIFFICULTY FOR PLAYER IN IT:_** 
 1. Civilians
 2. Guards
-3. Washashores
+3. Washashores (NEW PLAYERS START HERE)
 4. Shamans
 5. East/West
 6. Mercenaries
