@@ -13,7 +13,7 @@
 * [Keycards](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Keycards)
 * Mod-specific Crafting/Hints/Spoilers
 * Quests
-* Territories & Building Bases
+* [Territories & Building Bases](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
 * [Server Event Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-Info)
 
 _This wiki is planned to be finished in mid-2024_
