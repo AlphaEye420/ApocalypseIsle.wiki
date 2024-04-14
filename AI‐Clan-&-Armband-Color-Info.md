@@ -28,7 +28,7 @@ HOSTILE - Diverse Loadouts - Explosives Specialization - RARE - Guards ALL of Ar
 ### SKULL & BONES
 HOSTILE - Diverse Loadouts - Rifle Arms Specialization - Starks Castle Guards - Also Roams Map Hunting Targets
 ### SKULL & CUTLERY
-HOSTILE - Ghillie Loadouts - Sniper Specialization - Animal-Zombie-Friendly - Woods dwellers, hunting targets from long range
+HOSTILE - Ghillies - Sniper Specialization - Animal-Zombie-Friendly - Woods dwellers, hunting targets from long range
 ### SNAKE
 HOSTILE - Diverse Loadouts - Bolt Rifle and Machine Gun Specialization - Plentiful on Apocalypse Island
 ### CRUSADER-CLOAK
