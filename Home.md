@@ -3,6 +3,7 @@
 * **Navigate using the right-hand panel or topic list below**
 * You can find this information in the server book [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
 * Also in the book, there is very detailed lore that goes with the server's AI setup, written by AlphaEye using ChatGPT
+![Youtube logo](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/1e946786-7164-45c4-8a12-62cfb3c7a2d0)
 ### WIKI TOPICS
 * [Server RULES](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
 * [Gameplay Features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features)
