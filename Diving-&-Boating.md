@@ -1,5 +1,5 @@
 ### BOATS
-* Boats are found at docks and in coves of water, all over the map.
+* Boats are found at docks and in coves of water, all over the map, you cannot buy them.
 * Use them like you use a car, sit using prompt, and make sure you have all of the needed resources to run the engine.
 * The 'Z' Key toggles your anchor rope if you have one. This may be the reason you can't move forward!
 
