@@ -22,7 +22,7 @@
 
 ### [_**DZSA: Server Status & Mods**_](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
 
-### LORE!
+### Apocalypse Isle Lore!
 Also in the book, there is very detailed lore that goes with the server's AI setup, written by AlphaEye using ChatGPT
 
 ~ [Click for a DayZ Audiobook complete with this original lore
