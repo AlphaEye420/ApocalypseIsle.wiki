@@ -1,5 +1,5 @@
 ## When are server restarts?
-SERVER RESTARTS every 3hrs at Midnight US Central Time
+SERVER RESTARTS every 3hrs synced to Midnight US Central Time
 ## How does currency work?
 * SILVER NUGGET = 1
 * SILVER BAR = 10
