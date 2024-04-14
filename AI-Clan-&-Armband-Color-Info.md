@@ -1,6 +1,6 @@
 NOTE: ARMBAND COLORS correlate with server marker and keycard colors. 
 ### Clans verses Faction ??
-* Multiple clans can belong to a single faction, but a single clan cannot belong to multiple factions.
+* Multiple clans can belong to a single faction, and a single clan can belong to multiple factions depending on their solidarity within the clan.
 * Players join factions using clans.  
 * Visit the matching server markers to find Pink Armband NPC, who may have a quest for you to join the faction (if "Joinable" in pic).  It may require a reputation minimum.  Each faction is joinable in some way through the clans.
 
