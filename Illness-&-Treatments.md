@@ -33,4 +33,4 @@ Can happen when taking damage from heavy melee attacks to the arms, high caliber
 * **Tetracycline** - Used as an antibiotic to treat most diseases
 * **Epinephrine** - Used to reset your shock level. Best used when close to or already falling unconscious
 * **Morphine** - Used when you have low health to negate some of the negatives effects for a brief time
-* **Helpful Hint**: Do not waste your medication ...taking multiple pills of the same type at the same time does not work, it is recommended that you wait until the previous pill icon has gone before using another. You can however utilize different types of pills at the same time to treat respective diseases
+* *Helpful Hint*: Do not waste your medication ...taking multiple pills of the same type at the same time does not work, it is recommended that you wait until the previous pill icon has gone before using another. You can however utilize different types of pills at the same time to treat respective diseases
