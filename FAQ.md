@@ -11,7 +11,7 @@ Exchanges are found at Eli's ammo shop in Newhaven and Portland, or see Rolf in 
 
 ## Are all AI threatening?
 No! [Click Here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info) to learn more details but in general:
-* AI belong to factions, which determine their reaction to another player or AI due to their faction
+* AI belong to [factions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details), which determine their reaction to another player or AI due to their faction
 * **100's of AI** - Aggressiveness varying from very hostile to completely peaceful & useful
 * **STEALTH** - Careful, a few AI types can sneak & shoot silenced weapons
 * **AI HEAR!** ~ Each AI NPC has its own way of dealing with the sounds it hears, and it may or may not hunt it down
