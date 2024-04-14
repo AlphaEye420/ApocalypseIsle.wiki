@@ -25,7 +25,7 @@ No! [Click Here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Ar
 * **Server Markers** - Clans of AI have bases that MAY contain a concentration of the clans-people, also find the pink armband NPC to join factions through a clan
 
 ## What is the diff: AI and NPC?
-Non-Player Characters (NPC's) do not shoot or aim; press 'F' to interact; Traders (~50 in map) and Quests Givers in the Pink Armbands (~30 in map) are NPC's.  Artificial Intelligent characters (ranging benevolent to very hostile) are mostly armed and will kill or be killed if threatened. There are 100's of AI of varying intelligence designs, so beware at all times out there.
+Non-Player Characters (NPC's) do not shoot or aim; press 'F' to interact; Traders and Quests Givers in the Pink Armbands are NPC's.  Artificial Intelligent characters (ranging benevolent to very hostile) are mostly armed and will kill or be killed if threatened. There are 100's of AI of varying intelligence designs, so beware at all times out there.
 
 
 ## What is the reputation score?
