@@ -18,7 +18,7 @@ Armbands show an AI character's intent in game.   With no armband, there's no te
 ### PINK
 INVINCIBLE - Diverse Loadouts - Press F to interact with them, and the quest dialog box will appear - Found at some but not all Clan Bases and Civilian Refuge Locations - Significantly change how the different clan members will interact with you as you change factions.  Quests also allow you to gear up, pad your gold stash, or immerse yourself in the lore of the land - Press 'O' for the Quest Log and '/' to toggle the Quest HUD
 ### ZENITH STAR
-DEFENSIVE GUARDS- Shotgun & Handgun Specializations - Mostly Guarding Civilians - Rarely Roams Map
+DEFENSIVE GUARDS - Shotgun & Handgun Specializations - Mostly Guarding Civilians - Rarely Roams Map
 ### GREEN
 DEFENSIVE - MVS EDRL Loadout - Specialized AR15 Squads - At War w/ the Wolf Clan, Roams Map Hunting Them
 ### BLUE WOLF
