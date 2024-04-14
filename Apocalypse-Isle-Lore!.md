@@ -250,4 +250,4 @@ And so, they remained vigilant, their defenses fortified against any who would d
 
 In the end, the Hawk Clan's actions would not only bring suffering and death to countless innocents but would also sow the seeds of their own downfall. For in their blind pursuit of power, they had underestimated the resilience and determination of those they sought to oppress. And as the islanders rose up in defiance, united in their struggle against the darkness that threatened to engulf them, the Hawk Clan and the Dark Knight Clan would learn that true strength lies not in tyranny and oppression, but in unity, compassion, and the indomitable human spirit to overcome adversity.
 
-_All lore written by ChatGPT; edited by AlphaEye & AceIronsight_
+_All lore written by ChatGPT; edited by AlphaEye & Ace Ironsight_
