@@ -1,6 +1,6 @@
-### When are server restarts?
+## When are server restarts?
 SERVER RESTARTS every 3hrs at Midnight US Central Time
-### How does currency work?
+## How does currency work?
 * SILVER NUGGET = 1
 * SILVER BAR = 10
 * GOLD NUGGET = 100
