@@ -10,3 +10,28 @@ Cover vehicles with camonets (use only the dark camo net that says 'camonet') or
 Base Building Plus Cement Mixers are not marked on the map for camping reasons.  The exact locations are never shared, however, here are the FIVE (5) areas to look:  Westbrook, Swanville, Stonington Industrial, Threepwood, Deep Water Industrial
 ## CODELOCKS
 Dark colored icon with light colored GUI is EXPANSION code locks for doors you create with sticks and rope.  Light colored icon with RED colored GUI is Codelock mod for BBP doors and tents.  [Click Here for details on using codelocks](https://youtu.be/rdjFNHbVztg)
+
+## HOW TO MAKE A TERRITORY
+
+Collect: 
+* 2 ropes / 3 sticks / 1 metal wire / 60 nails
+* shovel / hammer / ax or hatchet / sledgehammer _(an additional pickaxe helps)_
+* 10 Logs _(get logs by cutting down trees with ax or hatchet)_
+* 32 Stones _(get large stones using pickaxe or sledgehammer on ground rock)_
+
+1.  Craft and Place kit _(craft kit with 3 sticks and a rope)_
+2.  Build: 1 log w/ Sledgehammer 
+3.  Build: 6 logs + 32 stones w/ Shovel 
+4.  Build: 3 logs + wire + rope + 60 nails w/ Hammer
+5.  SCROLL PROMPT TO "CREATE TERRITORY"!!! Then hold 'F'
+6.  Pick your FREE flag then select 'Create Territory'
+7.  Name Territory and confirm when ready
+8.  Hold 'F' to "Raise Flag" until it stops 
+
+Done 
+NOTE that on our Apocalypse Isle Server:
+* Nobody else can build within 100m of your flag
+* Invite friends to spawn there using B book when they ARE IN YOUR TERRITORY with you
+* A territory is not needed for building, though it can greatly reduce item despawning
+* Check to see if you need to raise your flag periodically
+* Very lenient 45d grace period to re-raise flag - if missed all territory items despawn
