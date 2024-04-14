@@ -5,7 +5,7 @@
 * INVINCIBLE = ALL traders and MOST quest NPC's (the invincible do not attack);  
 * PEACEFUL = will not attack unless personally attacked;  
 * DEFENSIVE = attacks any perceived threat as in gun pointed, or sword brandished;  
-* HOSTILE = attack on sight
+* HOSTILE = attacks on sight & investigates sounds for enemy presence
 ## ARMBAND COLOR
 The armbands help show an AI character's intent in game.   NOTE: With no armband, there's no telling what the AI will do, much like a real player.  NOTE: ARMBAND COLORS WILL CORRELATE WITH BASES MAP COLORS
 ### PINK
