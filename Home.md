@@ -14,5 +14,6 @@
 * Mod-specific Crafting/Hints/Spoilers
 * Quests
 * Territories & Building Bases
+* [Server Event Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-Info)
 
 _This wiki is planned to be finished in mid-2024_
