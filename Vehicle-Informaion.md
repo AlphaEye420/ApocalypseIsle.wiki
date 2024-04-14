@@ -1,3 +1,4 @@
+Cars, trucks, motorcycles, atvs, and more are available to loot throughout the map, and you can sell them but you cannot buy them.  Look around places where you see broken down cars, and also you can find vehicles on farms and houses at the ends of dead end roads.
 ## VIRTUAL GARAGE
 You can store up to 2 vehicles in the Virtual Garage.  Access is found by pressing 'F' when looking at a city limits sign on the edge of towns.
 ## CAMONETS ARE YOUR FRIEND
