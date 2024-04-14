@@ -1,9 +1,9 @@
-## WELCOME to the APOCALYPSE ISLE WIKI!
+# WELCOME to the APOCALYPSE ISLE WIKI!
 * This wiki contains details about specific things a player can do on the server
 * **Navigate using the right-hand panel or topic list below**
 * You can find this information in the server book [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
 * Also in the book, there is very detailed lore that goes with the server's AI setup, written by AlphaEye using ChatGPT
-### WIKI TOPICS:
+## WIKI TOPICS:
 * [Server RULES](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
 * [Gameplay Features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features)
 * [Server Markers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers)
