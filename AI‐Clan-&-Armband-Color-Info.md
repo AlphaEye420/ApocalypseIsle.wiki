@@ -14,13 +14,13 @@ The armbands help show an AI character's intent in game.   NOTE: With no armband
 ### BLUE WOLF
 ### RED
 ### YELLOW
-### BLACK (armband)
-### BLACK-CLOAK
+### BLACK
 ### RSTA TARGET
 ### SKULL & BONES
 ### SKULL & CUTLERY
 ### SNAKE
 ### CRUSADER-CLOAK
-### WHITE-CLOAK
 ### HOSPITALER-CLOAK
+### WHITE-CLOAK
+### BLACK-CLOAK
 ### AI with NO ARMBAND
