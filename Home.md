@@ -5,6 +5,7 @@
 * Also in that book, you will find the lore that goes with the server AI, written by ChatGPT.
 ### WIKI TOPICS:
 * [Server RULES](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
+* [Gameplay Features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features)
 * [Server Markers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers)
 * [AI Clan & Armband Color Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info)
 * [AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details)
