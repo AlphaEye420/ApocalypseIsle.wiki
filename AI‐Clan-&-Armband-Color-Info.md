@@ -8,13 +8,13 @@ NOTE: ARMBAND COLORS correlate with server marker and keycard colors.
 * Visit the matching server markers to find Pink Armband NPC, who may have a quest for you to join the faction (if "Joinable" in pic).  It may require a reputation minimum.  Each faction is joinable in some way through the clans.
 
 ![](https://media.discordapp.net/attachments/1125331117059358740/1192875264724713472/image.png?ex=662bdda9&is=661968a9&hm=1a0ef388137546405683a5ef7aaf0971838638001c1002a8b9c08e878bd82b5f&=&format=webp&quality=lossless&width=1185&height=702)
+## ARMBAND COLOR
+Armbands show an AI character's intent in game.   With no armband, there's no telling what the AI will do, much like a real player.  _Real Players do not need to do anything with the armbands, unless they want._
 ### LEGEND for AGGRESSIVENESS
 * INVINCIBLE = ALL traders and MOST quest NPC's (the invincible do not attack EVER);  NOT RECRUITABLE
 * PEACEFUL = will not attack unless personally attacked;  RECRUITABLE
 * DEFENSIVE = attacks any perceived threat as in gun pointed, or sword brandished;  RECRUITABLE
 * HOSTILE = attacks on sight & investigates sounds for enemy presence; HARD TO RECRUIT or NOT RECRUITABLE
-## ARMBAND COLOR
-Armbands show an AI character's intent in game.   With no armband, there's no telling what the AI will do, much like a real player.  _Real Players do not need to do anything with the armbands, unless they want._
 ### PINK
 INVINCIBLE - Diverse Loadouts - Press F to interact with them, and the quest dialog box will appear - Found at some but not all Clan Bases and Civilian Refuge Locations - Significantly change how the different clan members will interact with you as you change factions.  Quests also allow you to gear up, pad your gold stash, or immerse yourself in the lore of the land - Press 'O' for the Quest Log and '/' to toggle the Quest HUD
 ### ZENITH STAR
