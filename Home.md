@@ -17,6 +17,7 @@
 * Apocalypse Isle Lore!
 * Quests
 * Mod-specific Crafting/Hints/Spoilers
+
 _This wiki is planned to be finished in mid-2024_
 ### [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
 
