@@ -14,5 +14,6 @@ No! [Click Here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Ar
 
 * **100's of AI** - Aggressiveness varying from very hostile to completely peaceful & useful
 * **STEALTH** - Careful, a few AI types can sneak & shoot silenced weapons
+* **AI HEAR!** ~ Each AI NPC has its own way of dealing with the sounds it hears, and it may or may not hunt it down
 * **Fog Of War** - A few AI have NVGs allowing them to hunt targets at night, otherwise they have a hard time seeing in the dark - Fog and Rain gives AI a line of sight penalty, making them hunt targets less - NOTE: Buildings do not block you well enough to evade AI, however, you can use rocks and landscape based obsticles to evade or ambush them
 * **Server Markers** - Clans of AI have bases that MAY contain a concentration of the clans-people, also find the pink armband NPC to join factions through a clan
