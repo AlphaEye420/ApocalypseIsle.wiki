@@ -1,3 +1,2 @@
-Placeholder
-
-[HOME](https://github.com/AlphaEye420/ApocalypseIsle/wiki)
+### When are server restarts?
+SERVER RESTARTS every 3hrs at Midnight US Central Time
