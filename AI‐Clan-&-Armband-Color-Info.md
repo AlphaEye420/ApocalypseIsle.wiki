@@ -3,7 +3,7 @@
 # CLAN ARMBAND COLOR KEY & AI INFORMATION
 NOTE: ARMBAND COLORS correlate with server marker and keycard colors. 
 ### LEGEND for AGGRESSIVENESS
-* INVINCIBLE = ALL traders and MOST quest NPC's (the invincible do not attack);  
+* INVINCIBLE = ALL traders and MOST quest NPC's (the invincible do not attack EVER);  
 * PEACEFUL = will not attack unless personally attacked;  
 * DEFENSIVE = attacks any perceived threat as in gun pointed, or sword brandished;  
 * HOSTILE = attacks on sight & investigates sounds for enemy presence
