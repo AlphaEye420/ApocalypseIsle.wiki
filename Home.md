@@ -1,6 +1,6 @@
 
-![SQUARE4](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/b856e8a9-4e8e-4b89-aeff-e5e4e8e20219)
-# WELCOME to the APOCALYPSE ISLE WIKI!
+
+# WELCOME to the APOCALYPSE ISLE WIKI! ![SQUARE4](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/b856e8a9-4e8e-4b89-aeff-e5e4e8e20219)
 * This wiki contains details about specific things a player can do on the server
 * **Navigate using the right-hand panel or topic list below**
 * You can find this information in the server book [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
