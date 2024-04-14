@@ -1,4 +1,3 @@
-# CLAN ARMBAND COLOR KEY & AI INFORMATION
 NOTE: ARMBAND COLORS correlate with server marker and keycard colors. 
 ### Clans verses Faction ??
 * Multiple clans can belong to a single faction, but a single clan cannot belong to multiple factions.
