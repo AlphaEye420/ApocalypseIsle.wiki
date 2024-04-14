@@ -12,7 +12,7 @@ Exchanges are found at Eli's ammo shop in Newhaven and Portland, or see Rolf in 
 ## Are all AI all threatening?
 No! [Click Here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info) to learn more details but in general:
 
-* **100's of AI** - Aggressiveness varying from passive (only attacks if nearby) to hostile at range, to completely peaceful & useful
+* **100's of AI** - Aggressiveness varying from passive (only attacks if nearby) to hostile, to completely peaceful & useful
 * **STEALTH** - Careful, a few AI types can sneak & shoot silenced weapons
 * **Fog Of War** - A few AI have NVGs allowing them to hunt targets at night, otherwise they have a hard time seeing in the dark - Fog and Rain gives AI a line of sight penalty, making them hunt targets less - NOTE: Buildings do not block you well enough to evade AI, however, you can use rocks and landscape based obsticles to evade or ambush them
 * **Server Markers** - Clans of AI have bases that MAY contain a concentration of the clans-people, also find the pink armband NPC to join factions through a clan
