@@ -135,6 +135,7 @@ Many of the locals refer to this clan as 'The Snake Clan'.
 Featured in the server event: "The Rise of the Snake Clan" - see appendix below
 # APPENDIX: Rise of the Snake Clan
 # APPENDIX: Escalation: Deer-Wolf War Heats Up
+[Audio Book Version](https://youtu.be/PAp-FrNIa24?si=dHuoks2F9iLnaOIn)
 # APPENDIX: Deceit at Duskar Hill
 
 _All lore written by ChatGPT; edited by AlphaEye & AceIronsight_
