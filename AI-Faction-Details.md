@@ -3,13 +3,13 @@
 Factions are how AI (and players should they join a faction) interact with each other, generally speaking, the rules of engagement is set by faction.  The clans are another level of organization below 'faction' meaning multiple clans can be part of one faction, or multiple factions per one clan.  There are two factions that only the AI can be, that is Boss (badass one-offs) & Infected (citizens w/ Kuru), totaling 10 factions on the server.
 
 ### FACTIONS LISTED BY LEVEL OF DIFFICULTY FOR PLAYER IN IT:
-1. Civilians
+1. Civilians - _EASY!_
 2. Guards
 3. Washashores _(NEW PLAYERS START HERE)_
 4. Shamans
 5. East/West
 6. Mercenaries
-7. Raiders
+7. Raiders - _HARDCORE_
 ### FACTION VS FACTION RULES OF ENGAGEMENT
 ![](https://media.discordapp.net/attachments/1125325851521728534/1192875550079983787/image.png?ex=662bdded&is=661968ed&hm=c636c1d05b09502efb697f9118c7da119b0a929c3dac5e5d8cbc889332ced75a&=&format=webp&quality=lossless)
 ### PLAYER FACTION
