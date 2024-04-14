@@ -13,7 +13,6 @@
 * [Diving & Boating](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
 * [Keycards](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Keycards)
 * [Server Event Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-Info)
-* Apocalypse Isle Lore!
 * Quests
 * Mod-specific Crafting/Hints/Spoilers
 
