@@ -34,7 +34,7 @@ HOSTILE - Diverse Loadouts - Bolt Rifle and Machine Gun Specialization - Plentif
 ### CRUSADER-CLOAK
 HOSTILE - Crusader Loadouts - Long Sword Specialization - Roams Map
 ### HOSPITALER-CLOAK
-DEFENSIVE - Hospitaler Loadout - Warhammer and Battleaxe Specializations - Guards Civilian Hangouts and Towns - Hidden Stronghold NOT Marked on Map
+DEFENSIVE - Hospitaler Loadout - Warhammer and Battleaxe Specializations - Guards Civilian Hangouts and Towns - Hidden Base
 ### WHITE-CLOAK
 HOSTILE - Elven Loadout - Short Sword Specialization - Animal-Zombie-Friendly - Roams Map protecting the animals (and strongrooms) from people
 ### BLACK-CLOAK
