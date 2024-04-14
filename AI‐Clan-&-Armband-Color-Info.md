@@ -18,7 +18,7 @@ DEFENSIVE - MVS EDRL Loadout - Specialized AR15 Squads - At War w/ the Wolf Clan
 ### BLUE WOLF
 DEFENSIVE - Gorka Loadout - Specialized AK47 Squads - At War w/ the Deer Clan, Roams Map Hunting Them
 ### RED
-HOSTILE - OD Green Loadout - Specialized in Military Tactics - Animal-Zombie-Friendly - Fierce in Combat Guarding Military Establishments
+HOSTILE - OD Loadout - Specialized in Military Tactics - Animal-Zombie-Friendly - Fierce in Combat Guarding Military Establishments
 ### YELLOW
 HOSTILE - Diverse Loadouts - Specialized in Group Ambushes - Guards Harbor Subway - Roams Map Hunting Targets
 ### BLACK
@@ -28,7 +28,7 @@ HOSTILE - Diverse Loadouts - Explosives Specialization - RARE - Guards ALL of Ar
 ### SKULL & BONES
 HOSTILE - Diverse Loadouts - Rifle Arms Specialization - Starks Castle Guards - Also Roams Map Hunting Targets
 ### SKULL & CUTLERY
-HOSTILE - Ghillie Loadouts - Long Range Arms Specialization - Animal-Zombie-Friendly - Woods dwellers - Roams map hunting targets from very long ranges
+HOSTILE - Ghillie Loadouts - Sniper Specialization - Animal-Zombie-Friendly - Woods dwellers - Roams hunting targets from very long ranges
 ### SNAKE
 HOSTILE - Diverse Loadouts - Bolt Rifle and Machine Gun Specialization - Plentiful on Apocalypse Island
 ### CRUSADER-CLOAK
