@@ -1,3 +1,6 @@
+~ [Click for a DayZ Audiobook complete with this original lore
+![Youtube logo](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/1e946786-7164-45c4-8a12-62cfb3c7a2d0)](https://youtu.be/AkWqUiy1ECg)
+
 # HISTORY LORE: DEER ISLE
 Set in Deer Isle, Maine, the story takes place in the year 2033.  There has been a terrible global conflict that has resulted in a three year long nuclear war.  Somehow, the islands here have managed to survive the wastelands that is now the planet, and this is why loads of military equipment was hidden here by several western forces.  Unfortunately, the original owners of this gear are all dead.  And now... the few doomsday survivors have come from their bunkers to find a world with no law, and barely enough food to survive.
 
