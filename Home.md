@@ -5,7 +5,7 @@
 * Also in that book, you will find the lore that goes with the server AI, written by ChatGPT.
 ### WIKI TOPICS:
 * [AI‐Clan & Armband Color Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI%E2%80%90Clan-&-Armband-Color-Info)
-* [AI FACTION DETAILS](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI‐Faction-Info)
+* [AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI‐Faction-Info)
 * [Diving & Boating](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
 * [Driving & Flying](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Drivers-&-Pilots)
 * [Keycards](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Keycards)
