@@ -3,7 +3,7 @@ NOTES:
 * Use 'M' key for map ingame with NO NEED to loot map items for your inventory 
 * Compasses 'I' Key and GPS units 'N' key need to be looted or bought to use (and 9v battery for GPS)
 
-_MARKERS IN ORDER AS THEY APPEAR IN MAP_:
+_MARKERS IN ORDER AS THEY APPEAR IN MAP LEFT HAND LIST_:
 ### MULTI-COLORED SERVER MARKERS
 AI CLAN BASES colorized by armband, with some bases also having a quest giving NPC (pink armband) - heavily guarded
 ### SILVER SERVER MARKERS
