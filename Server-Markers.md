@@ -1,0 +1,1 @@
+NOTE: Server Markers are not 3D on our server.  Therefor, you should make a personal marker at a server marker to see a 3D version of the marker.
