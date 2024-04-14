@@ -40,7 +40,7 @@ HOSTILE - Elven Loadout - Sword Specialization - Animal-Zombie-Friendly - Contra
 ### BLACK-CLOAK
 HOSTILE - Jedi Loadout - LightSword Specialization - RARE - Guards Their Island
 ### AI with NO ARMBAND - CRIMINALS
-HOSTILE - Diverse Loadouts - Heavy Arms and Sniper Specialization - Usually Solitary Woods Dwellers - Roams Map Hunting Targets
+HOSTILE - Diverse Loadouts - Heavy Arms Specialization - Usually Solitary Woods Dwellers - Roams Map Hunting Targets
 ### AI with NO ARMBAND - WASHASHORES
 HOSTILE - RARE newcomers of unknown origin and intent - HARD TO RECRUIT
 ### AI with NO ARMBAND - RANDOM CIVILIANS & WASHASHORES
