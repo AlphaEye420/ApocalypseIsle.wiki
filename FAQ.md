@@ -46,7 +46,7 @@ Some quests end automatically. Some require you to talk to the original NPC that
 ## Is there 'Item Rarity'?
 NO. _(DayZ Expansion Hardline mod is responsible for the reputation system, and with it servers can limit the items players use by using what is called item rarity)_  Apocalypse Isle only uses the faction reputation persistence of the Hardline mod, and NOT the item rarity. There are no plans to ever begin using item rarity.
 
-## Can you quickly describe the server?
+## Quickly describe the server, please?
 _Solo gameplay with Roughly 100 mods + DayZ Expansion + Deer Isle_ = Dayz (survival/apocalypse/lore) + The Elder Scrolls III: Morrowind (clans/factions/quests/lore) + Far Cry Series (AI-behavior/quests) + alien & time traveler invasion
 
 ## Is there a recipe list?
