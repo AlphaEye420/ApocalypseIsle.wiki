@@ -13,7 +13,6 @@
 * [Vehicle Information](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion)
 * [Diving & Boating](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
 * [Server Event Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-Info)
-* Quests
 * [Mod-Specific Crafting/Hints/Spoilers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers)
 
 ### [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
