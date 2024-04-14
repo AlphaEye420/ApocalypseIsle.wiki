@@ -14,7 +14,7 @@
 * This server has many things placed in the Deer Isle map that you will only find here
 * Server events always leave the remnants of the lore behind for you to visit, so if you read something in the lore, chances are you can visit much of it
 * There are quests at many of the upper server markers, but none are more secretive and coveted as the quest to join the Shamans faction.  The Shamans are not attacked by non-human creatures and use the creatures to thier advantage in stealthy ambush attacks. The two pink Armband NPC's you need to meet are Daria and Tabitha. Go find them! (_quest updated 3/1/24_)
-* The Raven Clan and Snake Clan bases are not marked by a server marker, and it has a hidden Washashore only trader ~ some of the other clans also have hidden Faction Traders
+* The Raven Clan and Snake Clan bases are not marked by a server marker,  and the Ravens have a hidden Washashore only trader ~ some of the other clans also have hidden Faction Traders
 * Wolf, Raven and Hawk Clan Base buildings, and some other map-wide hidden buildings are specific to our server
 * There are some shark infested waters - visit the oil rigs to possible meet a great white shark! ~ There is also a hidden Dinosaur Park
 * 4 DNA Strongrooms are stationary, but the Purple one has a 50% chance to spawn in 1 of 2 locations. 5 DNA crates lie somewhere in the map unguarded and ready for a key of the same color.  There is also a hidden DNA supplies trader somewhere on the map without a server marker
