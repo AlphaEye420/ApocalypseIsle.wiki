@@ -1,0 +1,4 @@
+* When the server event is running, the login screen and discord channels will let you know.  You can also find info on whether a server event is running in the escape menu news in-game
+* Changes on the server during events include: AI patrols and loadouts dastrically different than the normal non-event server mode; loot and map events are different as well
+* The subjects and locations in the lore match the map, and sometimes the map items stay permanently beyond the events, and other times you will only see these things on your journey during the event (for example bonfires, camps of AI, or Christmas Trees)
+* The details of the individual server events based on the server's lore can be found in other sections of the book
