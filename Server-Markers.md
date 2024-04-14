@@ -11,4 +11,4 @@ CIVILIAN HANGOUTS - Many AI to interact & possibly recruit - police protected
 ### BRONZE SERVER MARKERS
 TRADERS - found at each town market, each buying & selling their own collections - possibly lightly guarded
 ### BRIGHT-RED AIRDROP MARKERS
-AIRDROPS that can QUICKLY gear up players - current location(s) ALWAYS FOUND LAST IN THE LIST below the server markers _IF_ one currently exists
+AIRDROPS that can QUICKLY gear up players - ALWAYS FOUND LAST IN THE LIST below the server markers _IF_ one currently exists
