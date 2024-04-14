@@ -12,9 +12,10 @@
 * [Vehicle Information](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion)
 * [Boats and Diving](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
 * [Keycards](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Keycards)
-* Mod-specific Crafting/Hints/Spoilers
-* Quests
 * [Territories & Building Bases](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
 * [Server Event Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-Info)
+* Apocalypse Isle Lore!
+* Quests
+* Mod-specific Crafting/Hints/Spoilers
 
 _This wiki is planned to be finished in mid-2024_
