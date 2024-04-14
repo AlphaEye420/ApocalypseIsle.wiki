@@ -11,7 +11,7 @@ Base Building Plus Cement Mixers are not marked on the map for camping reasons. 
 ## CODELOCKS
 Dark colored icon with light colored GUI is EXPANSION code locks for doors you create with sticks and rope.  Light colored icon with RED colored GUI is Codelock mod for BBP doors and tents.  [Click Here for details on using codelocks](https://youtu.be/rdjFNHbVztg)
 
-## HOW TO MAKE A TERRITORY
+# HOW TO MAKE A TERRITORY
 
 Collect: 
 * 2 ropes / 3 sticks / 1 metal wire / 60 nails
