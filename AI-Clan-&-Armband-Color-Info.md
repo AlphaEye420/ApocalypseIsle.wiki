@@ -38,7 +38,7 @@ HOSTILE - Diverse Loadouts - Bolt Rifle and Machine Gun Specialization - Plentif
 HOSTILE - Crusader Loadouts - Long Sword Specialization - Roams Map
 ### HOSPITALER-CLOAK
 DEFENSIVE - Hospitaler Loadout - Warhammer/Battleaxe Specializations - Guards Civilian Hangouts and Towns - Hidden Base
-### GRAY-CLOAK
+### GREY-CLOAK
 HOSTILE - Elven Loadout - Sword Specialization - Animal-Zombie-Friendly - Contracted to protect strongrooms for other clans
 ### BLACK-CLOAK
 HOSTILE - Jedi Loadout - LightSword Specialization - RARE - Guards Their Island
