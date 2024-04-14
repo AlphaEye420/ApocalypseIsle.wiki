@@ -4,7 +4,7 @@
 * You can find general information in the server book [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
 * Also in that book, you will find the lore that goes with the server AI, written by ChatGPT.
 ### WIKI TOPICS:
-* [AI‐Clan & Armband Color Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info)
+* [AI Clan & Armband Color Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info)
 * [AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details)
 * [Diving & Boating](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
 * [Driving & Flying](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Drivers-&-Pilots)
