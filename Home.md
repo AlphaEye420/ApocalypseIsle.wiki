@@ -10,7 +10,7 @@
 * [AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details)
 * Diving & Boating
 * Driving & Flying
-* Keycards
+* [Keycards](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Keycards)
 * Mod-specific Crafting/Hints/Spoilers
 * Quests
 * Territories & Building Bases
