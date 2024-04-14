@@ -21,7 +21,6 @@
 _This wiki is planned to be finished in mid-2024_
 ### [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
 
-___Other Important Info:___
 ### ***DEER ISLE WEB-MAP***  :  https://dayz.ginfo.gg/deerIsle
 
 [_**Click for Server Status & Mods List on DZSA**_](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
