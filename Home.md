@@ -8,7 +8,7 @@
 * [Server Markers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers)
 * [AI Clan & Armband Color Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info)
 * [AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details)
-* Diving & Boating
+* [Vehicle Information](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion)
 * Driving & Flying
 * [Keycards](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Keycards)
 * Mod-specific Crafting/Hints/Spoilers
