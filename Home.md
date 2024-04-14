@@ -26,5 +26,5 @@
 
 Also in the book, there is very detailed lore that goes with the server's AI setup, written by AlphaEye using ChatGPT
 
-~ [Click for a DayZ Audiobook complete with this original lore](https://youtu.be/AkWqUiy1ECg)
-![Youtube logo](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/1e946786-7164-45c4-8a12-62cfb3c7a2d0)
+~ [Click for a DayZ Audiobook complete with this original lore
+![Youtube logo](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/1e946786-7164-45c4-8a12-62cfb3c7a2d0)](https://youtu.be/AkWqUiy1ECg)
