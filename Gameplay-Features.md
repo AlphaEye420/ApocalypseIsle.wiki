@@ -1,3 +1,4 @@
+# Apocalypse Isle
 * Several random loadouts for fresh spawns - GOOD CHANCE TO START GEARED!
 * **NUMEROUS AI TYPES** -- Check the ARMBAND section (right menu -->) to learn the clans' color coordination
 * Helis, Cars, Boats, ATV's, Bikes, Loot, Zombies, Mutants & MANY Animal types spawn map-wide 
@@ -8,3 +9,14 @@
 * **BASE BUILD ANYWHERE** except: (server auto-disallows near server markers)
 * **NO RULES against base raiding/camping** - NO PvP conduct rules 
 * **BEWARE! - Many ways to die - Hardcore survival** - Friendly & Hostile AI - Loot is plentiful - Use stealth visiting the dozens of server markers - Travel quietly in cover & pause movement only in hiding - It is truly No Holds Barred!
+## Server Tourism
+* The Deer Isle Map itself has an immense quest line to check out, Google it!
+* This server has many things placed in the Deer Isle map that you will only find here
+* Server events always leave the remnants of the lore behind for you to visit, so if you read something in the lore, chances are you can visit much of it
+* There are quests at many of the upper server markers, but none are more secretive and coveted as the quest to join the Shamans faction.  The Shamans are not attacked by non-human creatures and use the creatures to thier advantage in stealthy ambush attacks. The two pink Armband NPC's you need to meet are Daria and Tabitha. Go find them! (_quest updated 3/1/24_)
+* The Raven Clan base is not a server marker, and it has a hidden Washashore only trader ~ some of the other clans also have hidden Faction Traders
+* Wolf, Raven and Hawk Clan Base buildings, and some other map-wide hidden buildings are specific to our server
+* There are some shark infested waters - visit the oil rigs to possible meet a great white shark! ~ There is also a hidden Dinosaur Park
+* 4 DNA Strongrooms are stationary, but the Purple one has a 50% chance to spawn in 1 of 2 locations. 5 DNA crates lie somewhere in the map unguarded and ready for a key of the same color.  There is also a hidden DNA supplies trader somewhere on the map without a server marker
+* There is an X-wing hidden with a possible Jedi Spawn
+* Loot, AI, and vehicles are custom for this server ~ designed to have different loot in different parts of the map, and different skins of vehicles as well ~ AI follows the same logic where you don't really see the same AI Patrols everywhere you go ~ ALL OF THESE CYCLE/ROTATE as well, so where you may be one week will be different another
