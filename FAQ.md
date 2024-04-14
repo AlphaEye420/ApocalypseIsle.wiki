@@ -1,3 +1,6 @@
+## Quickly describe the server
+_Solo gameplay with Roughly 100 mods + DayZ Expansion + Deer Isle_ = Dayz (survival/apocalypse/lore) + The Elder Scrolls III: Morrowind (clans/factions/quests/lore) + Far Cry Series (AI-behavior/quests) + alien & time traveler invasion
+
 ## When are server restarts?
 SERVER RESTARTS every 3hrs synced to Midnight US Central Time
 
@@ -48,6 +51,3 @@ NO. _(DayZ Expansion Hardline mod is responsible for the reputation system, and 
 
 ## Is there a recipe list?
 Found at the bottom of the left-hand-side list (when first pressing B);  Press back from this page to get to it/  here are missing: Rifle Slings = 6 Rags + Sewingkit; BOW & ARROW = BOW: 1 Long Stick + 1 Rope;  Arrow: 1 Shortstick + 3 Chicken Feathers
-
-## Quickly describe the server
-_Solo gameplay with Roughly 100 mods + DayZ Expansion + Deer Isle_ = Dayz (survival/apocalypse/lore) + The Elder Scrolls III: Morrowind (clans/factions/quests/lore) + Far Cry Series (AI-behavior/quests) + alien & time traveler invasion
