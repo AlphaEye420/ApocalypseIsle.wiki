@@ -18,10 +18,11 @@
 * Quests
 * Mod-specific Crafting/Hints/Spoilers
 
-_This wiki is planned to be finished in mid-2024_
 ### [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
 
 ### [**DEER ISLE WEB-MAP**](https://dayz.ginfo.gg/deerIsle)
 
 ### [_**DZSA: Server Status & Mods**_](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
+
+_This wiki is planned to be finished in mid-2024_
 
