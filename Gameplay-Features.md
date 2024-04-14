@@ -1,4 +1,4 @@
-# Apocalypse Isle
+## Apocalypse Isle
 * Several random loadouts for fresh spawns - GOOD CHANCE TO START GEARED!
 * **NUMEROUS AI TYPES** -- Check the ARMBAND section (right menu -->) to learn the clans' color coordination
 * Helis, Cars, Boats, ATV's, Bikes, Loot, Zombies, Mutants & MANY Animal types spawn map-wide 
