@@ -16,6 +16,8 @@
 * [Server Event Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-Info)
 * Apocalypse Isle Lore!
 * Quests
+### Frequently Asked Questions
+
 * Mod-specific Crafting/Hints/Spoilers
 
 _This wiki is planned to be finished in mid-2024_
