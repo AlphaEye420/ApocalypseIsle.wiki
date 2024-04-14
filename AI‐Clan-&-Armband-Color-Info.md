@@ -10,7 +10,7 @@ NOTE: ARMBAND COLORS correlate with server marker and keycard colors.
 ## ARMBAND COLOR
 Armbands show an AI character's intent in game.   With no armband, there's no telling what the AI will do, much like a real player.  _Real Players do not need to do anything with the armbands, unless they want._
 ### PINK
-INVINCIBLE - Diverse Loadouts - Press F to interact with them, and the quest dialog box will appear - Found at some but not all Clan Bases and Civilian Refuge Locations, you can significantly change how the different clan members will interact with you as you change factions.  Quests also allow you to gear up, pad your gold stash, or immerse yourself in the lore of the land - Press 'O' for the Quest Log and '/' to toggle the Quest HUD
+INVINCIBLE - Diverse Loadouts - Press F to interact with them, and the quest dialog box will appear - Found at some but not all Clan Bases and Civilian Refuge Locations - Significantly change how the different clan members will interact with you as you change factions.  Quests also allow you to gear up, pad your gold stash, or immerse yourself in the lore of the land - Press 'O' for the Quest Log and '/' to toggle the Quest HUD
 ### ZENITH STAR
 ### GREEN
 ### BLUE WOLF
