@@ -9,7 +9,7 @@ SERVER RESTARTS every 3hrs synced to Midnight US Central Time
 
 Exchanges are found at Eli's ammo shop in Newhaven and Portland, or see Rolf in Sunset Cross or Francis in Stonington.  Maria, dressed in black, is in the back of these shops ready to trade gold and silver. 
 
-## Are all AI all threatening?
+## Are all AI threatening?
 No! [Click Here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info) to learn more details but in general:
 
 * **100's of AI** - Aggressiveness varying from very hostile to completely peaceful & useful
