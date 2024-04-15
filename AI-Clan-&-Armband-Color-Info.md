@@ -46,5 +46,5 @@ HOSTILE - Jedi Loadout - LightSword Specialization - RARE - Guards Their Island
 HOSTILE - Diverse Loadouts - Heavy Arms Specialization - Usually Solitary Woods Dwellers - Roams Map Hunting Targets
 ### AI with NO ARMBAND - WASHASHORES
 HOSTILE - RARE newcomers of unknown origin and intent - HARD TO RECRUIT
-### AI with NO ARMBAND - RANDOM CIVILIANS & WASHASHORES
+### AI with NO ARMBAND - CIVILIANS & WASHASHORES
 PEACEFUL - Scientists, Thrill-Seekers, Hunters & Civilians - No Specializations - Random Unarmed to Small Arms - Plentiful
