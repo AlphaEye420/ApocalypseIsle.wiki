@@ -37,7 +37,7 @@ HOSTILE - Diverse Loadouts - Bolt Rifle and Machine Gun Specialization - Plentif
 ### BEIGE-CLOAK - Crusaders
 HOSTILE - Crusader Loadouts - Long Sword Specialization - Roams Map
 ### HOSPITALER - Saints Guard
-DEFENSIVE - Hospitaler Cloak Loadout - Warhammer/Battleaxe Specializations - Guards Civilian Hangouts and Towns - Hidden Base
+DEFENSIVE - Hospitaler Cloak Loadout - Warhammer/Battleaxe Specializations - Guards Civilian Hangouts & Towns - Hidden Base
 ### GREY-CLOAK - Álfari Clan
 HOSTILE - Elven Loadout - Sword Specialization - Animal-Zombie-Friendly - Contracted to protect strongrooms for other clans
 ### BLACK-CLOAK - Dark Knights
