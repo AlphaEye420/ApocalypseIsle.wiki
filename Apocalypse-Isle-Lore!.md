@@ -134,6 +134,8 @@ Many of the locals refer to this clan as 'The Snake Clan'.
 
 Featured in the server event: "The Rise of the Snake Clan" - see appendix below
 # APPENDIX: Rise of the Snake Clan
+![loading_screen_0_co](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/e487d7a9-2bb4-472d-9ca7-d78f68a93e54)
+
 ### **Chapter: An Introductory Raid**
 The APOCALYPSE CLAN, aka the SNAKE CLAN, have collected their weaponry and have set sail away from their temple.  Their goal seems simple, plunder for the temple.  To achieve this goal, they have set spells on several of the locals.  Many CIVILIANS & GUARDS are trapped in their own fear never to be seen.  Other locals have become enraged, and though normally nice people, attack anyone that gets near them.  It is like they are cornered animals!  The other CLANS seem to be defending themselves as best they can.  Considering what the SNAKES have done to the islands' people, you do NOT want to be their next victim! 
 
@@ -173,6 +175,7 @@ As the dust never seems to settle and the echoes of conflict refuse to fade, Dee
 
 # APPENDIX: Escalation: Deer-Wolf War Heats Up
 [Audio Book Version](https://youtu.be/PAp-FrNIa24?si=dHuoks2F9iLnaOIn)
+![loading_screen_22_co](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/6f1a5cc5-2fa6-41de-b8dd-c3d36e8d55cb)
 
 ### **Chapter: Leak of Betrayal**
 The moon hung low in the ink-black sky, casting an eerie glow over the desolate landscape that bore witness to the clandestine machinations of war. Deep within the heart of the ancient forest, a meeting unfolded between the enigmatic Dark Knights and an emissary of the Wolf Clan. Shadowed beneath the twisted canopy of ancient trees, the air thick with tension, the clandestine figures exchanged whispers that could reshape the course of the ongoing conflict. A chilling wind rustled through the leaves, carrying the scent of impending betrayal.
