@@ -12,35 +12,35 @@ Armbands show an AI character's intent in game.   With no armband, there's no te
 * PEACEFUL = will not attack unless personally attacked;  RECRUITABLE
 * DEFENSIVE = attacks any perceived threat as in gun pointed, or sword brandished;  RECRUITABLE
 * HOSTILE = attacks on sight & investigates sounds for enemy presence; HARD TO RECRUIT or NOT RECRUITABLE
-### PINK
+### PINK - Static
 INVINCIBLE - Diverse Loadouts - Press F to interact with them, and the quest dialog box will appear - Found at some but not all Clan Bases and Civilian Refuge Locations - Significantly change how the different clan members will interact with you as you change factions.  Quests also allow you to gear up, pad your gold stash, or immerse yourself in the lore of the land - Press 'O' for the Quest Log and '/' to toggle the Quest HUD
-### ZENITH STAR
+### ZENITH STAR - Authorities
 DEFENSIVE GUARDS - Shotgun & Handgun Specializations - Mostly Guarding Civilians - Rarely Roams Map
-### GREEN
+### GREEN -Deer Clan
 DEFENSIVE - MVS EDRL Loadout - Specialized AR15 Squads - At War w/ the Wolf Clan, Roams Map Hunting Them
-### BLUE WOLF
+### BLUE WOLF -Wolf Clan
 DEFENSIVE - Gorka Loadout - Specialized AK47 Squads - At War w/ the Deer Clan, Roams Map Hunting Them
-### RED
+### RED - 3 Bird Clans
 HOSTILE - OD Loadout - Specialized in Military Tactics - Animal-Zombie-Friendly - Fierce in Combat Guarding Military Establishments
-### YELLOW
+### YELLOW - Harbor Clan
 HOSTILE - Diverse Loadouts - Specialized in Group Ambushes - Guards Harbor Subway - Roams Map Hunting Targets
-### BLACK
+### BLACK - Black Arrow Clan
 HOSTILE - Dark Loadouts - Stealth Specialization - Animal-Zombie-Friendly - Guards ALL Deer Island Churches
-### RSTA TARGET
+### RSTA TARGET - Castle Clan
 HOSTILE - Diverse Loadouts - Explosives Specialization - RARE - Guards ALL of Archipelago Castle Island
-### SKULL & BONES
+### SKULL & BONES - Starks Clan
 HOSTILE - Diverse Loadouts - Rifle Arms Specialization - Starks Castle Guards - Also Roams Map Hunting Targets
-### SKULL & CUTLERY
+### SKULL & CUTLERY - Starks Snipers
 HOSTILE - Ghillies - Sniper Specialization - Animal-Zombie-Friendly - Woods dwellers, hunting targets from long range
-### SNAKE
+### SNAKE - Apocalypse Clan
 HOSTILE - Diverse Loadouts - Bolt Rifle and Machine Gun Specialization - Plentiful on Apocalypse Island
-### CRUSADER-CLOAK
+### CRUSADER-CLOAK - Death Crusaders
 HOSTILE - Crusader Loadouts - Long Sword Specialization - Roams Map
-### HOSPITALER-CLOAK
+### HOSPITALER-CLOAK - Saints Gaurd
 DEFENSIVE - Hospitaler Loadout - Warhammer/Battleaxe Specializations - Guards Civilian Hangouts and Towns - Hidden Base
-### GREY-CLOAK
+### GREY-CLOAK - Álfari Clan
 HOSTILE - Elven Loadout - Sword Specialization - Animal-Zombie-Friendly - Contracted to protect strongrooms for other clans
-### BLACK-CLOAK
+### BLACK-CLOAK - Dark Knights
 HOSTILE - Jedi Loadout - LightSword Specialization - RARE - Guards Their Island
 ### AI with NO ARMBAND - CRIMINALS
 HOSTILE - Diverse Loadouts - Heavy Arms Specialization - Usually Solitary Woods Dwellers - Roams Map Hunting Targets
