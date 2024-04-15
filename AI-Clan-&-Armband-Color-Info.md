@@ -42,7 +42,7 @@ DEFENSIVE - Hospitaler Cloak Loadout - Warhammer/Battleaxe Specializations - Gua
 HOSTILE - Elven Loadout - Sword Specialization - Animal-Zombie-Friendly - Contracted to protect strongrooms for other clans
 ### BLACK-CLOAK - Dark Knights
 HOSTILE - Jedi Loadout - LightSword Specialization - RARE - Guards Their Island
-### AI with NO ARMBAND - CRIMINALS
+### AI with NO ARMBAND - BANDITS
 HOSTILE - Diverse Loadouts - Heavy Arms Specialization - Usually Solitary Woods Dwellers - Roams Map Hunting Targets
 ### AI with NO ARMBAND - WASHASHORES
 HOSTILE - RARE newcomers of unknown origin and intent - HARD TO RECRUIT
