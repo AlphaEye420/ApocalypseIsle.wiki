@@ -30,29 +30,60 @@ DEFENSIVE - Gorka Loadout - Specialized AK47 Squads - At War w/ the Deer Clan, R
 
 ### RED - 3 Bird Clans
 HOSTILE - OD Loadout - Specialized in Military Tactics - Animal-Zombie-Friendly - Fierce in Combat Guarding Military Establishments
+
+![Birds](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/ef0ac299-72b4-427e-8412-8c3c695ad27c)
+
 ### YELLOW - Harbor Clan
 HOSTILE - Diverse Loadouts - Specialized in Group Ambushes - Guards Harbor Subway - Roams Map Hunting Targets
+
+![Harbor](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/bb25bb56-af89-4336-ab7f-6b4b6176b2da)
+
 ### BLACK - Black Arrow Clan
 HOSTILE - Dark Loadouts - Stealth Specialization - Animal-Zombie-Friendly - Guards ALL Deer Island Churches
+
+![BlackArrows](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/8136ab9f-382f-4950-b9b7-4b55cf71f22e)
+
 ### RSTA TARGET - Castle Clan
 HOSTILE - Diverse Loadouts - Explosives Specialization - RARE - Guards ALL of Archipelago Castle Island
+
+![Castle](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/a3806b1b-1a47-46e4-8c6b-b732777ec133)
+
 ### PIRATE 1 - Starks Clan
 HOSTILE - Diverse Loadouts - Rifle Arms Specialization - Starks Castle Guards - Also Roams Map Hunting Targets
 ### PIRATE 2 - Starks Snipers
 HOSTILE - Ghillies - Sniper Specialization - Animal-Zombie-Friendly - Woods dwellers, hunting targets from long range
+
+![Starks](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/288cbb1f-589d-4c3f-9bc3-f7b2b574a988)
+
 ### SNAKE - Apocalypse Clan
 HOSTILE - Diverse Loadouts - Bolt Rifle and Machine Gun Specialization - Plentiful on Apocalypse Island
+
+![snake](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/ed05f4c7-84cb-4290-9c0a-6fff84954176)
+
 ### BEIGE-CLOAK - Crusaders
 HOSTILE - Crusader Loadouts - Long Sword Specialization - Roams Map
+
+![Crusaders](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/691feb4e-5423-4209-9559-74e20f484af0)
+
 ### HOSPITALER - Saints Guard
 DEFENSIVE - Hospitaler Cloaks - Warhammer/Battleaxe Specializations - Guards Civilian Hangouts & Towns - Hidden Base
+
+![Saints](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/9d82fcaa-10be-43b6-9fb1-404adc87b965)
+
 ### GREY-CLOAK - Álfari Clan
 HOSTILE - Elven Loadout - Sword Specialization - Animal-Zombie-Friendly - Contracted to protect strongrooms for other clans
+
+![Alfari](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/9a2e14a7-e78b-49bc-ba69-b37dd26a91e5)
+
 ### BLACK-CLOAK - Dark Knights
 HOSTILE - Jedi Loadout - LightSword Specialization - RARE - Guards Their Island
+
+![Dark](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/34e73cee-518e-4594-a75a-a82074a0ad0c)
+
 ### AI with NO ARMBAND - BANDITS
 HOSTILE - Diverse Loadouts - Heavy Arms Specialization - Usually Solitary Woods Dwellers - Roams Map Hunting Targets
 ### AI with NO ARMBAND - WASHASHORES
 HOSTILE - RARE newcomers of unknown origin and intent - HARD TO RECRUIT
 ### AI with NO ARMBAND - CIVILIANS
 PEACEFUL - Scientists, Thrill-Seekers, Hunters & Civilians - No Specializations - Random Unarmed to Small Arms - Plentiful
+
