@@ -19,9 +19,13 @@ INVINCIBLE - Diverse Loadouts - Press F to interact with them, and the quest dia
 ### ZENITH STAR - Authorities
 DEFENSIVE GUARDS - Shotgun & Handgun Specializations - Mostly Guarding Civilians - Rarely Roams Map
 ### GREEN -Deer Clan
+
+![Civilian](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/55b47b77-c401-441f-94d9-9214e3db1350)
+
 DEFENSIVE - MVS EDRL Loadout - Specialized AR15 Squads - At War w/ the Wolf Clan, Roams Map Hunting Them
 ### BLUE WOLF -Wolf Clan
 DEFENSIVE - Gorka Loadout - Specialized AK47 Squads - At War w/ the Deer Clan, Roams Map Hunting Them
+
 ![DeerWolfWar](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/933670b9-f319-496d-b059-54150e392924)
 
 ### RED - 3 Bird Clans
