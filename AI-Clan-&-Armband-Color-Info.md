@@ -36,8 +36,8 @@ HOSTILE - Ghillies - Sniper Specialization - Animal-Zombie-Friendly - Woods dwel
 HOSTILE - Diverse Loadouts - Bolt Rifle and Machine Gun Specialization - Plentiful on Apocalypse Island
 ### BEIGE-CLOAK - Crusaders
 HOSTILE - Crusader Loadouts - Long Sword Specialization - Roams Map
-### HOSPITALER-CLOAK - Saints Gaurd
-DEFENSIVE - Hospitaler Loadout - Warhammer/Battleaxe Specializations - Guards Civilian Hangouts and Towns - Hidden Base
+### HOSPITALER - Saints Guard
+DEFENSIVE - Hospitaler Cloak Loadout - Warhammer/Battleaxe Specializations - Guards Civilian Hangouts and Towns - Hidden Base
 ### GREY-CLOAK - Álfari Clan
 HOSTILE - Elven Loadout - Sword Specialization - Animal-Zombie-Friendly - Contracted to protect strongrooms for other clans
 ### BLACK-CLOAK - Dark Knights
