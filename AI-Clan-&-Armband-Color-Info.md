@@ -84,6 +84,9 @@ HOSTILE - Jedi Loadout - LightSword Specialization - RARE - Guards Their Island
 
 ### AI with NO ARMBAND - BANDITS
 HOSTILE - Diverse Loadouts - Heavy Arms Specialization - Usually Solitary Woods Dwellers - Roams Map Hunting Targets
+
+![loading_screen_15_co](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/96dacc33-5f10-46db-a7b3-3be70858cff9)
+
 ### AI with NO ARMBAND - WASHASHORES
 HOSTILE - RARE newcomers of unknown origin and intent - HARD TO RECRUIT
 
