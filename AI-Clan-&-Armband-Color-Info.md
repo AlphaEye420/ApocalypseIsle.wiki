@@ -16,6 +16,8 @@ Armbands show an AI character's intent in game.   With no armband, there's no te
 NOTE: Traders are invincible, and do not wear armbands, and never move.
 ### PINK - Quest Giver
 INVINCIBLE - Diverse Loadouts - Press F to interact with them, and the quest dialog box will appear - Found at some but not all Clan Bases and Civilian Refuge Locations - Significantly change how the different clan members will interact with you as you change factions.  Quests also allow you to gear up, pad your gold stash, or immerse yourself in the lore of the land - Press 'O' for the Quest Log and '/' to toggle the Quest HUD
+### AI with NO ARMBAND - CIVILIANS
+PEACEFUL - Scientists, Thrill-Seekers, Hunters & Civilians - No Specializations - Random Unarmed to Small Arms - Plentiful
 ### ZENITH STAR - Authorities
 DEFENSIVE GUARDS - Shotgun & Handgun Specializations - Mostly Guarding Civilians - Rarely Roams Map
 
@@ -84,7 +86,5 @@ HOSTILE - Jedi Loadout - LightSword Specialization - RARE - Guards Their Island
 HOSTILE - Diverse Loadouts - Heavy Arms Specialization - Usually Solitary Woods Dwellers - Roams Map Hunting Targets
 ### AI with NO ARMBAND - WASHASHORES
 HOSTILE - RARE newcomers of unknown origin and intent - HARD TO RECRUIT
-### AI with NO ARMBAND - CIVILIANS
-PEACEFUL - Scientists, Thrill-Seekers, Hunters & Civilians - No Specializations - Random Unarmed to Small Arms - Plentiful
 
 ![washashoreKinght](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/bdc29bef-2563-47ab-9d9b-bda9dc22a202)
