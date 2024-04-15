@@ -34,7 +34,7 @@ HOSTILE - Diverse Loadouts - Rifle Arms Specialization - Starks Castle Guards - 
 HOSTILE - Ghillies - Sniper Specialization - Animal-Zombie-Friendly - Woods dwellers, hunting targets from long range
 ### SNAKE - Apocalypse Clan
 HOSTILE - Diverse Loadouts - Bolt Rifle and Machine Gun Specialization - Plentiful on Apocalypse Island
-### CRUSADER-CLOAK - Death Crusaders
+### BEIGE-CLOAK - Crusaders
 HOSTILE - Crusader Loadouts - Long Sword Specialization - Roams Map
 ### HOSPITALER-CLOAK - Saints Gaurd
 DEFENSIVE - Hospitaler Loadout - Warhammer/Battleaxe Specializations - Guards Civilian Hangouts and Towns - Hidden Base
