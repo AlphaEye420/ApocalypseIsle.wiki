@@ -18,10 +18,10 @@ NOTE: Traders are invincible, and do not wear armbands, and never move.
 INVINCIBLE - Diverse Loadouts - Press F to interact with them, and the quest dialog box will appear - Found at some but not all Clan Bases and Civilian Refuge Locations - Significantly change how the different clan members will interact with you as you change factions.  Quests also allow you to gear up, pad your gold stash, or immerse yourself in the lore of the land - Press 'O' for the Quest Log and '/' to toggle the Quest HUD
 ### ZENITH STAR - Authorities
 DEFENSIVE GUARDS - Shotgun & Handgun Specializations - Mostly Guarding Civilians - Rarely Roams Map
-### GREEN -Deer Clan
 
 ![Civilian](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/55b47b77-c401-441f-94d9-9214e3db1350)
 
+### GREEN -Deer Clan
 DEFENSIVE - MVS EDRL Loadout - Specialized AR15 Squads - At War w/ the Wolf Clan, Roams Map Hunting Them
 ### BLUE WOLF -Wolf Clan
 DEFENSIVE - Gorka Loadout - Specialized AK47 Squads - At War w/ the Deer Clan, Roams Map Hunting Them
