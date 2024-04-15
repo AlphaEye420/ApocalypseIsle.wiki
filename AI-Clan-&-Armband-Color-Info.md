@@ -87,3 +87,4 @@ HOSTILE - RARE newcomers of unknown origin and intent - HARD TO RECRUIT
 ### AI with NO ARMBAND - CIVILIANS
 PEACEFUL - Scientists, Thrill-Seekers, Hunters & Civilians - No Specializations - Random Unarmed to Small Arms - Plentiful
 
+![washashoreKinght](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/bdc29bef-2563-47ab-9d9b-bda9dc22a202)
