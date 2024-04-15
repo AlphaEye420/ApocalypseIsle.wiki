@@ -28,7 +28,7 @@ No! [Click Here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Ar
 Non-Player Characters (NPC's) do not shoot or aim; press 'F' to interact; Traders and Quests Givers in the Pink Armbands are NPC's.  Artificial Intelligent characters (ranging benevolent to very hostile) are mostly armed and will kill or be killed if threatened. There are 100's of AI of varying intelligence designs, so beware at all times out there.
 
 ## Recruits attack their old group?
-FYI - NO MATTER WHO YOU RECRUIT OF THE AI - THEIR FACTION CHANGES TO YOURS.  _Example of unforeseen consequences:  A Washashore recruits an East Faction AI from a group of 3... the recruit will open fire on the other 2 East when he joins you!  Then they will attack both of you back!!!_
+FYI - NO MATTER WHO YOU RECRUIT OF THE AI - THEIR [FACTION](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details) CHANGES TO YOURS.  _Example of unforeseen consequences:  A Washashore recruits an East Faction AI from a group of 3... the recruit will open fire on the other 2 East when he joins you!  Then they will attack both of you back!!!_
 
 ## What is the reputation score?
 The lower right hand corner of the HUD, and in the 'B' book under player status at the top, you can find your reputation.  THIS PERTAINS TO YOUR FACTION if you have one ~ Factions use reputation to increase the difficulty and rewards for completing successive quests.  You can only take the LORE QUESTS for your current faction if you have a high enough reputation, if you don't you will not even see an available quest.  They will just appear when you reach the reputation level 
