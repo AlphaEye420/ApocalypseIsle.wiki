@@ -14,6 +14,8 @@ Armbands show an AI character's intent in game.   With no armband, there's no te
 * HOSTILE = attacks on sight & investigates sounds for enemy presence; HARD TO RECRUIT or NOT RECRUITABLE
 ### PINK - Static
 INVINCIBLE - Diverse Loadouts - Press F to interact with them, and the quest dialog box will appear - Found at some but not all Clan Bases and Civilian Refuge Locations - Significantly change how the different clan members will interact with you as you change factions.  Quests also allow you to gear up, pad your gold stash, or immerse yourself in the lore of the land - Press 'O' for the Quest Log and '/' to toggle the Quest HUD
+
+NOTE: Traders do not where armbands and never move.
 ### ZENITH STAR - Authorities
 DEFENSIVE GUARDS - Shotgun & Handgun Specializations - Mostly Guarding Civilians - Rarely Roams Map
 ### GREEN -Deer Clan
