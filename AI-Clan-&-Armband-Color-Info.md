@@ -28,9 +28,9 @@ HOSTILE - Diverse Loadouts - Specialized in Group Ambushes - Guards Harbor Subwa
 HOSTILE - Dark Loadouts - Stealth Specialization - Animal-Zombie-Friendly - Guards ALL Deer Island Churches
 ### RSTA TARGET - Castle Clan
 HOSTILE - Diverse Loadouts - Explosives Specialization - RARE - Guards ALL of Archipelago Castle Island
-### Pirate 1 - Starks Clan
+### PIRATE 1 - Starks Clan
 HOSTILE - Diverse Loadouts - Rifle Arms Specialization - Starks Castle Guards - Also Roams Map Hunting Targets
-### Pirate 2 - Starks Snipers
+### PIRATE 2 - Starks Snipers
 HOSTILE - Ghillies - Sniper Specialization - Animal-Zombie-Friendly - Woods dwellers, hunting targets from long range
 ### SNAKE - Apocalypse Clan
 HOSTILE - Diverse Loadouts - Bolt Rifle and Machine Gun Specialization - Plentiful on Apocalypse Island
