@@ -10,6 +10,7 @@ MAINTENANCE & DAMAGE
 Vehicle damage is turned off for lag causing wrecks.  However, your character can still suffer damage from wrecks.  You need to keep a working battery, sparkplug, gasoline and radiator, and water will get rid of radiator smoke.  Fill the radiator with bottle or can of water, find the prompt with the hood open.
 # HELI FLYING TRICK
 'F' when in first person view in the cockpit of a heli will toggle auto-hover.  This alone is helpful, but turns off when you move the heli controls again.  You can goto escape menu and select options, and find the vehicle settings for expansion.  There set the auto-hover to stay on at all times, where you accel slower, but fly stable at all times.
-![](https://media.discordapp.net/attachments/1125284328314769438/1203503604799897600/image.png?ex=662d9e13&is=661b2913&hm=39f1c366b5b71a963ab18e008d038d03f2244caae1f2a90a141ae826d7632576&=&format=webp&quality=lossless&width=550&height=282)
+![Heli](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/ba873040-4eab-4747-b3f9-3f4366969217)
+
 ### NO ADMIN REFUNDS
 You WILL have issues with vehicles, logout before you get killed!  Then, just go loot another, they are plentiful here.
