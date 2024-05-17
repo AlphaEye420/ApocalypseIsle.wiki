@@ -51,9 +51,9 @@ HOSTILE - Diverse Loadouts - Explosives Specialization - Guards ALL of Archipela
 ![Castle](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/a3806b1b-1a47-46e4-8c6b-b732777ec133)
 
 ### PIRATE 1 - Starks Clan
-HOSTILE - Diverse Loadouts - Rifle Arms Specialization w NVGs- Starks Castle Guards - Also Roams Map Hunting Targets
+HOSTILE - Diverse Loadouts - Rifle Arms Specialization w NVGs - Starks Castle Guards - Also Roams Map Hunting Targets
 ### PIRATE 2 - Starks Snipers
-HOSTILE - Ghillies - Sniper Specialization with night vision - Woods dwellers, hunting targets from long range
+HOSTILE - Ghillies - Sniper Specialization with Night Vision Scopes- Woods Dwellers, Hunting Targets at Long Range
 
 ![Starks](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/288cbb1f-589d-4c3f-9bc3-f7b2b574a988)
 
