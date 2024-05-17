@@ -12,5 +12,4 @@
 * Maria, dressed in black, is in the back of these shops ready to trade gold and silver
 ## Mining for Gold & Silver
 * Use a pickaxe at large stone areas on ground to get a chance to find silver and gold when mining for territory flag stones
-* Stone mined this way now returns 2x qty
 * Train boxcars & little wrecked boats can now be 'mined' with a pickaxe to find random items, including gold & silver
