@@ -46,7 +46,7 @@ HOSTILE - Dark Loadouts - Stealth Specialization - Animal-Zombie-Friendly - Guar
 ![BlackArrows](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/8136ab9f-382f-4950-b9b7-4b55cf71f22e)
 
 ### RSTA TARGET - Castle Clan
-HOSTILE - Diverse Loadouts - Explosives Specialization - Guards ALL of Archipelago Castle Island - Rare elsewhere
+HOSTILE - Diverse Loadouts - Explosives Specialization - Guards ALL of Archipelago Castle Island - Rarely elsewhere
 
 ![Castle](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/a3806b1b-1a47-46e4-8c6b-b732777ec133)
 
