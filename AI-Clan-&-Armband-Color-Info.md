@@ -36,7 +36,7 @@ HOSTILE - OD Loadout - Specialized in Military Tactics - Animal-Zombie-Friendly 
 ![Birds](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/ef0ac299-72b4-427e-8412-8c3c695ad27c)
 
 ### YELLOW - Harbor Clan
-HOSTILE - Diverse Loadouts - Specialized in Group Ambushes - Guards Harbor Subway - Roams Map Hunting Targets
+HOSTILE - Diverse Loadouts - Specialized in Group Ambushes - Works for Contract - Roams Map Hunting Targets
 
 ![Harbor](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/bb25bb56-af89-4336-ab7f-6b4b6176b2da)
 
