@@ -1,9 +1,9 @@
-## Exchange Rates for Gold & Silver
+## Exchange Gold & Silver
 * SILVER NUGGET = 1
 * SILVER BAR = 10
 * GOLD NUGGET = 100
 * GOLD BAR = 10000
-## Crafting Ingot Bars from Nuggets
+## Crafting Bars from Nuggets
 * Combine 10 silver nuggets with any propane torch to make 1 silver ingot - 100 silver nug stack will produce 10 ingots
 * Combine 100 gold nuggets with any propane torch to make 1 gold ingot - _(unfortunately, propane level doesn't decrease)_
 ## Trading Silver for Gold
