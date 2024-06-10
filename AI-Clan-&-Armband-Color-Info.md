@@ -26,9 +26,9 @@ Armed civilians that formed a clan promoting peace on the islands between all cl
 
 ![Civilian](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/55b47b77-c401-441f-94d9-9214e3db1350)
 
-### GREEN -Deer Clan
+### GREEN - Deer Clan
 DEFENSIVE - MVS EDRL Loadout - Specialized AR15 Squads - At War w/ the Wolf Clan, Roams Map Hunting Them
-### BLUE WOLF -Wolf Clan
+### BLUE WOLF - Wolf Clan
 DEFENSIVE - Gorka Loadout - Specialized AK47 Squads - At War w/ the Deer Clan, Roams Map Hunting Them
 
 ![DeerWolfWar](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/933670b9-f319-496d-b059-54150e392924)
