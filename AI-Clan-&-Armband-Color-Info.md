@@ -76,7 +76,7 @@ DEFENSIVE - Hospitaler Cloaks - Warhammer/Battleaxe Specializations - Guards Civ
 ![Saints](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/9d82fcaa-10be-43b6-9fb1-404adc87b965)
 
 ### GREY-CLOAK - Álfari Clan
-HOSTILE - Elven Loadout - Sword Specialization - Animal-Zombie-Friendly - Contracted to protect strongrooms for other clans
+HOSTILE - Elven Loadout - Short Sword Specialization - Animal-Zombie-Friendly - Contracted for protection by other clans
 
 ![Alfari](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/9a2e14a7-e78b-49bc-ba69-b37dd26a91e5)
 
