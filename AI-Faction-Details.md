@@ -36,5 +36,7 @@ No armbands ~ FOES: Mercenaries, Shamans, Raiders ~ NEW PLAYERS START AS WASHASH
 Traders do not belong to a faction themselves, however, they may be employed by clans!  Traders are NEVER combative.
 ### INFECTED
 Kuru infected AI, coming from any walk of life.  Laughs uncontrollably and weakened considerably.
-### YEETBRIGADE
+### YEETBRIGADE (Guards)
 Some of the time travelers possess the ability to throw opponents.  They are rare and only use melee weapons.
+### PASSIVE
+The Peacekeepers are armed civilians that formed a clan promoting peace on the islands between all clans.  They have been all but killed off completely, with only a handful of clansmen left; shows what being nice will do for you in Apocalypse Isle.
