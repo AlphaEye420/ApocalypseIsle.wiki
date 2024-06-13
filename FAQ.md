@@ -5,7 +5,7 @@ _Solo gameplay with Roughly 100 mods + DayZ Expansion + Deer Isle_ = Dayz (survi
 SERVER RESTARTS every 3hrs synced to Midnight US Central Time
 
 ## How does currency work?
-[**See this page!**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Currency-%E2%80%90-Gold-&-Silver)
+[**Consult the Currency Page**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Currency-%E2%80%90-Gold-&-Silver)
 
 Exchanges are found at Eli's ammo shop in Newhaven and Portland, or see Rolf in Sunset Cross or Francis in Stonington.  Maria, dressed in black, is in the back of these shops ready to trade gold and silver. 
 
