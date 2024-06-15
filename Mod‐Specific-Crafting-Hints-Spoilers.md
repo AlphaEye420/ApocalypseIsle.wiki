@@ -25,6 +25,7 @@ Here are helpful video tutorials:
 * Gold Ore Rocks found in KMCU
 * Use pickaxe to mine - chance to get the metals or stones
 * There is a rare chance to get gold or silver nuggets when mining for stone the old vanilla way
+* Some gems or ores may only be needed for a specific quest ~ only gold, silver, and uranium are useful otherwise.
 * Train boxcars & little wrecked boats can now be 'mined' with a pickaxe to find random items, including gold & silver
 
 ## Crafting Nuggets from Stone
