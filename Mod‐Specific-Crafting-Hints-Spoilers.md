@@ -26,6 +26,7 @@ Here are helpful video tutorials:
 * Use pickaxe to mine - chance to get the metals or stones
 * There is a rare chance to get gold or silver nuggets when mining for stone the old vanilla way
 * Train boxcars & little wrecked boats can now be 'mined' with a pickaxe to find random items, including gold & silver
+
 ## Crafting Nuggets from Stone
 * Gold and Silver fall off of ore rock as nuggets when mining with a pickaxe
 * Uranium falls off the ore rock as uranium stone, which then needs to be taken to a forge and made into nuggets
@@ -35,3 +36,5 @@ Here are helpful video tutorials:
 * Combine 20 uranium nuggets at a forge to make 1 uranium ingot
 ### Grinding Stone
 * Add 1 uranium ingot bar at grinding stone along with 1 (vanilla) M67 grenade to make hyper 1 explosive grenade
+
+[Click here to learn more about forge locations](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge)
