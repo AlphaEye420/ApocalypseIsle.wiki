@@ -1,5 +1,5 @@
 Frequently Asked Questions:
-### Quickly describe the server
+### Quick Server Description
 _Solo gameplay with Roughly 100 mods + DayZ Expansion + Deer Isle_ = Dayz (survival/apocalypse/lore) + The Elder Scrolls III: Morrowind (clans/factions/quests/lore) + Far Cry Series (AI-behavior/quests) + alien & time traveler invasion
 
 ## When are server restarts?
