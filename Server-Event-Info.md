@@ -5,7 +5,7 @@
 * The details of the individual server events based on the server's lore can be found in other sections of the book
 
 # PLANNED EVENTS
-* **JULY 1ST, 2024** SERVER WIPE
+* **JULY 1ST, 2024** ~ SERVER WIPE
 
 
 # PAST LIVE EVENTS
