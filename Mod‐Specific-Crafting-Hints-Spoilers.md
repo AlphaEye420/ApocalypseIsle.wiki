@@ -32,7 +32,8 @@ Here are helpful video tutorials:
 * Uranium falls off the ore rock as uranium stone, which then needs to be taken to a forge and made into nuggets
 ## Crafting Bars from Nuggets
 * Combine 10 silver nuggets with any propane torch (or at a forge) to make 1 silver ingot - 100 silver nug stack will produce 10 ingots
-* Combine 100 gold nuggets with any propane torch (or at a forge) to make 1 gold ingot - _(unfortunately, propane level doesn't decrease)_
+* Combine 100 gold nuggets with any propane torch (or at a forge) to make 1 gold ingot
+* _(unfortunately, propane level doesn't decrease)_
 * Combine 20 uranium nuggets at a forge to make 1 uranium ingot
 ### Grinding Stone
 * Add 1 uranium ingot bar at grinding stone along with 1 (vanilla) M67 grenade to make hyper 1 explosive grenade
