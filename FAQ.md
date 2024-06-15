@@ -1,7 +1,7 @@
 ### Quick Server Description
 _Solo gameplay with Roughly 100 mods + DayZ Expansion + Deer Isle = Dayz (survival/apocalypse/lore) + The Elder Scrolls III: Morrowind (clans/factions/quests/lore) + Far Cry Series (AI-behavior/quests) + alien & time traveler invasion_
 
-**FREQUENTLY ASKED QUESTIONS:**
+**_FREQUENTLY ASKED QUESTIONS:_**
 ## When are server restarts?
 SERVER RESTARTS every 3hrs synced to Midnight US Central Time
 
