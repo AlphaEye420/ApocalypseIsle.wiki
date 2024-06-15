@@ -7,7 +7,7 @@
 # PLANNED EVENTS
 * **JULY 1ST, 2024** SERVER WIPE
 
-# PAST LIVE EVENTS
+## PAST LIVE EVENTS
 * [Rise of the Snake Clan Part 2](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#appendix-rise-of-the-snake-clan) - March-April 2024
 * [Deceit at Duskar Hill](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#appendix-deceit-at-duskar-hill) - February 2024
 * [Escalation: The Deer Wolf War Heats Up](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#appendix-escalation-deer-wolf-war-heats-up) - December 2023
