@@ -11,6 +11,6 @@
 * [Rise of the Snake Clan Part 1](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#appendix-rise-of-the-snake-clan) - October 2023
 
 ## PLANNED EVENTS
-* JULY 1ST SERVER WIPE
+* **JULY 1ST, 2024** SERVER WIPE
 
 ![SQUARE4](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/b856e8a9-4e8e-4b89-aeff-e5e4e8e20219)
