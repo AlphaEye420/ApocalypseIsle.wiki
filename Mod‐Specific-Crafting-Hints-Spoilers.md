@@ -38,4 +38,4 @@ Here are helpful video tutorials:
 ### Grinding Stone
 * Add 1 uranium ingot bar at grinding stone along with 1 (vanilla) M67 grenade to make hyper 1 explosive grenade
 
-[Click here to learn more about forge locations](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge)
+[**Click here**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge) to learn more about forge locations.
