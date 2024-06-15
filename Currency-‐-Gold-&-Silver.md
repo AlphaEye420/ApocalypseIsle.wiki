@@ -1,4 +1,4 @@
-## Exchange Gold & Silver
+## Exchange Rate
 * SILVER NUGGET = 1
 * SILVER BAR = 10
 * GOLD NUGGET = 100
