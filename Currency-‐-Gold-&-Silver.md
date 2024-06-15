@@ -4,7 +4,7 @@
 * GOLD NUGGET = 100
 * GOLD BAR = 10000
 
-[_**Click here**)_](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-dayz-mining-system-mod) for info on Crafting Bars/Nuggets.
+[_**Click here**_](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-dayz-mining-system-mod) for info on Crafting Bars/Nuggets.
 
 ## Trading Silver for Gold
 * _Owning a propane torch, you don't need to hit an exchange trader unless you need to trade silver for gold_
