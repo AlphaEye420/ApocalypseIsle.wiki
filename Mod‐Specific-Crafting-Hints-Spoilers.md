@@ -20,7 +20,7 @@ Here are helpful video tutorials:
 * [Nitro video part 2](https://www.youtube.com/watch?v=tPHDux1cxno) - Tiers 2 and 3
 
 # @ DayZ MINING SYSTEM MOD
-## Mining Gold & Silver _(and more)_
+### Mining Gold & Silver _(and more)_
 * Silver Ore Rocks found around the entire map, spawning in random places each server restart
 * Gold Ore Rocks found in KMCU
 * Use pickaxe to mine - chance to get the metals or stones
@@ -28,10 +28,10 @@ Here are helpful video tutorials:
 * Some gems or ores may only be needed for a specific quest ~ only gold, silver, and uranium are useful otherwise.
 * Train boxcars & little wrecked boats can now be 'mined' with a pickaxe to find random items, including gold & silver
 
-## Crafting Nuggets from Stone
+### Crafting Nuggets from Stone
 * Gold and Silver fall off of ore rock as nuggets when mining with a pickaxe
 * Uranium falls off the ore rock as uranium stone, which then needs to be taken to a forge furnace and made into nuggets
-## Crafting Bars from Nuggets
+### Crafting Bars from Nuggets
 * Combine 10 silver nuggets with any propane torch (or at a forge) to make 1 silver ingot - Stack of 100 returns 10 ingots
 * Combine 100 gold nuggets with any propane torch (or at a forge) to make 1 gold ingot
 * _(unfortunately, propane level doesn't decrease)_
