@@ -3,7 +3,7 @@
 * **Navigate using the right-hand panel or topic list below**
 * You can find this information in the server book [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
 * APOCALYPSE ⚔ ISLE - DAYZ -  EXPANSION - DEER ISLE - [IP: 192.169.86.149:2302](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
-### WIKI TOPICS
+## WIKI TOPICS
 * [Server RULES](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
 * [Gameplay Features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features)
 * [Server Markers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers)
