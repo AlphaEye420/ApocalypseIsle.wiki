@@ -1,5 +1,5 @@
 ### _Quick Server Description_
-_⚔ PVP/E NO HOLDS BARRED ⚔ Solo gameplay with Roughly 100 mods + DayZ Expansion + Deer Isle = Dayz (survival/apocalypse/lore) + The Elder Scrolls III: Morrowind (clans/factions/quests/lore) + Far Cry Series (AI-behavior/quests) + alien & time traveler invasion_ + periodic server events that add to the lore permanently
+_⚔ PVP/E NO HOLDS BARRED ⚔ Solo gameplay with Roughly 100 mods + DayZ Expansion + Deer Isle = Dayz (survival/apocalypse/lore) + The Elder Scrolls III: Morrowind (clans/factions/quests/lore) + Far Cry Series (AI-behavior/quests) + alien & time traveler invasion + periodic server events that add to the lore permanently_
 
 **FREQUENTLY ASKED QUESTIONS:**
 ## When are server restarts?
