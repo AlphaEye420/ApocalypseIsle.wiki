@@ -53,7 +53,7 @@ Some quests end automatically. Some require you to talk to the original NPC that
 NO. _(DayZ Expansion Hardline mod is responsible for the reputation system, and with it servers can limit the items players use by using what is called item rarity)_  Apocalypse Isle only uses the faction reputation persistence of the Hardline mod, and NOT the item rarity. There are no plans to ever begin using item rarity.
 
 ## Is there a recipe list?
-Found at the bottom of the left-hand-side list (when first pressing B);  Press back from this page to get to it/  here are missing: Rifle Slings = 6 Rags + Sewingkit; BOW & ARROW = BOW: 1 Long Stick + 1 Rope;  Arrow: 1 Shortstick + 3 Chicken Feathers
+Found at the bottom of the left-hand-side list (when first pressing B);  Here are some missing items: Rifle Slings = 6 Rags + Sewingkit; BOW & ARROW = BOW: 1 Long Stick + 1 Rope;  Arrow: 1 Shortstick + 3 Chicken Feathers
 
 ## How do I fly a helicopter?
 [Click here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion#heli-flying-trick) for details on the best practice for Expansion heli's.
