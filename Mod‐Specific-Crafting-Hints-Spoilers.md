@@ -20,7 +20,7 @@ Here are helpful video tutorials:
 * [Nitro video part 2](https://www.youtube.com/watch?v=tPHDux1cxno) - Tiers 2 and 3
 
 # @ DayZ MINING SYSTEM MOD
-### Mining Notes:
+### Mining Notes
 * Silver Ore Rocks found around the entire map, spawning in random places each server restart
 * Gold Ore Rocks found in KMCU
 * Use pickaxe to mine - chance to get the metals or stones
