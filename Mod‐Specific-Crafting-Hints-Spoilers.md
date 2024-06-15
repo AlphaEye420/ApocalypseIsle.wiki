@@ -18,3 +18,14 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 Here are helpful video tutorials:
 * [Nitro video part 1](https://www.youtube.com/watch?v=7LaN8bTJs1M) - Tier 1
 * [Nitro video part 2](https://www.youtube.com/watch?v=tPHDux1cxno) - Tiers 2 and 3
+
+# @ DayZ MINING SYSTEM MOD
+## Crafting Nuggets from Stone
+* Gold and Silver fall off of ore rock as nuggets when mining with a pickaxe
+* Uranium falls off the ore rock as uranium stone, which then needs to be taken to a forge and made into nuggets
+## Crafting Bars from Nuggets
+* Combine 10 silver nuggets with any propane torch (or at a forge) to make 1 silver ingot - 100 silver nug stack will produce 10 ingots
+* Combine 100 gold nuggets with any propane torch (or at a forge) to make 1 gold ingot - _(unfortunately, propane level doesn't decrease)_
+* Combine 20 uranium nuggets at a forge to make 1 uranium ingot
+### Grinding Stone
+* Add 1 uranium ingot bar at grinding stone along with 1 (vanilla) M67 grenade to make hyper 1 explosive grenade
