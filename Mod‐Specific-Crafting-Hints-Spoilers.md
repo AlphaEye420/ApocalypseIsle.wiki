@@ -37,6 +37,6 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * _(unfortunately, propane level doesn't decrease)_
 * Combine 20 uranium nuggets at a forge anvil to make 1 uranium ingot
 ### Grinding Stone
-* Add 1 uranium ingot bar at grinding stone along with 1 (vanilla) M67 grenade to make hyper 1 explosive grenade
+* Add 1 uranium ingot bar at grinding stone along with 1 (vanilla) M67 grenade to make 1 hyper explosive grenade
 
 [**Click here**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge) to learn more about forge locations.
