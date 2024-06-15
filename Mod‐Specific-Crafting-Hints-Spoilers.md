@@ -16,8 +16,8 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 
 # @ BASE BUILDING PLUS v2
 Here are helpful video tutorials:
-* [Nitro video part 1](https://www.youtube.com/watch?v=7LaN8bTJs1M) - Tier 1
-* [Nitro video part 2](https://www.youtube.com/watch?v=tPHDux1cxno) - Tiers 2 and 3
+* [Nitno video part 1](https://www.youtube.com/watch?v=7LaN8bTJs1M) - Tier 1
+* [Nitno video part 2](https://www.youtube.com/watch?v=tPHDux1cxno) - Tiers 2 and 3
 
 # @ DayZ MINING SYSTEM MOD
 ### Mining Notes
