@@ -57,6 +57,6 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * Combine iron ingot bars with a hacksaw to make nails
 * Combine copper ingot bars with a hacksaw to make metal wire
 * Combine tin ingot bars with a hammer to make a metal sheets
-* Combine uranium ingot bars with a M67Grenades to make hyper explosive grenades that uncon's a large area _(artillery grenades)_
+* Combine uranium ingot bars with a M67Grenades to make hyper explosive grenades that uncon's a large area
 * Combine uranium ingot bars with any vanilla smoke grenades to make toxic chemical grenades
 * Combine uranium ingot bars with any 40mm smoke projectile grenades to make toxic chemical projectile grenades
