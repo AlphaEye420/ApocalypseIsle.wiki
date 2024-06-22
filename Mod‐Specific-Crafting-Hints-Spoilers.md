@@ -27,7 +27,7 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * There is a very rare chance to get metals when mining for stone the old vanilla way
 
 ### Mining Gemstones
-* Gemstones can be mined in secretive places - _(only find gemstone rocks, no ore rocks there)_
+* Gemstones can found and mined in secretive places - _(only find gemstone rocks there, no ore rocks present)_
 * Use pickaxe to mine - chance to get the corresponding gemstones or vanilla stones
 * Some gems may be needed for a specific quest - _(no need to go to the grinder for quests)_
 * Gems when grinded to a fine cut can be sold to hero-level traders _(that usually require a minimum reputation and/or a specific faction)_
