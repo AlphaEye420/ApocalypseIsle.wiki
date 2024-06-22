@@ -24,7 +24,7 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * Silver, Tin, Iron, and Copper Ore Rocks found around the entire map, spawning in random places each server restart
 * Uranium and Gold Ore Rocks found in KMCU & Crotch Mine
 * Use pickaxe to mine - chance to get the corresponding metal ore or vanilla stones
-* There is a very rare chance to get metal ore rocks when mining for stone the old vanilla way
+* There is a very rare chance to get metals when mining for stone the old vanilla way
 
 ### Mining Gemstones
 * Gemstones can be mined in secretive places - _(only find gemstone rocks, no ore rocks there)_
