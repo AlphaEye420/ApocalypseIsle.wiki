@@ -20,23 +20,37 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * [Nitno video part 2](https://www.youtube.com/watch?v=tPHDux1cxno) - Tiers 2 and 3
 
 # @ DayZ MINING SYSTEM MOD
-### Mining Notes
-* Silver Ore Rocks found around the entire map, spawning in random places each server restart
-* Gold Ore Rocks found in KMCU
-* Use pickaxe to mine - chance to get the metals or stones
-* There is a rare chance to get gold or silver nuggets when mining for stone the old vanilla way
-* Some gems or ores may only be needed for a specific quest ~ only gold, silver, and uranium are useful otherwise.
+### Mining Metal Ore Rocks
+* Silver, Tin, Iron, and Copper Ore Rocks found around the entire map, spawning in random places each server restart
+* Uranium and Gold Ore Rocks found in KMCU & Crotch Mine
+* Use pickaxe to mine - chance to get the corresponding metal ore or vanilla stones
+* There is a very rare chance to get metal ore rocks when mining for stone the old vanilla way
+
+### Mining Gemstones
+* Gemstones can be mined in secretive places - _(only find gemstone rocks, no ore rocks there)_
+* Use pickaxe to mine - chance to get the corresponding gemstones or vanilla stones
+* Some gems may be needed for a specific quest - _(no need to go to the grinder for quests)_
+* Gems when grinded to a fine cut can be sold to hero-level traders _(that usually require a minimum reputation and/or a specific faction)_
+
+### Mining Objects
 * Train boxcars & little wrecked boats can now be 'mined' with a pickaxe to find random items, including gold & silver
+* Use pickaxe to 'mine for hidden compartments'
 
 ### Crafting Nuggets from Stone
 * Gold and Silver fall off of ore rock as nuggets when mining with a pickaxe
-* Uranium falls off the ore rock as uranium stone, which then needs to be taken to a forge furnace and made into nuggets
+* All other metals fall off the ore rock as ore-stones, which then need to be taken to a forge furnace and made into nuggets
 ### Crafting Bars from Nuggets
-* Combine 10 silver nuggets with any propane torch (or at a forge) to make 1 silver ingot - Stack of 100 returns 10 ingots
-* Combine 100 gold nuggets with any propane torch (or at a forge) to make 1 gold ingot
-* _(unfortunately, propane level doesn't decrease)_
-* Combine 20 uranium nuggets at a forge anvil to make 1 uranium ingot
-### Grinding Stone
-* Add 1 uranium ingot bar at grinding stone along with 1 (vanilla) M67 grenade to make 1 hyper explosive grenade
+* Gold and Silver
+  * Combine 10 silver nuggets with any propane torch (or a Forge Anvil) to make 1 silver ingot - Stack of 100 returns 10 ingots
+  * Combine 100 gold nuggets with any propane torch (or a Forge Anvil) to make 1 gold ingot
+  * _(unfortunately, propane level doesn't decrease)_
+* Combine other metal nuggets at a **Forge Anvil** to make ingot bars
+### Forge Grinding Stone
+* Combine uranium ingot bars at the grinding stone to make hyper explosive grenades that uncons a large area
+* Combine gemstones to the grinding stone to 'cut' your gems into sellable product
+### Craft Items with Metal bars
+* Combine iron ingot bars with a hacksaw to make nails
+* Combine copper ingot bars with a hacksaw to make metal wire
+* Combine tin ingot bars with a hammer to make a metal sheets
 
 [**Click here**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge) to learn more about forge locations.
