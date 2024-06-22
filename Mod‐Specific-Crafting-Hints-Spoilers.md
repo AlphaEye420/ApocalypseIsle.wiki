@@ -47,7 +47,7 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
   * _(unfortunately, propane level doesn't decrease)_
 * Others: Combine 10 metal nuggets at a **Forge Anvil** to make 1 ingot bar
 ### Forge Grinding Stone
-* Combine gemstones to the grinding stone to 'cut' your gems into sellable product
+* Hold your gemstones in hand and go to the grinding stone to 'cut' your gems into sellable product
 ### Craft Items with Metal Bars
 * Combine iron ingot bars with a hacksaw to make nails
 * Combine copper ingot bars with a hacksaw to make metal wire
