@@ -48,7 +48,7 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 ### Forge Grinding Stone
 * Combine uranium ingot bars at the grinding stone to make hyper explosive grenades that uncons a large area
 * Combine gemstones to the grinding stone to 'cut' your gems into sellable product
-### Craft Items with Metal bars
+### Craft Items with Metal Bars
 * Combine iron ingot bars with a hacksaw to make nails
 * Combine copper ingot bars with a hacksaw to make metal wire
 * Combine tin ingot bars with a hammer to make a metal sheets
