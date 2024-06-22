@@ -30,7 +30,7 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * Gemstones can found and mined in secretive places - _(only find gemstone rocks there, no ore rocks present)_
 * Use pickaxe to mine - chance to get the corresponding gemstones or vanilla stones
 * Some gems may be needed for a specific quest - _(no need to go to the grinder for quests)_
-* Gems when grinded to a fine cut can be sold to hero-level traders _(that usually require a minimum reputation and/or a specific faction)_
+* Gems when grinded to a fine cut can be sold to hero-level traders _(requires a minimum reputation and/or a specific faction)_
 
 ### Mining Objects
 * Train boxcars & little wrecked boats can now be 'mined' with a pickaxe to find random items, including gold & silver
