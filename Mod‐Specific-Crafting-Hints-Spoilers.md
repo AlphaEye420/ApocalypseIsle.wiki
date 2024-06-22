@@ -46,11 +46,11 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
   * _(unfortunately, propane level doesn't decrease)_
 * Combine other metal nuggets at a **Forge Anvil** to make ingot bars
 ### Forge Grinding Stone
-* Combine uranium ingot bars at the grinding stone to make hyper explosive grenades that uncons a large area
 * Combine gemstones to the grinding stone to 'cut' your gems into sellable product
 ### Craft Items with Metal Bars
 * Combine iron ingot bars with a hacksaw to make nails
 * Combine copper ingot bars with a hacksaw to make metal wire
 * Combine tin ingot bars with a hammer to make a metal sheets
+* Combine uranium ingot bars with a M67Grenades to make hyper explosive grenades that uncons a large area
 
 [**Click here**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge) to learn more about forge locations.
