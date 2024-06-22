@@ -45,7 +45,7 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
   * Combine 10 silver nuggets with any propane torch (or Forge Anvil) to make 1 silver ingot - _(100 nuggets = 10 ingots)_
   * Combine 100 gold nuggets with any propane torch (or Forge Anvil) to make 1 gold ingot
   * _(unfortunately, propane level doesn't decrease)_
-* Others: Combine 10 metal nuggets at a **Forge Anvil** to make ingot bars
+* Others: Combine 10 metal nuggets at a **Forge Anvil** to make 1 ingot bar
 ### Forge Grinding Stone
 * Combine gemstones to the grinding stone to 'cut' your gems into sellable product
 ### Craft Items with Metal Bars
