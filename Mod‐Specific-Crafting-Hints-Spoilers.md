@@ -41,7 +41,7 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * All other metals fall off the ore rock as ore-stones, which then need to be taken to a Forge Furnace and made into nuggets
 ### Crafting Bars from Nuggets
 * Gold and Silver
-  * Combine 10 silver nuggets with any propane torch (or Forge Anvil) to make 1 silver ingot - 100 nuggets = 10 ingots
+  * Combine 10 silver nuggets with any propane torch (or Forge Anvil) to make 1 silver ingot - _(100 nuggets = 10 ingots)_
   * Combine 100 gold nuggets with any propane torch (or Forge Anvil) to make 1 gold ingot
   * _(unfortunately, propane level doesn't decrease)_
 * Combine other metal nuggets at a **Forge Anvil** to make ingot bars
