@@ -37,7 +37,7 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * Use pickaxe to 'mine for hidden compartments'
 
 ### Forge Info
-* **DO NOT NEED THE FORGE FOR GOLD & SILVER** - _Use a Propane Torch_
+* **DO NOT NEED THE FORGE FOR GOLD & SILVER**
 * **NOTE: To make bars at the forge, for efficiency, only arrive with 12 or more stones of the same ore**
 * 12 stones = 1 bar with 2 nuggets leftover _(for tin, copper, uranium, iron)_
 * [**Click here**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge) to learn more about forge locations.
@@ -46,17 +46,6 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * All other metals fall off the ore rock as ore-stones, which then need to be taken to a Forge Furnace and made into nuggets
 * **The Forge Furnace requires 4 stones to activate**, and then returns 4 nuggets in a few seconds
 #### Crafting Bars
-* Gold and Silver
-  * Combine 10 silver nuggets with any propane torch (or Forge Anvil) to make 1 silver ingot - _(100 nuggets = 10 ingots)_
-  * Combine 100 gold nuggets with any propane torch (or Forge Anvil) to make 1 gold ingot
-  * _(unfortunately, propane level doesn't decrease)_
-* Others: Combine 10 metal nuggets at a **Forge Anvil** to make 1 ingot bar
+* Combine 10 metal nuggets at a **Forge Anvil** to make 1 ingot bar
 #### Forge Grinding Stone
 * Hold your gemstones in hand and go to the grinding stone to 'cut' your gems into sellable product
-#### Craft Items with Metal Bars
-* Combine iron ingot bars with a hacksaw to make nails
-* Combine copper ingot bars with a hacksaw to make metal wire
-* Combine tin ingot bars with a hammer to make a metal sheets
-* Combine uranium ingot bars with a M67Grenades to make hyper explosive grenades that uncon's a large area
-* Combine uranium ingot bars with any vanilla smoke grenades to make toxic chemical grenades
-* Combine uranium ingot bars with any 40mm smoke projectile grenades to make toxic chemical projectile grenades
