@@ -97,7 +97,7 @@ _____
 	* EXTREME WEATHER
 	* CYCLONE WARNING!
   * It does 75% damage and damages clothes
-  * Survive it or get back to your body as a fresh-spawn to find precious gems spawned that you can sell at Sunset Market
+  * Survive it or get back to your dead body to find precious gems spawned that you can sell at Sunset Market
 * **NEW HIDDEN BIRD CLAN WEAPON CACHE:** 
   * The Bird Clans have teamed together to make a stash of weapons which they guard with their ability to unleash lethal animals (and mutants)
   * Full of things you don't want to be around that have a special spawning style via triggers
