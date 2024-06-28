@@ -29,7 +29,7 @@ Also in the book, there is very detailed lore that goes with the server's AI set
 ~ [Click for a DayZ Audiobook complete with this original lore
 ![Youtube logo](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/1e946786-7164-45c4-8a12-62cfb3c7a2d0)](https://youtu.be/AkWqUiy1ECg)
 
-### Credits
+## Credits
 * Server was created by admin, Alpha Eye, with no repacking of mods and no monetization whatsoever.  Every player has access to the same perks and items with no priority
 * Detailed Lore was written by ChatGPT MARCH 14th Version, guided and filtered by Alpha Eye (75% of the lore is AI written for sure) - then, edited by Alpha Eye
 * Alpha & Beta Testing done by Ace Ironsight & Alpha Eye
