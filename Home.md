@@ -128,4 +128,4 @@ _____
   * ~ _sorry no more temple spawning (for now)_
 * **Adjusted No-Build Zones** to better reflect Deer Isle Lore _(and new hidden map items added ;)_
 * **Claymore mines & fireworks** can now be deployed in other players' territories _(most traps were already possible)_
-* **DEBUGED and REFRESHED: AI & Trader Loadouts, Loot Crates, Strongrooms & Airdrops** ~ repaired, removed & replaced items
+* **DEBUGED, REPAIRED and REFRESHED: AI & Trader Loadouts, Loot Crates, Strongrooms & Airdrops**
