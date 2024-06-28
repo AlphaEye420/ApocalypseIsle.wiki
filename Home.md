@@ -117,7 +117,7 @@ _____
 * **TRADERS:** 
     * Prices have been updated to **FIXED pricing except for base building supplies** that get more expensive in low stock _(everything was sliding scale last wipe)_
     * Left hand server marker list when using the 'M' map - places with multiple traders renamed to a "market" instead of named after one of the traders
-* **LOOT:** The variety of items that spawn in certain places has been slightly expanded for a slightly refreshed looting experience
+* **LOOT:** The variety of items that spawn in certain places has been slightly expanded for a refreshed looting experience
 * **Civilians:** Chance to now spawn around certain town/village landmarks - _less chance to see them in 'wild'_
 * **Firefighters AI:** Now belong to the 'YeetBrigade' faction along with the Saints Guard ~ These are melee-only 'Guard' faction AI
   * Firefighters no longer belong to the 'Civilian' faction
