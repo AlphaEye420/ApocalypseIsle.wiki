@@ -1,4 +1,4 @@
-# WELCOME to APOCALYPSE ⚔ ISLE
+# Welcome to APOCALYPSE ⚔ ISLE
 * This wiki contains details about specific things a player can do on the server
 * **Navigate using the right-hand panel or topic list below**
 * You can find this information in the server book [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
