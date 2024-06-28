@@ -104,7 +104,7 @@ _____
   * But, maybe death tourism is your thing? Then find Cygnus at Archipelago Castle to get the quest to find the base and take it's loot
 * **Quests:**
   * Added 4 simple quests that can be taken from anyone regardless of faction or reputation
-  * Added 3 quests to help people find the locations that go to server lore (big loot places)_
+  * Added 3 quests to help people find the locations that go to server lore _(good loot places)_
   * _In the last 12 months: 2 removed quests and 29 new quests - or about 2-3 new quests added a month on average, now totaling 67 quests map-wide_
   * _Though a few quests are just simple DayZ Expansion block quests, many are aimed at leading you around the map to our server's customized locations_
 * **Mining & Crafting Abilities and Mining Trader**: 
