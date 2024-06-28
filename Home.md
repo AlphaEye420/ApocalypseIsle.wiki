@@ -37,6 +37,7 @@ Also in the book, there is very detailed lore that goes with the server's AI set
 * The main menu music was written by Steve Oxen and is called 'Behind You'.  The music found at our traders was written by these artists: Steve Oxen, Myuu, YVHNII, David Fesliyan, Serge Quadrado, Tim Kulig, Klangsegler, & Dez ~ Permission granted royalty free for non-monetized use
 
 ![AprilBook](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/a6c233fb-89a1-4e16-8bae-6b7c4185af36)
+_____
 ## JULY 1st WIPE DETAILS:
 * Wipes occur on the 1st of January & July ~ _(or if an update to the game requires a wipe)_
 * Wipes clear player placed data to speed up the server, as well as provide a way to add features that aren't possible whilst players keep all of their things
