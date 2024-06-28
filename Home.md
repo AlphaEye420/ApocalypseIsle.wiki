@@ -52,7 +52,7 @@ _____
   * **CrocosQuads**
   * **Crown Vics removed _except_ cops**
   * **Ford Raptors solid colors _only_ removed** - _others remain_
-* **Base Fortifications:** A lesser used mods by players overall, making it a target for removal
+* **Base Fortifications:** A lesser used mod by players overall, making it a target for removal
 * **Geb Floura Fauna:**  _Too long since update & look terrible now_
 * **Metro Watch:** _A bug when picking it up off of the ground crashes clients' game_
 * **GUNS:** Several mods have had their guns removed form loot pool, & trader inventories, (_without removing the mods_)
