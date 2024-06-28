@@ -113,7 +113,7 @@ _____
 ### CHANGING:
 * **VEHICLE CHANGES:**
   * **DAMAGE HAS BEEN TURNED BACK ON!!** ~ repair items have been kicked back up in the loot pool & more readily available at traders
-  * **Vehicles can now be bought** ~ if you have enough reputation from the right faction ~ parts are still available to all players, but the purchasing of some vehicles will be done at faction bases while others at normal traders
+  * **Vehicles can now be bought** ~ if you have enough reputation from the right faction ~ parts are still available to all players, but the purchasing of some vehicles will be done at clan bases while others at normal traders
 * **TRADERS:** 
     * Prices have been updated to **FIXED pricing except for base building supplies** that get more expensive in low stock _(everything was sliding scale last wipe)_
     * Left hand server marker list when using the 'M' map - places with multiple traders renamed to a "market" instead of named after one of the traders
