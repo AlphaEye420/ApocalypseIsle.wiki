@@ -105,7 +105,7 @@ _____
 * **Quests:**
   * Added 4 simple quests that can be taken from anyone regardless of faction or reputation
   * Added 3 quests to help people find the locations that go to server lore _(good loot places)_
-  * _In the last 12 months: 2 removed quests and 29 new quests - or about 2-3 new quests added a month on average, now totaling 67 quests map-wide_
+  * _In the last 12 months: 2 removed quests and 29 new quests - now totaling 67 quests map-wide_
   * _Though a few quests are just simple DayZ Expansion block quests, many are aimed at leading you around the map to our server's customized locations_
 * **Mining & Crafting Abilities and Mining Trader**: 
   * MANY New things to mine, though, it is up to players to figure out what to do with the new ores using the book or [server-wiki mining section](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-dayz-mining-system-mod)
