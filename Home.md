@@ -89,7 +89,7 @@ _____
 * **Heli/Boat/Car/Animal/Zombie Spawns:** A small amount of locations added to existing places for each
 * **Hospital, Police & Fire Station AI Patrols:** In larger city locations, police stations will have a chance to spawn a small police detail; similarly, fire stations may have firefighters on duty, the hospital nurses may or may not be infected
 * **Bandits on the Rails:** Civilian Bandits (Raiders faction) now prefer train related areas of the map - & players can find new train cars & boxcar loot 
-* **AI DYNAMIC EVENTS:** There are now heli/spacecraft events that are guarded by AI instead of zombies _(in addition to the vanilla crash sites)_
+* **AI DYNAMIC EVENTS:** There are now heli/spacecraft events that are guarded by AI instead of zombies _(in addition to the vanilla zombie crash sites)_
 * **THUNDERSTRUCK MOD:** 
   * There is a 1% chance to get hit by lightning when the rain and clouds are at a peak level at the same time
   * First of all, it is rare to get a storm strong enough, but here are the chimes to look out for in your game messages:
