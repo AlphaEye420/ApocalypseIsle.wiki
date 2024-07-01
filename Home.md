@@ -45,7 +45,7 @@ _____
 * **All Map Spawns Restarted from Empty Map**
 * **All Players Return to 0 Reputation Washashore Faction**
 * **_Nothing of a player's gear or vehicles carries through from the last wipe_**
-### REMOVING:
+### REMOVED:
 * **Vehicle Stuff Removed:** _- keeping things a little dirtier w/ character now_
   * **RT Razors**
   * **Ford Pickups**
@@ -79,7 +79,7 @@ _____
 	* MP9: SNAFU
 	* MPX: Expansion
   * _Models not listed are unchanged from last wipe - attachments were not removed as some can go on other guns_
-### ADDING:
+### ADDED:
 * **Vehicle Stuff ADDED:**
    * **CAN AMS 4-wheelers - and select skins by our buddy Blaze!!**
    * **Ram50 Trucks - select skins only**
@@ -89,6 +89,7 @@ _____
 * **Heli/Boat/Car/Animal/Zombie Spawns:** A small amount of locations added to existing places for each
 * **Hospital, Police & Fire Station AI Patrols:** In larger city locations, police stations will have a chance to spawn a small police detail; similarly, fire stations may have firefighters on duty, the hospital nurses may or may not be infected
 * **Bandits on the Rails:** Civilian Bandits (Raiders faction) now prefer train related areas of the map - & players can find new train cars & boxcar loot 
+* **AI DYNAMIC EVENTS:** There are now heli/spacecraft events that are guarded by AI instead of zombies _(in addition to the vanilla crash sites)_
 * **THUNDERSTRUCK MOD:** 
   * There is a 1% chance to get hit by lightning when the rain and clouds are at a peak level at the same time
   * First of all, it is rare to get a storm strong enough, but here are the chimes to look out for in your game messages:
@@ -110,7 +111,7 @@ _____
 * **Mining & Crafting Abilities and Mining Trader**: 
   * MANY New things to mine, though, it is up to players to figure out what to do with the new ores using the book or [server-wiki mining section](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-dayz-mining-system-mod)
   * _(Mining trader found at Sunset Market)_
-### CHANGING:
+### CHANGED:
 * **VEHICLE CHANGES:**
   * **DAMAGE HAS BEEN TURNED BACK ON!!** ~ repair items have been kicked back up in the loot pool & more readily available at traders
   * **Vehicles can now be bought** ~ if you have enough reputation from the right faction ~ parts are still available to all players, but the purchasing of some vehicles will be done at clan bases while others at normal traders
