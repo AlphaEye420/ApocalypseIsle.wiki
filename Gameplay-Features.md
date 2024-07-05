@@ -35,6 +35,7 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
     * EXTREME WEATHER
     * CYCLONE WARNING!
   * Look for this warning that a strike would be currently possible
+
 ![Screenshot 2024-07-04 215353](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/98b4cfa6-f7d2-4f5d-b82a-86ff4e2cf295)
   * It does 75% damage and damages clothes
   * Survive it or get back to your dead body to find precious gems spawned that you can sell at Sunset Market
