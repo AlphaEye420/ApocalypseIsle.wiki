@@ -24,3 +24,12 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 * There is an X-wing hidden with a possible Jedi Spawn
 * Loot, AI, and vehicles are custom for this server ~ designed to have different loot in different parts of the map, and different skins of vehicles as well ~ AI follows the same logic where you don't really see the same AI Patrols everywhere you go ~ ALL OF THESE CYCLE/ROTATE as well, so where you may be one week will be different another
 * Part of the point of taking faction quests is to be led towards the custom locations for our server that you won't find anywhere else
+* **THUNDERSTRUCK MOD:** 
+  * There is a 1% chance to get hit by lightning when the rain and clouds are at a peak level at the same time
+  * First of all, it is rare to get a storm strong enough, but here are the chimes to look out for in your game messages:
+    * RAIN STORM - _very rare it would produce a strike to players_
+	* STORM WARNING
+	* EXTREME WEATHER
+	* CYCLONE WARNING!
+  * It does 75% damage and damages clothes
+  * Survive it or get back to your dead body to find precious gems spawned that you can sell at Sunset Market
