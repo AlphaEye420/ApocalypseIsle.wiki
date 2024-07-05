@@ -24,6 +24,9 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 * There is an X-wing hidden with a possible Jedi Spawn
 * Loot, AI, and vehicles are custom for this server ~ designed to have different loot in different parts of the map, and different skins of vehicles as well ~ AI follows the same logic where you don't really see the same AI Patrols everywhere you go ~ ALL OF THESE CYCLE/ROTATE as well, so where you may be one week will be different another
 * Part of the point of taking faction quests is to be led towards the custom locations for our server that you won't find anywhere else
+## Weather
+* Complete Overhaul to Weather - Custom Server Side Only Mod 
+* The weather will chime to you what to expect in lower left text
 * **THUNDERSTRUCK MOD:** 
   * There is a 1% chance to get hit by lightning when the rain and clouds are at a peak level at the same time
   * First of all, it is rare to get a storm strong enough, but here are the chimes to look out for in your game messages:
