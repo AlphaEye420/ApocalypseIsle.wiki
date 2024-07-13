@@ -11,7 +11,9 @@ SERVER RESTARTS every 3hrs synced to Midnight US Central Time
 Exchanges are found at Eli's ammo shop in Newhaven and Portland, or see Rolf in Sunset Cross or Francis in Stonington.  Maria, dressed in black, is in the back of these shops ready to trade gold and silver. 
 
 ## Why 2 codelock types?
-A DayZ update made it to where some code locks won't work on some items.  [Click Here for details on using codelocks](https://youtu.be/rdjFNHbVztg)
+
+A DayZ Expansion update made it to where some code locks won't work on some items, **but we made it to where you can switch between the two types by combining one with a screwdriver!**
+[Click Here for a detailed video on using codelocks](https://youtu.be/rdjFNHbVztg)
 
 ## Do I have to sleep?
 Yes, sleep by a fire in a tent or cabin at night, and you will get to 100% energy, otherwise your max is capped when you sleep.  To sleep hold period key and select poses then lie down ~ Some drinks or meds may replenish your energy without sleeping.  You can find more information on sleep under "Tiredness" in the Illness section of the book.
