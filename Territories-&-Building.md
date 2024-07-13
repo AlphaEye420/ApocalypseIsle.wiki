@@ -9,7 +9,7 @@ Cover vehicles with camonets (use only the dark camo net that says 'camonet') or
 ### Cement Mixers and Forge
 Base Building Plus Cement Mixers are not marked on the map for camping reasons.  The exact locations are never shared, however, here are the FIVE (5) areas to look:  Westbrook, Swanville, Stonington Industrial, Threepwood, Deep Water Industrial.  You will also find a forge there to use with your mined goods.
 ### CODELOCKS
-Dark colored icon with light colored GUI is EXPANSION code locks for doors you create with sticks and rope.  Light colored icon with RED colored GUI is Codelock mod for BBP doors and tents.  [Click Here for details on using codelocks](https://youtu.be/rdjFNHbVztg)
+You can switch between the two types by combining one with a screwdriver! ~ Dark colored icon with light colored GUI is EXPANSION code locks for doors you create with sticks and rope.  Light colored icon with RED colored GUI is Codelock mod for BBP doors and tents.  [Click Here for details on using codelocks](https://youtu.be/rdjFNHbVztg)
 
 # HOW TO MAKE A TERRITORY
 
