@@ -13,6 +13,7 @@ Exchanges are found at Eli's ammo shop in Newhaven and Portland, or see Rolf in 
 ## Why 2 codelock types?
 
 A DayZ Expansion update made it to where some code locks won't work on some items, **but we made it to where you can switch between the two types by combining one with a screwdriver!**
+
 [Click Here for a detailed video on using codelocks](https://youtu.be/rdjFNHbVztg)
 
 ## Do I have to sleep?
