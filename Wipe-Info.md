@@ -5,16 +5,6 @@
 * **All Map Spawns Restarted from Empty Map**
 * **All Players Return to 0 Reputation Washashore Faction**
 * **_Nothing of a player's gear or vehicles carries through from the last wipe_**
-### REMOVED:
-* **Vehicle Stuff Removed:** _- keeping things a little dirtier w/ character now_
-  * **RT Razors**
-  * **Ford Pickups**
-  * **CrocosQuads**
-  * **Crown Vics removed _except_ cops**
-  * **Ford Raptors solid colors _only_ removed** - _others remain_
-* **Base Fortifications:** A lesser used mod by players overall, making it a target for removal
-* **Geb Floura Fauna:**  _Too long since update & look terrible now_
-* **Metro Watch:** _A bug when picking it up off of the ground crashes clients' game_
 * **GUNS:** Several mods have had their guns removed form loot pool, & trader inventories, (_without removing the mods_)
   * _the duplicates were never needed, but it was good to have them all for awhile to try with AI_ 
   * **Guns of these models were REMOVED *IF NOT* LISTED BELOW** --  
@@ -40,6 +30,16 @@
     * MPX: Expansion
     * MAR10: Tactical Flava
   * _Models not listed are unchanged from last wipe - attachments were not removed as some can go on other guns_
+### REMOVED:
+* **Vehicle Stuff Removed:** _- keeping things a little dirtier w/ character now_
+  * **RT Razors**
+  * **Ford Pickups**
+  * **CrocosQuads**
+  * **Crown Vics removed _except_ cops**
+  * **Ford Raptors solid colors _only_ removed** - _others remain_
+* **Base Fortifications:** A lesser used mod by players overall, making it a target for removal
+* **Geb Floura Fauna:**  _Too long since update & look terrible now_
+* **Metro Watch:** _A bug when picking it up off of the ground crashes clients' game_
 ### ADDED:
 * **Vehicle Stuff ADDED:**
    * **CAN AMS 4-wheelers - and select skins by our buddy Blaze!!**
