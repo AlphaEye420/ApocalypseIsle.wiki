@@ -24,21 +24,22 @@
     * SCAR H's: SNAFU
     * SCAR L's: Tactical Flava
     * RPD's: SNAFU
-	* M4A1's: Tactical Flava
-	* M14/M1A's: Tactical Flava
-	* M16's: Expansion
+    * M4A1's: Tactical Flava
+    * M14/M1A's: Tactical Flava
+    * M16's: Expansion
     * AK74's: Tactical Flava
     * AKM's: Tactical Flava
-	* PKP's: SNAFU
-	* PKM's: Tactical Flava
-	* P90's: DeerIsle/ESP
-	* Kar98's: Quadlocks
-	* M1 Gar&'s: SNAFU
-	* Agram's: DeerIsle/ESP
-	* MP5: Vanilla + Expansion
-	* MP7: SNAFU
-	* MP9: SNAFU
-	* MPX: Expansion
+    * PKP's: SNAFU
+    * PKM's: Tactical Flava
+    * P90's: DeerIsle/ESP
+    * Kar98's: Quadlocks
+    * M1 Gar&'s: SNAFU
+    * Agram's: DeerIsle/ESP
+    * MP5: Vanilla + Expansion
+    * MP7: SNAFU
+    * MP9: SNAFU
+    * MPX: Expansion
+    * MAR10: Tactical Flava
   * _Models not listed are unchanged from last wipe - attachments were not removed as some can go on other guns_
 ### ADDED:
 * **Vehicle Stuff ADDED:**
