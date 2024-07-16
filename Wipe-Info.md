@@ -1,5 +1,5 @@
 * Wipes occur on the 1st of January & July ~ _(or if an update to the game requires a wipe)_
-* Wipes clear player placed data to speed up the server, as well as provide a way to add features that aren't possible whilst players keep all of their things
+* Wipes clear player placed data to speed up the server, as well as provide a way to add features that aren't possible to add whilst players keep all of their things
 # JULY 1st WIPE DETAILS:
 * **All Trader Inventories Reset**
 * **All Map Spawns Restarted from Empty Map**
