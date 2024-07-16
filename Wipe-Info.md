@@ -6,8 +6,8 @@
 * **All Players Return to 0 Reputation Washashore Faction**
 * **_Nothing of a player's gear or vehicles carries through from the last wipe_**
 ### GUNS
-Several mods have had their guns removed form loot pool, & trader inventories, (_without removing the mods_)
-  * _the duplicates were never needed, but it was good to have them all for awhile to try with AI_ 
+  * Several mods have had their guns removed form loot pool, & trader inventories, (_without removing the mods_)
+  * _The duplicates were never needed, but it was good to have them all for awhile to try with AI_ 
   * **Guns of these models were REMOVED *IF NOT* LISTED BELOW** --  
   * ___KEEPING___:
     * SR25's: SNAFU
