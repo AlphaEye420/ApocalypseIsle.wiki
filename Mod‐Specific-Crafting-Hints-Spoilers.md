@@ -1,3 +1,5 @@
+Crafting help is featured in the lower left of the in-game ('B' key) book.
+
 # @ DNA KEYCARDS
 ### General Information
 * _The small (1 inventory spot) keycards go to Deer Isle Map Hidden Quests ~ secrets for players to find out elsewhere_
