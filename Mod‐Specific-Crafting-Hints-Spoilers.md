@@ -45,7 +45,7 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * **NOTE: To make bars at the forge, for efficiency, only arrive with 12 or more stones of the same ore**
 * 12 stones = 1 bar with 2 nuggets leftover
 * [**Click here**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge) to learn more about forge locations.
-#### Forge Grinding Stone
+### Forge Grinding Stone
 * Hold your gemstones in hand and go to the grinding stone to 'cut' your gems into sellable product
 * Mining & Gem Traders are found in various places around the map ~ sell gems for good coin
 ### Crafting Nuggets
