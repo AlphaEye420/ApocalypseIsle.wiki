@@ -67,3 +67,12 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * Combine uranium ingot bars with any vanilla smoke grenades to make toxic chemical grenades
 * Combine uranium ingot bars with any 40mm smoke projectile grenades to make toxic chemical projectile grenades
 * Combine uranium ingot bars with any M203 smoke projectile grenades to make HE projectile grenades
+## Non-Vanilla Craft-able Items
+* Screwdriver + Expansion Code Lock  =  Regular Code Lock
+* Screwdriver + Regular Code Lock  =  Expansion Code Lock
+* Any Gas Canister + Pipe  =  Blow Torch
+* 70 Nails + Paper  =  Nailbox
+* Metal or Barbed Wire + Pliers or Hacksaw  =  24 Nails
+* 4 Nettings + Plant Material  =  Camonet
+* 6 Rags + Sewing Kit  =  Bandage Dressing
+* Metal Plate + Metal Wire or Rope  =  Barrel
