@@ -37,9 +37,6 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 ### Mining Objects
 * Certain train boxcars & little wrecked boats can now be 'mined' to find random items, including gold & silver
 * Use pickaxe to 'mine for hidden compartments'
-#### Forge Grinding Stone
-* Hold your gemstones in hand and go to the grinding stone to 'cut' your gems into sellable product
-* Mining & Gem Traders are found in various places around the map ~ sell gems for good coin
 
 # General Crafting Info
 
@@ -48,18 +45,21 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * **NOTE: To make bars at the forge, for efficiency, only arrive with 12 or more stones of the same ore**
 * 12 stones = 1 bar with 2 nuggets leftover
 * [**Click here**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge) to learn more about forge locations.
-#### Crafting Nuggets
+#### Forge Grinding Stone
+* Hold your gemstones in hand and go to the grinding stone to 'cut' your gems into sellable product
+* Mining & Gem Traders are found in various places around the map ~ sell gems for good coin
+### Crafting Nuggets
 * Gold and Silver fall off of ore rock as nuggets when mining with a pickaxe
 * All other metals fall off the ore rock as ore-stones, which then need to be taken to a Forge Furnace and made into nuggets
 * **The Forge Furnace requires 4 stones to activate**, and then returns 4 nuggets in a few seconds
-#### Crafting Bars
+### Crafting Bars
 * Gold and Silver
   * Combine 10 silver nuggets with any propane torch to make 1 silver ingot - _(100 nuggets = 10 ingots)_
   * Combine 100 gold nuggets with any propane torch to make 1 gold ingot
   * _(unfortunately, propane level doesn't decrease)_
   * See [Currency Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Currency-%E2%80%90-Gold-&-Silver)
 * Others: Combine 10 metal nuggets at a **Forge Anvil** to make 1 ingot bar
-#### Craft Items with Metal Bars
+## Craft Items with Metal Bars
 * Combine iron ingot bars with any propane torch to make nails
 * Combine copper ingot bars with any propane torch to make metal wire
 * Combine tin ingot bars with any propane torch to make a metal sheets
