@@ -38,12 +38,13 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * Certain train boxcars & little wrecked boats can now be 'mined' to find random items, including gold & silver
 * Use pickaxe to 'mine for hidden compartments'
 
+# General Crafting Info
+
 ### Forge Info
 * _**DO NOT NEED THE FORGE FOR GOLD & SILVER**  -  Use a Propane Torch_
 * **NOTE: To make bars at the forge, for efficiency, only arrive with 12 or more stones of the same ore**
 * 12 stones = 1 bar with 2 nuggets leftover
 * [**Click here**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge) to learn more about forge locations.
-# General Crafting Info
 #### Crafting Nuggets
 * Gold and Silver fall off of ore rock as nuggets when mining with a pickaxe
 * All other metals fall off the ore rock as ore-stones, which then need to be taken to a Forge Furnace and made into nuggets
