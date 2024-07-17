@@ -37,6 +37,9 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 ### Mining Objects
 * Certain train boxcars & little wrecked boats can now be 'mined' to find random items, including gold & silver
 * Use pickaxe to 'mine for hidden compartments'
+#### Forge Grinding Stone
+* Hold your gemstones in hand and go to the grinding stone to 'cut' your gems into sellable product
+* Mining & Gem Traders are found in various places around the map ~ sell gems for good coin
 
 # General Crafting Info
 
@@ -56,9 +59,6 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
   * _(unfortunately, propane level doesn't decrease)_
   * See [Currency Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Currency-%E2%80%90-Gold-&-Silver)
 * Others: Combine 10 metal nuggets at a **Forge Anvil** to make 1 ingot bar
-#### Forge Grinding Stone
-* Hold your gemstones in hand and go to the grinding stone to 'cut' your gems into sellable product
-* Mining & Gem Traders are found in various places around the map ~ sell gems for good coin
 #### Craft Items with Metal Bars
 * Combine iron ingot bars with any propane torch to make nails
 * Combine copper ingot bars with any propane torch to make metal wire
