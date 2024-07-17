@@ -9,7 +9,7 @@
   * Several mods have had their guns removed form loot pool, & trader inventories, (_without removing the mods_)
   * _The duplicates were never needed, but it was good to have them all for awhile to try with AI_ 
   * **Guns of these models were REMOVED *IF NOT* LISTED BELOW** --  
-  * ___KEEPING___:
+  * ___KEPT GUNS:___:
     * Agram's: DeerIsle/ESP
     * AK74's: Tactical Flava
     * AKM's: Tactical Flava
