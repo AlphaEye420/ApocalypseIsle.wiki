@@ -10,28 +10,28 @@
   * _The duplicates were never needed, but it was good to have them all for awhile to try with AI_ 
   * **Guns of these models were REMOVED *IF NOT* LISTED BELOW** --  
   * ___KEEPING___:
-    * SR25's: SNAFU
-    * SCAR H's: SNAFU
-    * SCAR L's: Tactical Flava
-    * RPD's: SNAFU
-    * M4A1's: Tactical Flava
-    * M14/M1A's: Tactical Flava
-    * M16's: Expansion
+    * Agram's: DeerIsle/ESP
     * AK74's: Tactical Flava
     * AKM's: Tactical Flava
-    * PKP's: SNAFU
-    * PKM's: Tactical Flava
-    * P90's: DeerIsle/ESP
+    * AWM: SNAFU
     * Kar98's: Quadlocks
     * M1 Gar&'s: SNAFU
-    * Agram's: DeerIsle/ESP
+    * M14/M1A's: Tactical Flava
+    * M16's: Expansion
+    * M249: SNAFU
+    * M4A1's: Tactical Flava
+    * MAR10: Tactical Flava
     * MP5: Vanilla + Expansion
     * MP7: SNAFU
     * MP9: SNAFU
     * MPX: Expansion
-    * MAR10: Tactical Flava
-    * M249: SNAFU
-    * AWM: SNAFU
+    * P90's: DeerIsle/ESP
+    * PKM's: Tactical Flava
+    * PKP's: SNAFU
+    * RPD's: SNAFU
+    * SCAR H's: SNAFU
+    * SCAR L's: Tactical Flava
+    * SR25's: SNAFU
   * _Models not listed are unchanged from last wipe - attachments were not removed as some can go on other guns_
 ### REMOVED:
 * **Vehicle Stuff Removed:** _- keeping things a little dirtier w/ character now_
