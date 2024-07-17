@@ -30,6 +30,8 @@
     * MP9: SNAFU
     * MPX: Expansion
     * MAR10: Tactical Flava
+    * M249: SNAFU
+    * AWM: SNAFU
   * _Models not listed are unchanged from last wipe - attachments were not removed as some can go on other guns_
 ### REMOVED:
 * **Vehicle Stuff Removed:** _- keeping things a little dirtier w/ character now_
