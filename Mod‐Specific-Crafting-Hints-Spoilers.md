@@ -58,7 +58,7 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * Others: Combine 10 metal nuggets at a **Forge Anvil** to make 1 ingot bar
 #### Forge Grinding Stone
 * Hold your gemstones in hand and go to the grinding stone to 'cut' your gems into sellable product
-* Mining & Gem Trader is found ONLY in Sunset Cross - _(You may need chem-pro garb!)_
+* Mining & Gem Traders are found in various places around the map ~ sell gems for good coin
 #### Craft Items with Metal Bars
 * Combine iron ingot bars with any propane torch to make nails
 * Combine copper ingot bars with any propane torch to make metal wire
