@@ -76,3 +76,6 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * 4 Nettings + Plant Material  =  Camonet
 * 6 Rags + Sewing Kit  =  Bandage Dressing
 * Metal Plate + Metal Wire or Rope  =  Barrel
+
+**FIND MOST CRAFTING HELP IN GAME BY PRESSING 'B' (THE BOOK)**
+![Screenshot 2024-07-17 222615](https://github.com/user-attachments/assets/5a3174c5-14d8-47a5-8bde-a1799eed751d)
