@@ -72,7 +72,6 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * Screwdriver + Regular Code Lock  =  Expansion Code Lock
 * Any Gas Canister + Pipe  =  Blow Torch
 * 70 Nails + Paper  =  Nailbox
-* Metal or Barbed Wire + Pliers or Hacksaw  =  24 Nails
 * 4 Nettings + Plant Material  =  Camonet
 * 6 Rags + Sewing Kit  =  Bandage Dressing
 * Metal Plate + Metal Wire or Rope  =  Barrel
