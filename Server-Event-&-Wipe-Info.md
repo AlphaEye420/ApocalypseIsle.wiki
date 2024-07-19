@@ -12,8 +12,8 @@ None currently - working on AI Mission (Lower Server Marker) Events - plan for m
 * [Deceit at Duskar Hill](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#appendix-deceit-at-duskar-hill) - February 2024
 * [Escalation: The Deer Wolf War Heats Up](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#appendix-escalation-deer-wolf-war-heats-up) - December 2023
 * [Rise of the Snake Clan Part 1](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#appendix-rise-of-the-snake-clan) - October 2023
+_____
 ![loading_screen_ICON](https://github.com/user-attachments/assets/7189362b-3f0c-4ac7-8858-ddbef9b46f5d)
-
 _____
 # SERVER WIPE
 * Wipes occur on the 1st of January & July ~ _(or if an update to the game requires a wipe)_
