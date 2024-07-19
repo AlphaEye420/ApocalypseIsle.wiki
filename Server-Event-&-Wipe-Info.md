@@ -4,10 +4,10 @@
 * The subjects and locations in the lore match the map, and sometimes the map items stay permanently beyond the events, and other times you will only see these things on your journey during the event (for example bonfires, camps of AI, or Christmas Trees)
 * The details of the individual server events based on the server's lore can be found in other sections of the book
 
-# PLANNED EVENTS
+## PLANNED EVENTS
 None currently - working on AI Mission (Lower Server Marker) Events - plan for more variety of these in the coming restarts.
 
-# PAST LIVE EVENTS
+## PAST LIVE EVENTS
 * [Rise of the Snake Clan Part 2](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#appendix-rise-of-the-snake-clan) - March-April 2024
 * [Deceit at Duskar Hill](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#appendix-deceit-at-duskar-hill) - February 2024
 * [Escalation: The Deer Wolf War Heats Up](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#appendix-escalation-deer-wolf-war-heats-up) - December 2023
