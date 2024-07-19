@@ -60,10 +60,10 @@ Found at the bottom of the left-hand-side list (when first pressing B);  Here ar
 
 ## How do I fly a helicopter?
 [Click here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion#heli-flying-trick) for details on the best practice for Expansion heli's.
-
+# Server Wipe Information
 * Wipes occur on the 1st of January & July ~ _(or if an update to the game requires a wipe)_
 * Wipes clear player placed data to speed up the server, as well as provide a way to add features that are impossible to add whilst players keep all of their things
-# JULY 1st WIPE DETAILS:
+## JULY 1st WIPE DETAILS:
 * **All Trader Inventories Reset**
 * **All Map Spawns Restarted from Empty Map**
 * **All Players Return to 0 Reputation Washashore Faction**
