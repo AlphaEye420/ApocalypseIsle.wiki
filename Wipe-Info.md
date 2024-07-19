@@ -17,7 +17,6 @@
     * Kar98's: Quadlocks
     * M1 Gar&'s: SNAFU
     * M14/M1A's: Tactical Flava
-    * M16's: Expansion
     * M249: SNAFU
     * M4A1's: Tactical Flava
     * MAR10: Tactical Flava
