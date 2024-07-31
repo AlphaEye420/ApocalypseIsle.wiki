@@ -118,6 +118,8 @@ _____
 
 [Quests]
 
+[Recipes]
+
 [Recruits](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#recruits-attack-their-old-group)
 
 [Reputation Score](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-reputation-score)
