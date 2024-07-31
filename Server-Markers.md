@@ -10,5 +10,7 @@ AI CLAN BASES colorized by armband, with some bases also having a quest giving N
 CIVILIAN HANGOUTS - Many AI to interact & possibly recruit - police protected
 ### BRONZE SERVER MARKERS
 TRADERS - found at each town market, each buying & selling their own collections - possibly lightly guarded
+### BRIGHT-RED AI MISSION MARKERS
+AI MISSIONS can be tough to complete, but do gear up players - ALWAYS FOUND LAST IN THE LIST below the server markers _IF_ one currently exists
 ### BRIGHT-RED AIRDROP MARKERS
 AIRDROPS can QUICKLY gear up players - ALWAYS FOUND LAST IN THE LIST below the server markers _IF_ one currently exists
