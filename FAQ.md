@@ -10,6 +10,9 @@ SERVER RESTARTS every 3hrs synced to Midnight US Central Time
 
 Exchanges are found at Eli's ammo shop in Newhaven and Portland, or see Rolf in Sunset Cross or Francis in Stonington.  Maria, dressed in black, is in the back of these shops ready to trade gold and silver. 
 
+## How do I see the in-game time?
+Buy or loot the alarm clock, or the desk clock.  The time on these is correct for in-game.
+
 ## Why 2 codelock types?
 
 A DayZ Expansion update made it to where some code locks won't work on some items, **but we made it to where you can switch between the two types by combining one with a screwdriver!**
