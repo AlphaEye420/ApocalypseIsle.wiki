@@ -118,7 +118,7 @@ _____
 
 [Quests]
 
-[Recipes]
+[Recipes](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#is-there-a-recipe-list)
 
 [Recruits](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#recruits-attack-their-old-group)
 
