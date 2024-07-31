@@ -38,3 +38,5 @@ Also in the book, there is very detailed lore that goes with the server's AI set
 
 ![AprilBook](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/a6c233fb-89a1-4e16-8bae-6b7c4185af36)
 _____
+
+# Index of Server Related Terms
