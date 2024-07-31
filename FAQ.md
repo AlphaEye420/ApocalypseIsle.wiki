@@ -59,7 +59,7 @@ NO. _(DayZ Expansion Hardline mod is responsible for the reputation system, and 
 However, we use an 18 tier system to spread the loot from easy to get to hard to get.  Airdrops, quests, keycards, and missions can get you even better loot.
 
 ## Is there a recipe list?
-Found at the bottom of the left-hand-side list (when first pressing B);  Here are some missing items: Rifle Slings = 6 Rags + Sewingkit; BOW & ARROW = BOW: 1 Long Stick + 1 Rope;  Arrow: 1 Shortstick + 3 Chicken Feathers
+Found at the bottom of the left-hand-side list (when first pressing B) - coming soon to wiki
 
 ## How do I fly a helicopter?
 [Click here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion#heli-flying-trick) for details on the best practice for Expansion heli's.
