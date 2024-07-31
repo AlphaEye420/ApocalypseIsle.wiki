@@ -54,7 +54,9 @@ You find many at or near the vicinity of non-trader server markers (press 'M' an
 Some quests end automatically. Some require you to talk to the original NPC that gave you the quest.  You can check the 'O' menu and it will tell you where to go to close out, also for the option to cancel.
 
 ## Is there 'Item Rarity'?
-NO. _(DayZ Expansion Hardline mod is responsible for the reputation system, and with it servers can limit the items players use by using what is called item rarity)_  Apocalypse Isle only uses the faction reputation persistence of the Hardline mod, and NOT the item rarity. There are no plans to ever begin using item rarity.
+NO. _(DayZ Expansion Hardline mod is responsible for the reputation system, and with it servers can limit the items players use by using what is called item rarity)_  Apocalypse Isle only uses the faction reputation persistence of the Hardline mod, and NOT the item rarity. There are no plans to ever begin using this item rarity function.
+
+However, we use an 18 tier system to spread the loot from easy to get to hard to get.  Airdrops, quests, keycards, and missions can get you even better loot.
 
 ## Is there a recipe list?
 Found at the bottom of the left-hand-side list (when first pressing B);  Here are some missing items: Rifle Slings = 6 Rags + Sewingkit; BOW & ARROW = BOW: 1 Long Stick + 1 Rope;  Arrow: 1 Shortstick + 3 Chicken Feathers
