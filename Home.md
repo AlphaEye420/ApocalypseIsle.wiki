@@ -116,6 +116,8 @@ _____
 
 [Quest Help](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#why-do-quests--salary)
 
+[Quests]
+
 [Recruits](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#recruits-attack-their-old-group)
 
 [Reputation Score](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-reputation-score)
