@@ -39,4 +39,123 @@ Also in the book, there is very detailed lore that goes with the server's AI set
 ![AprilBook](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/a6c233fb-89a1-4e16-8bae-6b7c4185af36)
 _____
 
-# Index of Server Related Terms
+# INDEX of Server Related Terms
+[AI Clans](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info#armband-color)
+[AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details)
+[AI Threat](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#are-all-ai-threatening)
+[AI War](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#clan-lore-the-deer-wolf-war)
+[Airdrops]()
+[Airraid]()
+[Aliens](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#history-lore-aliens--time-travelers)
+[Animals]()
+[Apocalypse Isle Discord](https://discord.com/invite/BdkSUQENhM)
+[Apocalypse Isle Lore](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!)
+[Apocalypse Isle RolePlay](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#role-play-overview)
+[Apocalypse Isle Tourism](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#server-tourism)
+[Apocalypse Isle Wiki](https://github.com/AlphaEye420/ApocalypseIsle/wiki#apocalypse--isle)
+[Armband Bags]()
+[Armband Colors](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info#armband-color)
+[Base Building Plus](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-base-building-plus-v2)
+[Cement Mixers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge)
+[Codelocks](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#codelocks)
+[Crafting Recipes](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#is-there-a-recipe-list)
+[Currency Gold & Silver](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Currency-%E2%80%90-Gold-&-Silver)
+[DayZ Lore](https://dayz.fandom.com/wiki/Lore)
+[Deer Isle](https://github.com/AlphaEye420/ApocalypseIsle/wiki#deer-isle-web-map)
+[Diving ](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
+[DNA Keycards](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-dna-keycards)
+[Expansion Building](https://www.youtube.com/watch?v=AeClmGBnH5E)
+[Faction List](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details#list-of-joinable-factions)
+[Factions Rules of Engagement](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details#faction-vs-faction-rules-of-engagement)
+[FAQ](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
+[Forge for Miners](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge)
+[Game Time](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#how-do-i-see-the-in-game-time)
+[Gameplay Features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features)
+[Illness](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Illness-&-Treatments)
+[Item Rarity ](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#is-there-item-rarity)
+[Medical Treatment](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Illness-&-Treatments)
+[Mining](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-dayz-mining-system-mod)
+[Mutants]()
+[NPC](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-diff-ai-and-npc)
+[Quests](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#why-do-quests--salary)
+[Recruits](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#recruits-attack-their-old-group)
+[Reputation Score](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-reputation-score)
+[Rifle Sling]()
+[Server Events](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info)
+[Server Markers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers)
+[Server Restarts](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#when-are-server-restarts)
+[Server Rules](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
+[Server Status](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
+[Server Wipe](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info#server-wipe)
+[Sleep](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#do-i-have-to-sleep)
+[Splints]()
+[STAG Industries]()
+[Territories](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
+[Time Travelers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#history-lore-aliens--time-travelers)
+[Vehicles - Air](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion#heli-flying-trick)
+[Vehicles - Land](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion)
+[Vehicles - Water](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
+[Weather](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#weather)
+[Zombies]()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
