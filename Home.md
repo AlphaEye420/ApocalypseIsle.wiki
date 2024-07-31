@@ -48,13 +48,13 @@ _____
 
 [AI War](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#clan-lore-the-deer-wolf-war)
 
-[Airdrops]()
+[Airdrops]
 
-[Airraid]()
+[Airraid]
 
 [Aliens](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#history-lore-aliens--time-travelers)
 
-[Animals]()
+[Animals]
 
 [Apocalypse Isle Discord](https://discord.com/invite/BdkSUQENhM)
 
@@ -66,7 +66,7 @@ _____
 
 [Apocalypse Isle Wiki](https://github.com/AlphaEye420/ApocalypseIsle/wiki#apocalypse--isle)
 
-[Armband Bags]()
+[Armband Bags]
 
 [Armband Colors](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info#armband-color)
 
@@ -110,7 +110,7 @@ _____
 
 [Mining](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-dayz-mining-system-mod)
 
-[Mutants]()
+[Mutants]
 
 [NPC](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-diff-ai-and-npc)
 
@@ -120,7 +120,7 @@ _____
 
 [Reputation Score](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-reputation-score)
 
-[Rifle Sling]()
+[Rifle Sling]
 
 [Server Events](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info)
 
@@ -136,9 +136,9 @@ _____
 
 [Sleep](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#do-i-have-to-sleep)
 
-[Splints]()
+[Splints](https://steamcommunity.com/sharedfiles/filedetails/?id=3300570028)
 
-[STAG Industries]()
+[STAG Industries]
 
 [Territories](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
 
@@ -152,4 +152,4 @@ _____
 
 [Weather](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#weather)
 
-[Zombies]()
+[Zombies]
