@@ -10,7 +10,7 @@
 
 ### Under-Sea Crates
 * 2 dozen crates or more are scattered on the ocean floor _(salt water areas only)_
-* Use the JMC GPS to sonar beep yourself closer to the crates _(use a boat if you don't want to swim)_
+* Use the JMC GPS to sonar beep yourself closer to the crates _(use a boat if you don't want to swim to locations)_
 * Use the number pad 8 and 2 to change your depth in the water when time to get to the ocean floor
 * Make sure you have plenty of air in your tank(s)
 * Watch out for the Great White Sharks and Salt-Water Crocodiles _(amphibious)_!
