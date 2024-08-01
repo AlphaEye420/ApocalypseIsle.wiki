@@ -86,7 +86,7 @@ _____
 
 [Deer Isle](https://github.com/AlphaEye420/ApocalypseIsle/wiki#deer-isle-web-map)
 
-[Diving](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
+[Diving](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating#diving)
 
 [DNA Keycards](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-dna-keycards)
 
@@ -149,6 +149,8 @@ _____
 [Territories](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
 
 [Time Travelers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#history-lore-aliens--time-travelers)
+
+[Under-Sea Crates](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating#under-sea-crates)
 
 [Vehicles - Air](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion#heli-flying-trick)
 
