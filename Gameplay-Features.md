@@ -8,6 +8,7 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 * **QUESTS:** Found at non-trader server markers - PINK ARMBAND NPC's will give you quests to help build your gear collection & get you involved in the Deer Isle Lore.  Also you can change your faction which greatly changes the difficulty of the game.
 * **AIRDROPS** spawn a variety of random loot items - Several locations - Ferocity of AI/NPC defense is random
 * **AI MISSIONS:** kill all of the mission targets, get their loot + a nearby sea chest fills when complete
+* **CRATES and STRONGROOMS** spawn a variety of high level loot items - Several locations - DNA Keycard needed for most, or Deer Isle GPS needed for undersea crates
 * **TERRITORIES**- Flags give you custom fresh spawn locations ~ NOT NEEDED for building
 * **BASE BUILD ANYWHERE** except: (server auto-disallows near server markers)
 * **NO RULES against base raiding/camping** - NO PvP conduct rules 
