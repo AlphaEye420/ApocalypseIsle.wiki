@@ -108,7 +108,7 @@ _____
 
 [Splints](https://steamcommunity.com/sharedfiles/filedetails/?id=3300570028)
 
-[STAG Industries]
+[STAG Industries](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-stag-industries)
 
 [Territories](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
 
