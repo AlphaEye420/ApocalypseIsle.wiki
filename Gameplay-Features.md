@@ -20,7 +20,7 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 * The Raven Clan and Snake Clan bases are not marked by a server marker, and the Ravens have a hidden Washashore only trader ~ some of the other clans also have hidden Faction Traders
 * Wolf, Raven and Hawk Clan Base buildings, and some other map-wide hidden buildings are specific to our server
 * There are some shark infested waters - visit the oil rigs to possible meet a great white shark! ~ There is also a hidden Dinosaur Park
-* The train boxcars sometimes have hidden compartments you can use a pickaxe to find - there are random trains that spawn with either AI or zombie guarding them
+* Trains can dynamically spawn in various places on the map with great loot and challenges - Train boxcars sometimes have hidden compartments you can use a pickaxe to find - there are random trains that spawn with either AI or zombie guarding them
 * 4 DNA Strongrooms are stationary, but the Purple one has a 50% chance to spawn in 1 of 2 locations. 5 DNA crates lie somewhere in the map unguarded and ready for a key of the same color.  There is also a hidden DNA supplies trader somewhere on the map without a server marker
 * There is an X-wing hidden with a possible Jedi Spawn
 * Loot, AI, and vehicles are custom for this server ~ designed to have different loot in different parts of the map, and different skins of vehicles as well ~ AI follows the same logic where you don't really see the same AI Patrols everywhere you go ~ ALL OF THESE CYCLE/ROTATE as well, so where you may be one week will be different another
