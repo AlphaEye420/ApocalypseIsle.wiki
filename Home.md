@@ -44,6 +44,8 @@ _____
 
 [AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details)
 
+[AI Missions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features)
+
 [AI Threat](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#are-all-ai-threatening)
 
 [AI War](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#clan-lore-the-deer-wolf-war)
@@ -84,7 +86,7 @@ _____
 
 [Deer Isle](https://github.com/AlphaEye420/ApocalypseIsle/wiki#deer-isle-web-map)
 
-[Diving ](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
+[Diving](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
 
 [DNA Keycards](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-dna-keycards)
 
