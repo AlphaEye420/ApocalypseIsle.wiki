@@ -10,7 +10,7 @@ _MARKERS IN ORDER AS THEY APPEAR IN MAP LEFT HAND LIST_:
 **CIVILIAN HANGOUTS (refuges)** - Many AI to interact & possibly recruit - police protected
 ## BRONZE SERVER MARKERS
 **TRADERS** - found at each town market, each buying & selling their own collections - possibly lightly guarded - Unique Inventory at each market building, therefore,  different available stock at each market
-## BRIGHT-RED AI MISSIONS
+## BRIGHT-RED MARKERS
 **AI MISSIONS** can be tough to complete, but do gear up players - ALWAYS FOUND LAST IN THE LIST below the server markers _IF_ one currently exists
 
 **AIRDROPS** can QUICKLY gear up players - ALWAYS FOUND LAST IN THE LIST below the server markers _IF_ one currently exists
