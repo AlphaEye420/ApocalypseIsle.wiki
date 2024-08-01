@@ -42,9 +42,9 @@ _____
 # INDEX of Server Related Terms
 [AI Armband Colors](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info#armband-color) | [AI Clans](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info#armband-color) | [AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details) | [AI Missions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features) | [AI Recruiting](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features) | [AI Threat](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#are-all-ai-threatening) | [AI War](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#clan-lore-the-deer-wolf-war)
 
-[Airdrops]
+[Airdrops](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features)
 
-[Airraid]
+[Airraid](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features)
 
 [Aliens](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#history-lore-aliens--time-travelers)
 
