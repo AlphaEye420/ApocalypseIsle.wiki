@@ -40,17 +40,7 @@ Also in the book, there is very detailed lore that goes with the server's AI set
 _____
 
 # INDEX of Server Related Terms
-[AI Clans](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info#armband-color)
-
-[AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details)
-
-[AI Missions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features)
-
-[AI Recruiting](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features)
-
-[AI Threat](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#are-all-ai-threatening)
-
-[AI War](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#clan-lore-the-deer-wolf-war)
+[AI Armband Colors](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info#armband-color) | [AI Clans](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info#armband-color) | [AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details) | [AI Missions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features) | [AI Recruiting](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features) | [AI Threat](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#are-all-ai-threatening) | [AI War](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#clan-lore-the-deer-wolf-war)
 
 [Airdrops]
 
@@ -60,19 +50,9 @@ _____
 
 [Animals]
 
-[Apocalypse Isle Discord](https://discord.com/invite/BdkSUQENhM)
-
-[Apocalypse Isle Lore](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!)
-
-[Apocalypse Isle RolePlay](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#role-play-overview)
-
-[Apocalypse Isle Tourism](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#server-tourism)
-
-[Apocalypse Isle Wiki](https://github.com/AlphaEye420/ApocalypseIsle/wiki#apocalypse--isle)
+[Apocalypse Isle Discord](https://discord.com/invite/BdkSUQENhM) | [Apocalypse Isle Lore](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!) | [Apocalypse Isle RolePlay](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#role-play-overview) | [Apocalypse Isle Tourism](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#server-tourism) | [Apocalypse Isle Wiki](https://github.com/AlphaEye420/ApocalypseIsle/wiki#apocalypse--isle)
 
 [Armband Bags](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#bags-in-armband-slot)
-
-[Armband Colors](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info#armband-color)
 
 [Base Building Plus](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-base-building-plus-v2)
 
@@ -94,11 +74,7 @@ _____
 
 [Expansion Building](https://www.youtube.com/watch?v=AeClmGBnH5E)
 
-[Faction List](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details#list-of-joinable-factions)
-
-[Faction Recruits](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#recruits-attack-their-old-group)
-
-[Factions Rules of Engagement](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details#faction-vs-faction-rules-of-engagement)
+[Faction List](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details#list-of-joinable-factions) | [Faction Recruits](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#recruits-attack-their-old-group) | [Factions Rules of Engagement](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details#faction-vs-faction-rules-of-engagement)
 
 [FAQ](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
 
@@ -120,9 +96,7 @@ _____
 
 [NPC](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-diff-ai-and-npc)
 
-[Quest Help](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#why-do-quests--salary)
-
-[Quests]
+[Quest Help](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#why-do-quests--salary) | [Quests]
 
 [Recipes](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#is-there-a-recipe-list)
 
@@ -130,17 +104,7 @@ _____
 
 [Rifle Sling]
 
-[Server Events](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info)
-
-[Server Markers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers)
-
-[Server Restarts](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#when-are-server-restarts)
-
-[Server Rules](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
-
-[Server Status](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
-
-[Server Wipe](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info#server-wipe)
+[Server Events](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info) | [Server Markers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers) | [Server Restarts](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#when-are-server-restarts) | [Server Rules](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES) | [Server Status](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303) | [Server Wipe](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info#server-wipe)
 
 [Sleep](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#do-i-have-to-sleep)
 
@@ -154,11 +118,7 @@ _____
 
 [Under-Sea Crates](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating#under-sea-crates)
 
-[Vehicles - Air](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion#heli-flying-trick)
-
-[Vehicles - Land](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion)
-
-[Vehicles - Water](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
+[Vehicles - Air](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion#heli-flying-trick) | [Vehicles - Land](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion) | [Vehicles - Water](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
 
 [Weather](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#weather)
 
