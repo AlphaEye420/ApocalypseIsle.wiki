@@ -114,6 +114,8 @@ _____
 
 [Time Travelers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#history-lore-aliens--time-travelers)
 
+[Traders & Markets](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers)
+
 [Under-Sea Crates](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating#under-sea-crates)
 
 [Vehicles - Air](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion#heli-flying-trick) | [Vehicles - Land](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion) | [Vehicles - Water](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
