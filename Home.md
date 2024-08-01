@@ -102,8 +102,6 @@ _____
 
 [Reputation Score](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-reputation-score)
 
-[Rifle Sling]
-
 [Server Events](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info) | [Server Markers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers) | [Server Restarts](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#when-are-server-restarts) | [Server Rules](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES) | [Server Status](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303) | [Server Wipe](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info#server-wipe)
 
 [Sleep](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#do-i-have-to-sleep)
