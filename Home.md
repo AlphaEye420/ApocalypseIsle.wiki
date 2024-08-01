@@ -102,7 +102,7 @@ _____
 
 [Reputation Score](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-reputation-score)
 
-[Server Events](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info) | [Server Markers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers) | [Server Restarts](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#when-are-server-restarts) | [Server Rules](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES) | [Server Status](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303) | [Server Wipe](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info#server-wipe)
+[Server Events](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info) | [Server Markers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers) | [Server pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2971541250) | [Server Restarts](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#when-are-server-restarts) | [Server Rules](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES) | [Server Status](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303) | [Server Wipe](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info#server-wipe)
 
 [Sleep](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#do-i-have-to-sleep)
 
@@ -114,7 +114,7 @@ _____
 
 [Time Travelers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#history-lore-aliens--time-travelers)
 
-[Traders & Markets](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers)
+[Trader Markets](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers) | [Trader Music](https://steamcommunity.com/sharedfiles/filedetails/?id=2974554379)
 
 [Under-Sea Crates](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating#under-sea-crates)
 
