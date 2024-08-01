@@ -96,7 +96,7 @@ _____
 
 [NPC](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-diff-ai-and-npc)
 
-[Quest Guide] | [Quest Help](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#why-do-quests--salary)
+[Quest Guide] - *coming soon* | [Quest Help](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#why-do-quests--salary)
 
 [Recipes](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#is-there-a-recipe-list)
 
