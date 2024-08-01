@@ -5,7 +5,7 @@
 * The details of the individual server events based on the server's lore can be found in other sections of the book
 
 ## PLANNED EVENTS
-None currently - working on AI Mission (Lower Server Marker) Events - plan for more variety of these in the coming restarts.
+Ghosts of the Jaded - September 1st through 7th, 2024
 
 ## PAST LIVE EVENTS
 * [Rise of the Snake Clan Part 2](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#appendix-rise-of-the-snake-clan) - March-April 2024
