@@ -68,7 +68,7 @@ _____
 
 [Apocalypse Isle Wiki](https://github.com/AlphaEye420/ApocalypseIsle/wiki#apocalypse--isle)
 
-[Armband Bags]
+[Armband Bags](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#bags-in-armband-slot)
 
 [Armband Colors](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info#armband-color)
 
