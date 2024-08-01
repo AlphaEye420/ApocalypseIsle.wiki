@@ -94,6 +94,8 @@ _____
 
 [Faction List](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details#list-of-joinable-factions)
 
+[Faction Recruits](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#recruits-attack-their-old-group)
+
 [Factions Rules of Engagement](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details#faction-vs-faction-rules-of-engagement)
 
 [FAQ](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
@@ -121,8 +123,6 @@ _____
 [Quests]
 
 [Recipes](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#is-there-a-recipe-list)
-
-[Recruits](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#recruits-attack-their-old-group)
 
 [Reputation Score](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-reputation-score)
 
