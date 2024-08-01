@@ -21,11 +21,11 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 * Wolf, Raven and Hawk Clan Base buildings, and some other map-wide hidden buildings are specific to our server
 * There are some shark infested waters - visit the oil rigs to possible meet a great white shark! ~ There is also a hidden Dinosaur Park
 * Trains can dynamically spawn in various places on the map with great loot and challenges - Train boxcars sometimes have hidden compartments you can use a pickaxe to find - there are random trains that spawn with either AI or zombie guarding them
-* 4 DNA Strongrooms are stationary, but the Purple one has a 50% chance to spawn in 1 of 2 locations. 5 DNA crates lie somewhere in the map unguarded and ready for a key of the same color.  There is also a hidden DNA supplies trader somewhere on the map without a server marker
+* 4 DNA Strongrooms are stationary, but the Purple one has a 50% chance to spawn in 1 of 2 locations - 5 DNA crates lie somewhere in the map unguarded and ready for a key of the same color - There is also a hidden DNA supplies trader somewhere on the map without a server marker
 * There is an X-wing hidden with a possible Jedi Spawn
 * Loot, AI, and vehicles are custom for this server ~ designed to have different loot in different parts of the map, and different skins of vehicles as well ~ AI follows the same logic where you don't really see the same AI Patrols everywhere you go ~ ALL OF THESE CYCLE/ROTATE as well, so where you may be one week will be different another
 * Part of the point of taking faction quests is to be led towards the custom locations for our server that you won't find anywhere else
-* Perhaps the most secret Easter Egg of all is figuring out the line to join the Shamans Faction, there are no hints and only the most seasoned server vets will be able to figure out what to do.
+* Perhaps the most secret Easter Egg of all is figuring out the line to join the Shamans Faction, there are no hints and only the most seasoned server vets will be able to figure out what to do
 ## Weather
 * Complete Overhaul to Weather - Custom Server Side Only Mod 
 * The weather will chime to you what to expect in lower left text
