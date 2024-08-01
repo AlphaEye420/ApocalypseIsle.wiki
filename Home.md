@@ -48,7 +48,7 @@ _____
 
 [Aliens](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#history-lore-aliens--time-travelers)
 
-[Animals]
+[Animals](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#creatures)
 
 [Apocalypse Isle Discord](https://discord.com/invite/BdkSUQENhM) | [Apocalypse Isle Lore](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!) | [Apocalypse Isle RolePlay](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#role-play-overview) | [Apocalypse Isle Tourism](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#server-tourism) | [Apocalypse Isle Wiki](https://github.com/AlphaEye420/ApocalypseIsle/wiki#apocalypse--isle)
 
@@ -92,7 +92,7 @@ _____
 
 [Mining](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-dayz-mining-system-mod)
 
-[Mutants]
+[Mutants](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#creatures)
 
 [NPC](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-diff-ai-and-npc)
 
@@ -120,4 +120,4 @@ _____
 
 [Weather](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#weather)
 
-[Zombies]
+[Zombies](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#creatures)
