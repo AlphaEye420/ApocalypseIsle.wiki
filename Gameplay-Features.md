@@ -33,6 +33,7 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 * Wide Variety of nearly 100 different **ANIMAL** types ~ Beware some rare animals are quite strong and will take a lot of bullets to kill; bring 50cal or larger to that fight
 * **ZOMBIES** come in 3 classes - Vanilla, Gorey Vanilla, [STAG Industries] - ALL zombies are slow and you can outrun them - STAG zombies are incredibly armored and can take a lot of damage
 * **MUTANTS** run as fast or faster than you ~ Radioactively mutated, they come in the form of zombies, animals, and wtf is that ~ Many are a easy fight, though some are hard to kill and need good head shots to do the job ~ Mutants look very little like the original form of creature they were before the radiation took hold
+* **ALIENS** are hard to find - but there is no telling what you might run into at a space-craft landing or crash - many of the aliens have travelled forward or backward in time to get here
 ## Weather
 * Complete Overhaul to Weather - Custom Server Side Only Mod 
 * The weather will chime to you what to expect in lower left text
