@@ -9,7 +9,7 @@
 * Otherwise with tank or snorkel you can use the '2' and '8' keys on your number pad to move up and down y axis in the water, swim normally for x, z axis
 
 ### Under-Sea Crates
-* 2 dozen crates or more are scattered on the ocean floor _(salt water areas only) _
+* 2 dozen crates or more are scattered on the ocean floor _(salt water areas only)_
 * Use the JMC GPS to sonar beep yourself closer to the crates (use a boat if you don't want to swim)
 * Use the number pad 8 and 2 to change your depth in the water when time to get to the ocean floor
 * Make sure you have plenty of air in your tank(s)
