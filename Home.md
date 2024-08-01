@@ -46,7 +46,7 @@ _____
 
 [Airraid](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features)
 
-[Aliens](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#history-lore-aliens--time-travelers)
+[Aliens](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#creatures)
 
 [Animals](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#creatures)
 
