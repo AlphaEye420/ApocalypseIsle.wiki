@@ -3,7 +3,9 @@ _⚔ PVP/E NO HOLDS BARRED ⚔ Solo gameplay with Roughly 100 mods + DayZ Expans
 
 **FREQUENTLY ASKED QUESTIONS:**
 ## When are server restarts?
-SERVER RESTARTS every 3hrs synced to Midnight US Central Time
+* **SERVER RESTARTS** every 3hrs synced to Midnight US Central Time, with 60m, 10m, and 3m-final warnings
+  * **Steam Updates:** Updating the base DayZ game now happens hourly, if needed, on the 00:20 min mark, starting a notification countdown at 00:10
+  * **MOD Updates:** Now happen hourly, if needed, on the 00:45 min mark, starting a notification countdown at 00:35
 
 ## How does currency work?
 [**Click to see the Currency Page for details**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Currency-%E2%80%90-Gold-&-Silver)
