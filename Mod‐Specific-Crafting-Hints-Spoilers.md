@@ -88,7 +88,7 @@ If you would like to experience the server's quests organically, then DO NOT loo
 ![AI_LOGO](https://github.com/user-attachments/assets/181f85ca-9e34-4599-955e-da45865dac70)
 
 
-### Finding Quests at the Refuges
+### Find Work at the Refuges
 ![QUEST-GUIDE 2](https://github.com/user-attachments/assets/0bbab749-1585-4fec-8588-3d7befde0f0a)
 
 ### Join the Deer-Wolf War
