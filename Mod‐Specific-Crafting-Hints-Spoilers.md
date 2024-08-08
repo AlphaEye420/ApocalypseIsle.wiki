@@ -93,10 +93,10 @@ ____
 
 
 ### Find Work at the Refuges
-![QUEST-GUIDE 2](https://github.com/user-attachments/assets/0bbab749-1585-4fec-8588-3d7befde0f0a)
+![QUEST-GUIDE 2](https://github.com/user-attachments/assets/3d562fdc-d118-45cd-95d8-7ba2f81fcf92)
 
 ### Join the Deer-Wolf War
-![QUEST-GUIDE 1](https://github.com/user-attachments/assets/e1c6ca22-0fb2-4263-970f-68b2d283d9d2)
+![QUEST-GUIDE 1](https://github.com/user-attachments/assets/0be053f0-dc35-4a61-bc37-6b5d70c5ef5c)
 
 ### Miscellaneous Mayhem
-![QUEST-GUIDE 3](https://github.com/user-attachments/assets/ced57a89-a2d7-4c46-a1bb-f12082eb9fcf)
+![QUEST-GUIDE 3](https://github.com/user-attachments/assets/f49eaf2f-0bee-41fa-94a1-54c5f6aa2f66)
