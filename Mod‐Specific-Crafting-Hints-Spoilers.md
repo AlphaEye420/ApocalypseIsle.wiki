@@ -83,6 +83,8 @@ ____
 This is an overview of the available quests at the various server markers.
 ## SPOILER ALERT!
 If you would like to experience the server's quests organically, then DO NOT look at the pic's below!
+![AI_LOGO](https://github.com/user-attachments/assets/181f85ca-9e34-4599-955e-da45865dac70)
+
 ### Finding Quests at the Refuges
 ![QUEST-GUIDE 2](https://github.com/user-attachments/assets/0bbab749-1585-4fec-8588-3d7befde0f0a)
 
