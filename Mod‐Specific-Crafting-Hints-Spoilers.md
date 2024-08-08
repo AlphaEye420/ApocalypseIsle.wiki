@@ -84,7 +84,8 @@ ____
 # QUESTS - OVERVIEW
 * This is an overview of the available quests at the various server markers.
 * Individual quest information is given by the NPC via text, it's important to read it all.
-* This section of the Wiki is intended to help players choose a new path on the server, and it is NOT intended as tutorials for individual quests.
+* This section of the Wiki is intended to help players choose a new path on the server
+* This section of the Wiki is NOT intended as tutorials for individual quests.
 * The information below is NOT available in the in-game 'B' book.
 ## SPOILER ALERT!
 **If you would like to experience the server's quests organically, then DO NOT look at the pic's below!**
