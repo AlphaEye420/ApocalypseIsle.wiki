@@ -82,9 +82,12 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 ____
 
 # QUESTS - OVERVIEW
-This is an overview of the available quests at the various server markers.
+* This is an overview of the available quests at the various server markers.
+* Individual quest information is given by the NPC via text, it's important to read it all.
+* This section of the Wiki is intended to help players choose a new path on the server, and it is NOT intended as tutorials for individual quests.
+* The information below is NOT available in the in-game 'B' book.
 ## SPOILER ALERT!
-If you would like to experience the server's quests organically, then DO NOT look at the pic's below!
+**If you would like to experience the server's quests organically, then DO NOT look at the pic's below!**
 ![AI_LOGO](https://github.com/user-attachments/assets/181f85ca-9e34-4599-955e-da45865dac70)
 
 
