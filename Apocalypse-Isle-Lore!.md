@@ -265,11 +265,9 @@ The Deer, Wolf, Starks, Castle, and Harbor Clans —formidable forces— have bu
 
 Each clan had vied for control of the island's precious resources, each with its vision of a future carved from the ashes of the past. But as they fought wars and forged alliances, the truth about the island’s dark history loomed ever larger, casting a shadow over the land and its people.
 
-### Chapter: The Native Fate
+### Chapter: Legacy of the Ghostly Fate
 
 Few could remember the original inhabitants of Deer Isle — those who had called this land home long before the world fell apart. Most had perished in the early days of the apocalypse, their bodies claimed by the infections that spread like wildfire, leaving only a handful of survivors. Those who remain are a ghostly presence, living lost in isolation, their bodies ravaged by disease, their days numbered as the infection slowly consumes them. The land that had once sustained them now rejects them, and their stories fade with their last breaths.
-
-### Chapter: Legacy of the Ghosts
 
 Yet, amidst the turmoil and strife, whispers of a forgotten power persisted. S.T.A.G. Industries, a name spoken in hushed tones, was said to be the architect of the world’s ruin. Civilian lore held that it was their experiments, their hubris, that had unleashed the cataclysm upon the world. The island bore their scars—hidden marks left by those who had sought to harness the island's secrets. These marks were invisible to all but the dying, a cruel irony that ensured their legacy would be known only to those who could do nothing to stop it.
 
