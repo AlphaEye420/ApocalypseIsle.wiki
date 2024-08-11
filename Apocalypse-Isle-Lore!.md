@@ -133,7 +133,7 @@ Exiled long ago to a remote island that is hard to reach, the people have banded
 Many of the locals refer to this clan as 'The Snake Clan'.
 
 Featured in the server event: "The Rise of the Snake Clan" - see appendix below
-# APPENDIX: Rise of the Snake Clan
+# LORE: Rise of the Snake Clan
 ![loading_screen_0_co](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/e487d7a9-2bb4-472d-9ca7-d78f68a93e54)
 
 ### **Chapter: An Introductory Raid**
@@ -173,7 +173,7 @@ The serpentine banners of the Snake Clan unfurled once more across the rugged ex
 
 As the dust never seems to settle and the echoes of conflict refuse to fade, Deer Isle stood on the precipice of a new era, its fate hanging in the balance. The serpentine invaders, emboldened by their newfound stronghold, stood vigilant against any who dared challenge their dominion.  And now, the story of Deer Isle and its inhabitants enters a new chapter, one fraught with uncertainty and peril. What fate befell the island in the wake of the serpentine invasion remained a mystery, shrouded in the mists of time and the shifting sands of destiny. Yet, one thing remained certain: the legacy of the Snake Clan would endure, its mark etched upon the annals of history for generations to come.
 
-# APPENDIX: Escalation: Deer-Wolf War Heats Up
+# LORE: Escalation: Deer-Wolf War Heats Up
 [Audio Book Version](https://youtu.be/PAp-FrNIa24?si=dHuoks2F9iLnaOIn)
 ![loading_screen_22_co](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/6f1a5cc5-2fa6-41de-b8dd-c3d36e8d55cb)
 
@@ -205,7 +205,7 @@ The aftermath of the chaotic battle left the once proud fortification of the Wol
 The Wolf Clan, unaware of the bandits' role, saw the attack by the Deer Clan on their new base as a double-cross by the Dark Knights.  Unfortunately, a common enemy would not settle the score for the Deer-Wolf War.  Both clans, driven by a thirst for justice and retribution, turned their attention to the elusive Dark Knights. The shadows became their hunting ground as the clans sought to unearth the leaders responsible for the treacherous act. But the Dark Knights, masters of secrecy, proved elusive. Every attempt to track them down resulted in frustration and dead ends. 
 
 As the tension between the clans escalated, suspicions turned not only towards the Dark Knights but also to the newcomers—the Washashores. The Deer Clan, in particular, harbored a growing belief that these recent arrivals held a key to the mystery. An emergency meeting was convened among the Deer Clan leaders, and a decision was made to divert some of their resources into investigating the Washashores.  The stage was set for the next chapter, where the Deer Clan, driven by a dual pursuit of justice against the Dark Knights and answers from the Washashores, would plunge deeper into a web of intrigue and deception. Little did they know that the shadows held more than just the secrets of betrayal; they concealed the beginning of a new and intricate chapter in the ongoing saga of these war-torn lands.
-# APPENDIX: Deceit at Duskar Hill
+# LORE: Deceit at Duskar Hill
 ![Event 3](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/5a1a2cd5-f14a-43bb-af07-69485c6c18a8)
 
 _Introduction:_ There's been an outbreak of Kuru reported recently.  A few civilian chemical workers have been infected, and local authorities are working to contain the issue.   There is no going back from the Kuru disease, also known as Brain Prion Disease or "the giggles."  The infected inevitably become zombies as they lose control of their emotions, age quickly, and develop sores that never heal.   The best way you can avoid this disease is never to eat human meat, fat, or guts and never eat meat from unknown sources.   As investigations continue into the source of this disaster, the Bird Clan Scientists vow to work on a cure for the disease in their laboratory.  Local Police state that important information pertaining to island safety will be reported as soon as they learn of it.
