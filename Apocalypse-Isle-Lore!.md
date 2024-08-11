@@ -132,7 +132,7 @@ Exiled long ago to a remote island that is hard to reach, the people have banded
 
 Many of the locals refer to this clan as 'The Snake Clan'.
 
-Featured in the server event: "The Rise of the Snake Clan" - see appendix below
+Featured in the server event: "The Rise of the Snake Clan" - see below
 # LORE: Rise of the Snake Clan
 ![loading_screen_0_co](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/e487d7a9-2bb4-472d-9ca7-d78f68a93e54)
 
