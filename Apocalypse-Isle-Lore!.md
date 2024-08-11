@@ -289,4 +289,5 @@ And so, the story of Deer Isle continued, its future uncertain. The clans remain
 
 Would another force rise to fill the vacuum left by S.T.A.G., or would the remnants of humanity finally find a way to live in peace? Only time would tell, for on Apocalypse Isle, the end is never truly the end, as there is always another player to take the place of the last, and a ghost to tell the story.
 
+________
 _All lore written by ChatGPT; edited by AlphaEye & Ace Ironsight_
