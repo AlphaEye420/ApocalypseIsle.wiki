@@ -143,7 +143,6 @@ As the chaos reached its peak on Deer Isle, the Snake Clan swiftly retreated, le
 
 In the eerie silence that followed, the once vibrant streets of Deer Isle lay in ruins. Buildings smoldered, and debris littered the ground like the remnants of a warzone. The survivors emerged from hiding, surveying the devastation with heavy hearts. The Snake Clan had struck a crippling blow, leaving the island in a state of disarray and mourning. As the sun dipped below the horizon, casting long shadows over the desolate landscape, the people of Deer Isle vowed to rebuild and resist the tyranny of the Snake Clan at all costs. Thus, the stage was set for a battle that would determine the fate of their shattered world.
 
-_[SERVER NOTE: the effects of this chapter came and went in the Fall 2023 server event]_
 ### **Chapter: What's in a Name**
 As rumors spread like wildfire across the ravaged landscape of Deer Isle, whispers of a new moniker for the enigmatic clan began to circulate among the locals. Though they had long been known as the Apocalypse Clan, a curious shift in perception took hold as tales emerged of a serpent-like leader at the helm. Witnesses who had encountered the raiders firsthand spoke of hushed conversations punctuated by references to their leader as the Horned Serpentine, a figure shrouded in mystery and dread.
 
