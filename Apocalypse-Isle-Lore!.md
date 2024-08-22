@@ -58,7 +58,7 @@ With the power they hold in the region, they have claimed to be the ruling clan.
 The Castle Clan's Decree:  _'Attention all clans and townspeople of the Deer Isle:  We, the Castle Clan, extend our invitation to you to join us in rebuilding our society in a peaceful manner. As the custodians of this castle and its resources, we have the means to ensure your safety and well-being. We welcome all to visit us and discuss how we can work together for the greater good. Let us put aside our differences and build a better future for ourselves and generations to come. -signed, the Castle Clan.'_
 
 However, no townspeople dare visit the very, very dangerous castle and its surroundings.  Anyone there should have their head on a swivel, as every clan seems to have been there at some point recently.  Even if the place were safe, everyone knows that the castle is a breeding ground for corruption.
-
+_________
 # CLAN LORE: The Harbor Clan
 The Harbor Clan are assassins & thieves that will entertain about any racket they can, especially if blood is involved.  They roam the maps with targets in mind, but will never pass on an opportunity to change course if they think they can score some loot.  They have taken East Harbor Island under control and setup a black market there.
 
