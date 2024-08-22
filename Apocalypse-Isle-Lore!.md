@@ -289,6 +289,8 @@ But even in this isolated haven, the weight of their past actions hung heavy. Th
 And so, the story of Deer Isle continued, its future uncertain. The clans remained, each vying for control, each seeking to shape the island in their image. But the echoes of S.T.A.G. Industries lingered, a specter that could not be exorcised. The land was a battleground, and its fate rested in the hands of those who remained.
 
 Would another force rise to fill the vacuum left by S.T.A.G., or would the remnants of humanity finally find a way to live in peace? Only time would tell, for on Apocalypse Isle, the end is never truly the end, as there is always another player to take the place of the last, and a ghost to tell the story.
-
-________
+_________
+### Additional Lore
+Additional lore can be found in a collection of excerpts from the journals of an anonymous washashore.  These are 'book items' you loot within the game and read there.  Each excerpt is between 2-3 paragraphs, so a quick read, but they tie in the extraneous mods that we use into all of the server's main lore above.
+_________
 _All lore written by ChatGPT; edited by AlphaEye & Ace Ironsight_
