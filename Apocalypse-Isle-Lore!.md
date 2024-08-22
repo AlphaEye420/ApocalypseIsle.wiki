@@ -255,6 +255,7 @@ As the bitter truth of the crate full of random non-medical supplies settled ove
 And so, they remained vigilant, their defenses fortified against any who would dare to challenge them. They ventured out into the world only when necessary, their movements swift and calculated, leaving no trace for their enemies to follow. In the solitude of their stronghold, Ravenwood pondered their next move. The war may have been lost, but the battle was far from over. They would bide their time, waiting for the opportune moment to strike back against those who had wronged them. And when that moment came, they would show no mercy.
 
 In the end, the Hawk Clan's actions would not only bring suffering and death to countless innocents but would also sow the seeds of their own downfall. For in their blind pursuit of power, they had underestimated the resilience and determination of those they sought to oppress. And as the islanders rose up in defiance, united in their struggle against the darkness that threatened to engulf them, the Hawk Clan and the Dark Knight Clan would learn that true strength lies not in tyranny and oppression, but in unity, compassion, and the indomitable human spirit to overcome adversity.
+_________
 # FINALE: Ghosts of the Jaded
 ![ghosts](https://github.com/user-attachments/assets/a9833914-f7f8-447b-a567-42ded6203b24)
 
