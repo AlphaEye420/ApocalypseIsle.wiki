@@ -295,8 +295,9 @@ Would another force rise to fill the vacuum left by S.T.A.G., or would the remna
 _________
 # Additional Lore
 ![KMUC](https://github.com/user-attachments/assets/eee71f30-d211-4707-b14b-0a1ff4a15c53)
-* Additional lore can be found in a collection of excerpts from the journals of an anonymous washashore.
-* These are 'book items' you loot within the game and read there.
-* Each excerpt is between 2-3 paragraphs, so a quick read, but they tie in the extraneous mods that we use into all of the server's main lore above.
+* Additional lore can be found in a collection of excerpts from the journals of an anonymous washashore
+* These are 'book items' you loot within the game and read there
+* Each excerpt is between 2-3 paragraphs, so a quick read
+* Each book ties an extraneous mod that we use into all of the server's main lore above
 _________
 _All lore written by ChatGPT; edited by AlphaEye & Ace Ironsight_
