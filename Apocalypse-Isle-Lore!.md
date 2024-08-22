@@ -290,6 +290,7 @@ And so, the story of Deer Isle continued, its future uncertain. The clans remain
 
 Would another force rise to fill the vacuum left by S.T.A.G., or would the remnants of humanity finally find a way to live in peace? Only time would tell, for on Apocalypse Isle, the end is never truly the end, as there is always another player to take the place of the last, and a ghost to tell the story.
 _________
+![KMUC](https://github.com/user-attachments/assets/eee71f30-d211-4707-b14b-0a1ff4a15c53)
 # Additional Lore
 Additional lore can be found in a collection of excerpts from the journals of an anonymous washashore.  These are 'book items' you loot within the game and read there.  Each excerpt is between 2-3 paragraphs, so a quick read, but they tie in the extraneous mods that we use into all of the server's main lore above.
 _________
