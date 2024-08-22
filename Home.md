@@ -31,7 +31,7 @@ Also in the book, there is very detailed lore that goes with the server's AI set
 
 ## Credits
 * Server was created by admin, Alpha Eye, with no repacking of mods and no monetization whatsoever.  Every player has access to the same perks and items with no priority
-* Detailed Lore was written by ChatGPT MARCH 14th Version, guided and filtered by Alpha Eye (75% of the lore is AI written for sure) - then, edited by Alpha Eye
+* Detailed Lore was written by ChatGPT, guided and filtered by Alpha Eye (75% of the lore is AI written for sure) - then, edited by Alpha Eye
 * Alpha & Beta Testing done by Ace Ironsight & Alpha Eye
 * CHEERS to all the mod developers that made the mods we use!!  _Especially to the dayz expansion team, and to John McLane for Deer Isle map!_
 * The main menu music was written by Steve Oxen and is called 'Behind You'.  The music found at our traders was written by these artists: Steve Oxen, Myuu, YVHNII, David Fesliyan, Serge Quadrado, Tim Kulig, Klangsegler, & Dez ~ Permission granted royalty free for non-monetized use
