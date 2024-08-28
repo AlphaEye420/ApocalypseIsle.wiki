@@ -11,6 +11,9 @@ _⚔ PVP/E NO HOLDS BARRED ⚔ Solo gameplay with Roughly 100 mods + DayZ Expans
 
 Exchanges are found at Eli's ammo shop in Newhaven and Portland, or see Rolf in Sunset Cross or Francis in Stonington.  Maria, dressed in black, is in the back of these shops ready to trade gold and silver. 
 
+## Where is the Black-Market?
+This server has no safe markets, therefor it'd be wise to treat all of the dozens of our traders as if they were black markets!
+
 ## How do I see the in-game time?
 Buy or loot the alarm clock, or the desk clock.  The time on these is correct for in-game.
 
