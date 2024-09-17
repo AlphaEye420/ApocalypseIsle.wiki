@@ -35,7 +35,7 @@ Also in the book, there is very detailed lore that goes with the server's AI set
 * Alpha & Beta Testing done by Ace Ironsight & Alpha Eye
 * CHEERS to all the mod developers that made the mods we use!!  _Especially to the dayz expansion team, and to John McLane for Deer Isle map!_
 * The main menu music was written by Steve Oxen and is called 'Behind You'
-* The music found at our traders was written by these artists: AmbientAUDIOVISION, TheoJT, LightningTraveler, Enmel_, SamuelFJohanns, Steve Oxen, Myuu, YVHNII, David Fesliyan, Serge Quadrado, Tim Kulig, Klangsegler, & Dez
+* The music found at our traders was written by these artists: AmbientAUDIOVISION, TheoJT, LightningTraveler, Enmel_, SamuelFJohanns, Steve Oxen, Myuu, YVHNII, David Fesliyan, Serge Quadrado, Tim Kulig, Klangsegler, Dez
 * The music you hear when playing the in-game guitar was played/written by these artists: orangery, American Legion, Luiz Murá, William King, Many Moons Ago, Peter Lainson, Martin Kiem, Dan Barracuda
 * All music and sounds have permissions granted royalty free for non-monetized use
 * Visit our [Discord](discord.gg/BdkSUQENhM) for more information
