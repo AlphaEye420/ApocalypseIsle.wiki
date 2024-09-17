@@ -34,7 +34,11 @@ Also in the book, there is very detailed lore that goes with the server's AI set
 * Detailed Lore was written by ChatGPT, guided and filtered by Alpha Eye (75% of the lore is AI written for sure) - then, edited by Alpha Eye
 * Alpha & Beta Testing done by Ace Ironsight & Alpha Eye
 * CHEERS to all the mod developers that made the mods we use!!  _Especially to the dayz expansion team, and to John McLane for Deer Isle map!_
-* The main menu music was written by Steve Oxen and is called 'Behind You'.  The music found at our traders was written by these artists: AmbientAUDIOVISION, TheoJT, LightningTraveler, Enmel_, SamuelFJohanns, Steve Oxen, Myuu, YVHNII, David Fesliyan, Serge Quadrado, Tim Kulig, Klangsegler, & Dez ~ Permission granted royalty free for non-monetized use
+* The main menu music was written by Steve Oxen and is called 'Behind You'
+* The music found at our traders was written by these artists: AmbientAUDIOVISION, TheoJT, LightningTraveler, Enmel_, SamuelFJohanns, Steve Oxen, Myuu, YVHNII, David Fesliyan, Serge Quadrado, Tim Kulig, Klangsegler, & Dez
+* The music you hear when playing the in-game guitar was played/written by these artists: orangery, American Legion, Luiz Murá, William King, Many Moons Ago, Peter Lainson, Martin Kiem, Dan Barracuda
+* All music and sounds have permissions granted royalty free for non-monetized use
+* Visit our [Discord](discord.gg/BdkSUQENhM) for more information
 
 ![AprilBook](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/a6c233fb-89a1-4e16-8bae-6b7c4185af36)
 _____
