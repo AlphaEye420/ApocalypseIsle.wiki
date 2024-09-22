@@ -1,7 +1,7 @@
 ## Place a Flagpole Kit
 Start a territory with a flagpole kit - This will provide you and your invited territory members a custom respawn location - To build a flag pole you need 10 wooden logs, 32 stones, 60 nails, metal wire, rope and a flag - once set up correctly, it prompts F key for starting a territory
 * **To avoid making a spawn point that gets you stuck:**
-  * Leave a few meters around the base of the flag open
+  * Leave a few meters **360 degrees** around the base of the flag open
   * Don't intercept the pole with objects or building walls, floors
   * The pole can go trough ceilings so long as the ceiling height is well more than the height of a player
 ### Placement Rules
