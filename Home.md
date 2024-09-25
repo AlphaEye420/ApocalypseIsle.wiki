@@ -100,7 +100,7 @@ _____
 
 [NPC](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-diff-ai-and-npc)
 
-[Quest Guide] - *coming soon* | [Quest Help](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#why-do-quests--salary)
+[Quest Guide](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#quests---overview) | [Quest FAQ](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#why-do-quests--salary)
 
 [Recipes](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#is-there-a-recipe-list)
 
