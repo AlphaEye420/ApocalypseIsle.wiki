@@ -17,14 +17,11 @@
 * [Server Event Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-Info)
 * [Mod-Specific Crafting/Hints/Spoilers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers)
 
-### [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
-
-### [**DEER ISLE WEB-MAP**](https://dayz.ginfo.gg/deerIsle)
-
-### [_**DZSA: Server Status & Mods**_](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
-
-### [WIKI: Apocalypse Isle Lore!](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!)
+### [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ) ~|~ [WIKI: Apocalypse Isle Lore!](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!)
 Also in the book, there is very detailed lore that goes with the server's AI setup, written by AlphaEye using ChatGPT
+
+### [**DEER ISLE WEB-MAP**](https://dayz.ginfo.gg/deerIsle) ~|~ [_**DZSA: Server Status & Mods**_](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
+
 
 ~ [Click for a DayZ Audiobook complete with this original lore
 ![Youtube logo](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/1e946786-7164-45c4-8a12-62cfb3c7a2d0)](https://youtu.be/AkWqUiy1ECg)
