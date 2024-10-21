@@ -1,7 +1,7 @@
 
 
 ### BOATS
-**DayZ 1.26 update broke boats - please ignore the in this section until further notice
+**DayZ 1.26 update broke boats - please ignore the in this section until further notice**
 * Boats are found at docks and in coves of water, all over the map, you can also buy them.
 * Use them like you use a car, sit using prompt, and make sure you have all of the needed resources to run the engine.
 * ~~The 'Z' Key toggles your anchor rope if you have one. This may be the reason you can't move forward!~~
