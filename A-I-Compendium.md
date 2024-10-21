@@ -1,4 +1,4 @@
-**THIS LIST IS A COMPILATION OF THE AI (and other entities) YOU MAY FIND ON THE SERVER**
+**THIS LIST IS A COMPILATION OF THE AI (and other entities) YOU MAY FIND ON THE APOCALYPSE ISLE DAYZ SERVER**
 
 Detailed information and links to related wiki pages ~ _NOTE: INCOMPLETE!_
 # Static NPC's 
