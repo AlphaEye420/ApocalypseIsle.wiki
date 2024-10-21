@@ -5,9 +5,9 @@ Detailed information and links to related wiki pages ~ _NOTE: INCOMPLETE!_
 ## Civilian Faction AI
 ## Guards Faction AI
 ## East/West Faction AI
-## Mercenaries AI
-## Shamans AI
-## Raiders AI
-## Washashore AI
+## Mercenaries Faction AI
+## Shamans Faction AI
+## Raiders Faction AI
+## Washashore Faction AI
 # Infected
 # Animals
