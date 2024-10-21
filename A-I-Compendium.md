@@ -2,9 +2,9 @@
 
 Detailed information and links to related wiki pages ~ _NOTE: INCOMPLETE!_
 # Apocalypse Isle's AI
-[Click Here to Learn More about Factions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details#civilian)
+[Click Here to Learn More about FACTIONS](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details#civilian)
 
-[Click Here to Learn More about Clans](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info)
+[Click Here to Learn More about CLANS' by armband color](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info)
 ### Civilian Faction AI
 ### Guards Faction AI
 ### East/West Faction AI
