@@ -1,4 +1,4 @@
-# Server Wiped October 15th in conjunction with the DayZ 1.26 Update
+**Server Wiped October 15th in conjunction with the DayZ 1.26 Update**
 ## PLANNED EVENTS
 Ghosts of the Jaded Part 2 - October 27th, 2024 
 
