@@ -1,7 +1,16 @@
 ### _Quick Server Description_
 _⚔ PVP/E NO HOLDS BARRED ⚔ Solo gameplay with Roughly 100 mods + DayZ Expansion + Deer Isle = Dayz (survival/apocalypse/lore) + The Elder Scrolls III: Morrowind (clans/factions/quests/lore) + Far Cry Series (AI-behavior/quests) + alien & time traveler invasion + periodic server events that add to the lore permanently_
+## Exchange Rate
+* SILVER NUGGET = 1
+* SILVER BAR = 10
+* GOLD NUGGET = 100
+* GOLD BAR = 10000
 
-**FREQUENTLY ASKED QUESTIONS:**
+## Trading Silver for Gold
+* Exchanges are found at Eli's ammo shop in Newhaven and Portland, or see Rolf in Sunset Cross or Francis in Stonington
+* Maria, dressed in black, is in the back of these shops ready to trade gold and silver
+
+#**FREQUENTLY ASKED QUESTIONS:**
 ## When are server restarts?
 * **SERVER RESTARTS** every 3hrs synced to Midnight US Central Time, with 60m, 10m, and 3m-final warnings
 * **Steam & MOD Updates:** Happen hourly, if needed, starting a notification countdown at 10 min prior to forced update
