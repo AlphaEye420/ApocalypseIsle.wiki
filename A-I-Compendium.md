@@ -15,7 +15,7 @@ Detailed information and links to related wiki pages ~ _NOTE: INCOMPLETE!_
 ### Quest Givers
 # Infected
 ### Zombies
-### Mutants
+### Mutant
 # Animals
 ### Healthy
 ### Mutant
