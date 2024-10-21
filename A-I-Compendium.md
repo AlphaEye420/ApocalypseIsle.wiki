@@ -2,7 +2,8 @@
 Detailed information and links to related wiki pages ~ _NOTE: INCOMPLETE!_
 # Static NPC's 
 # Apocalypse Isle's AI
-## [Civilian Faction](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details#civilian) AI
+[Click Here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details#civilian) to learn more about Factions
+## Civilian Faction AI
 ## Guards Faction AI
 ## East/West Faction AI
 ## Mercenaries Faction AI
