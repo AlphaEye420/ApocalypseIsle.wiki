@@ -1,6 +1,6 @@
 **Server Wiped October 15th in conjunction with the DayZ 1.26 Update**
 ## PLANNED EVENTS
-Ghosts of the Jaded Part 2 - October 27th, 2024 
+Ghosts of the Jaded Part 2 - October 27th, 2024 - Server Lore Event!
 
 **GENERAL INFO:**
 * Many minor events take place on the server constantly, making for good solo play, however, when an event involves server lore, things are much different - *see [gameplay features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features) for info on minor events*
