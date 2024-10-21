@@ -11,5 +11,7 @@ Detailed information and links to related wiki pages ~ _NOTE: INCOMPLETE!_
 ### Raiders Faction AI
 ### Washashore Faction AI
 # Static NPC's 
+### Traders
+### Pink Armband Quest Givers
 # Infected
 # Animals
