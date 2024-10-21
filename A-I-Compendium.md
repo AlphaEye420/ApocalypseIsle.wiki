@@ -14,4 +14,8 @@ Detailed information and links to related wiki pages ~ _NOTE: INCOMPLETE!_
 ### Traders
 ### Quest Givers
 # Infected
+### Zombies
+### Mutants
 # Animals
+### Healthy
+### Mutant
