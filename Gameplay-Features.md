@@ -18,6 +18,7 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 ## Server Tourism
 * The Deer Isle Map itself has an immense quest line to check out, Google it!
 * This server has many things placed in the Deer Isle map that you will only find here
+* If you would like to try and find all the different entities the server has to offer, use [this page](https://github.com/AlphaEye420/ApocalypseIsle/wiki/A-I-Compendium) as a checklist
 * Server events always leave the remnants of the lore behind for you to visit, so if you read something in the lore, chances are you can visit much of it
 * There are quests at many of the upper server markers, but none are more secretive and coveted as the quest to join the Shamans faction.  The Shamans are not attacked by non-human creatures and use the creatures to thier advantage in stealthy ambush attacks. The two pink Armband NPC's you need to meet are Daria and Tabitha. Go find them! (_quest updated 3/1/24_)
 * The Raven Clan and Snake Clan bases are not marked by a server marker, and the Ravens have a hidden Washashore only trader ~ some of the other clans also have hidden Faction Traders
