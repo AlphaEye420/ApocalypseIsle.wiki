@@ -2,7 +2,7 @@
 
 Detailed information and links to related wiki pages ~ _NOTE: INCOMPLETE!_
 
-**Better viewed in pdf form: download link will appear here when complete.**
+**_Better viewed in pdf form_: download link will appear here when complete.**
 
 # Apocalypse Isle's AI
 [Click Here to Learn More about FACTION Interactions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details#civilian)
