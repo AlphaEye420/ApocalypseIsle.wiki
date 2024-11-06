@@ -20,7 +20,8 @@
 
 ### [**_DEER ISLE WEB-MAP_**](https://dayz.ginfo.gg/deerIsle)
 ### [_**DZSA: Server Status & Mods**_](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
-### [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ) || [WIKI: Apocalypse Isle Lore!](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!)
+### [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
+### [Apocalypse Isle Lore!](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!)
 Also in the book, there is very detailed lore that goes with the server's AI setup, written by AlphaEye using ChatGPT
 
 
