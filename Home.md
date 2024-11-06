@@ -89,6 +89,8 @@ _____
 
 [Gameplay Features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features)
 
+[Helicopters](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion#heli-flying-trick)
+
 [Illness](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Illness-&-Treatments)
 
 [Item Rarity ](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#is-there-item-rarity)
