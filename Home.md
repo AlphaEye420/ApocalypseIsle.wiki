@@ -59,6 +59,8 @@ _____
 
 [Base Building Plus](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-base-building-plus-v2)
 
+[Boats](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
+
 [Cement Mixers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge)
 
 [Codelocks](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#codelocks)
