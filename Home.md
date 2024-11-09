@@ -22,7 +22,7 @@
 ### [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
 ### [Apocalypse Isle Lore!](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!)
 Also found in game in the book, the very detailed lore that goes with the server's AI setup, written by AlphaEye using ChatGPT
-### [Discord](discord.gg/BdkSUQENhM)
+### [Apocalypse Isle Discord](discord.gg/BdkSUQENhM)
 
 
 ~ [Click for a DayZ Audiobook complete with this original lore
