@@ -17,7 +17,7 @@
 * [Server Event Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-Info)
 * [Mod-Specific Crafting/Hints/Spoilers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers)
 
-
+### [Discord](discord.gg/BdkSUQENhM)
 ### [**_DEER ISLE WEB-MAP_**](https://dayz.ginfo.gg/deerIsle)
 ### [_**DZSA: Server Status & Mods**_](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
 ### [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
