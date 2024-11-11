@@ -37,12 +37,3 @@ These are profiteering members of Deer Isle with unknown intent upon engagement 
 Lethal and brutal roamers of the map ~ FOES: Everyone and Everything, including other Raiders ~ Join @ Starks Castle
 ### SHAMANS
 Taming most zombies, mutants & animals so that they will not attack Shamans, a few Clans employ them ~ FOES: Everyone except Shamans, Zombies, Mutants, and Animals ~ Joining is the biggest mystery on the server
-## NON-PLAYER FACTIONS:
-### TRADERS
-Traders do not belong to a faction themselves, however, they may be employed by clans!  Traders are NEVER combative.
-### INFECTED
-Kuru infected AI, coming from any walk of life.  Laughs uncontrollably and weakened considerably.
-### YEETBRIGADE (Guards)
-Some of the time travelers possess the ability to throw opponents.  They are rare and only use melee weapons.
-### PASSIVE
-The Peacekeepers (white armband) are armed civilians that formed a clan promoting peace on the islands between all clans.  They have been all but killed off completely, with only a handful of clansmen left; shows what being nice will do for you in Apocalypse Isle.
