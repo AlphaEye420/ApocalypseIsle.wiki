@@ -2,12 +2,13 @@ Factions are how AI (and players should they join a faction) interact with each 
 
 ### FACTIONS LISTED BY LEVEL OF DIFFICULTY FOR PLAYER IN IT:
 1. Civilians - _EASY_
-2. Guards
-3. Washashores _(NEW PLAYERS START HERE)_
-4. Shamans
+2. Peacekeepers
+3. Guards
+4. Washashores _(NEW PLAYERS START HERE)_
 5. East/West
-6. Mercenaries
-7. Raiders - _HARDCORE_
+6. Shamans _(easter-egg needed to join)_
+7. Mercenaries
+8. Raiders - _HARDCORE_
 ### FACTION VS FACTION RULES OF ENGAGEMENT
 ![Factions](https://github.com/user-attachments/assets/03cbfbd0-ba1e-47e1-ba66-e4c8ee8ee337)
 
