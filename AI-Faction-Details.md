@@ -10,7 +10,7 @@ Factions are how AI (and players should they join a faction) interact with each 
 7. Mercenaries
 8. Raiders - _HARDCORE_
 ### FACTION VS FACTION RULES OF ENGAGEMENT
-![Factions](https://github.com/user-attachments/assets/71a1b775-2088-499c-b386-1f29154a1bac)
+![Factions](https://github.com/user-attachments/assets/ff2d32a1-d2c6-4b7b-a2a3-7ca6d547b497)
 
 ### Why did my new recruit attack his old buddy?
 FYI - NO MATTER WHO YOU RECRUIT OF THE AI - THEIR FACTION CHANGES TO YOURS.  _Example of unforeseen consequences:  A Washashore recruits an East Faction AI from a group of 3... the recruit will open fire on the other 2 East when he joins you!  Then they will attack both of you back!!!_
