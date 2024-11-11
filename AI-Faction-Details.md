@@ -17,6 +17,10 @@ FYI - NO MATTER WHO YOU RECRUIT OF THE AI - THEIR FACTION CHANGES TO YOURS.  _Ex
 ### PLAYER FACTION
 When visiting certain server markers, find a PINK armband NPC & accept a quest to join a faction.  Reputation score is tied to faction, so all new faction members have 0 reputation.  Then at tiered levels of reputation, more quests become available from like-faction PINK armband NPCs.  Note that multiple clans may belong to your faction, so you may be able to get quests multiple places.  YOUR FACTION AFFECTS HOW AI INTERACT WITH YOU!
 ## LIST OF Joinable FACTIONS
+### WASHASHORES
+FOES: East*, West*, Mercenaries, Shamans, Raiders ~ * East and West factions don't reciprocate the hatred.  You can join any faction any time; visit the server markers and look for the Pink Armband NPC ~ Leave factions using the same NPC that gave you the faction you want to leave (resulting in Washashore)  ~ GET QUESTS @ the Rocky Lake Refuge
+
+NEW PLAYERS START AS WASHASHORE
 ### CIVILIAN
 Flight response to most players and AI ~ FOES: Mercenaries, Shamans, Raiders ~ Join @ Marina Refuge 
 ### PEACEKEEPERS
@@ -33,10 +37,6 @@ These are profiteering members of Deer Isle with unknown intent upon engagement 
 Lethal and brutal roamers of the map ~ FOES: Everyone and Everything, including other Raiders ~ Join @ Starks Castle
 ### SHAMANS
 Taming most zombies, mutants & animals so that they will not attack Shamans, a few Clans employ them ~ FOES: Everyone except Shamans, Zombies, Mutants, and Animals ~ Joining is the biggest mystery on the server
-### WASHASHORES
-FOES: East*, West*, Mercenaries, Shamans, Raiders ~ * East and West factions don't reciprocate the hatred.  You can join any faction any time; visit the server markers and look for the Pink Armband NPC ~ Leave factions using the same NPC that gave you the faction you want to leave (resulting in Washashore)  ~ GET QUESTS @ the Rocky Lake Refuge
-
-NEW PLAYERS START AS WASHASHORE
 ## NON-PLAYER FACTIONS:
 ### TRADERS
 Traders do not belong to a faction themselves, however, they may be employed by clans!  Traders are NEVER combative.
