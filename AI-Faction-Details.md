@@ -22,7 +22,7 @@ No armbands - Flight response to most players and AI ~ FOES: Mercenaries, Shaman
 ### PEACEKEEPERS
 Vigilantes of the land that are generally passive by nature ~ FOES: Mercenaries, Shamans, Raiders ~ Join @ Mountain Refuge
 ### GUARDS
-Police, Sheriffs and Deputies along with Hospitaler Knights guard the locals (at hangouts usually) ~ FRIENDLY: Peacekeepers & other Guards ~ FOE: anyone else that aims a gun or raises melee weapon or fists ~ Join @ Rockenheim Refuge
+Police, Sheriffs and Deputies along with Hospitaler Knights guard the locals ~ FRIENDLY: Peacekeepers & other Guards ~ FOE: anyone else that aims a gun or raises melee weapon or fists ~ Join @ Rockenheim Refuge
 ### EAST
 GREEN armband DEER CLAN ONLY - Military folks from North America located in the far east of Deer Isle ~ FOES: WEST, Mercenaries, Shamans, Raiders, Washashores ~ Join @ the Deer Clan Base
 ### WEST
