@@ -19,8 +19,10 @@ When visiting certain server markers, find a PINK armband NPC & accept a quest t
 ## LIST OF Joinable FACTIONS
 ### CIVILIAN
 No armbands - Flight response to most players and AI ~ FOES: Raiders, Shamans ~ Join @ Marina Refuge 
+### PEACEKEEPERS
+Vigilante Citizens of the land that are generally passive by nature ~ FOES: Mercenaries, Shamans, Raiders ~ Join @ Mountain Refuge
 ### GUARDS
-Police, Sheriffs and Deputies along with Hospitaler Knights guard the locals (at hangouts usually) ~ FOES: Mercenaries, Shamans, Raiders ~ Join @ Rockenheim Refuge
+Police, Sheriffs and Deputies along with Hospitaler Knights guard the locals (at hangouts usually) ~ FRIENDLY: Peacekeepers & other Guards ~ FOE: anyone else that aims a gun or raises melee weapon or fists ~ Join @ Rockenheim Refuge
 ### EAST
 GREEN armband DEER CLAN ONLY - Military folks from North America located in the far east of Deer Isle ~ FOES: WEST, Mercenaries, Shamans, Raiders, Washashores ~ Join @ the Deer Clan Base
 ### WEST
@@ -30,7 +32,7 @@ These are profiteering members of Deer Isle with unknown intent upon engagement 
 ### RAIDERS
 Lethal and brutal roamers of the map ~ FOES: Everyone and Everything, including other Raiders ~ Join @ Starks Castle
 ### SHAMANS
-Taming most zombies, mutants & animals so that they will not attack Shamans, a few Clans employ them ~ FOES: Everyone except Shamans, Zombies, Mutants, and Animals ~ Joining is a mystery
+Taming most zombies, mutants & animals so that they will not attack Shamans, a few Clans employ them ~ FOES: Everyone except Shamans, Zombies, Mutants, and Animals ~ Joining is the biggest mystery on the server
 ### WASHASHORES
 No armbands ~ FOES: Mercenaries, Shamans, Raiders ~ NEW PLAYERS START AS WASHASHORE.  You can join any faction any time; visit the server markers and look for the Pink Armband NPC ~ Leave factions using the same NPC that gave you the faction you want to leave (resulting in Washashore)  ~ GET QUESTS @ the Rocky Lake Refuge
 ## NON-PLAYER FACTIONS:
