@@ -18,7 +18,7 @@ FYI - NO MATTER WHO YOU RECRUIT OF THE AI - THEIR FACTION CHANGES TO YOURS.  _Ex
 When visiting certain server markers, find a PINK armband NPC & accept a quest to join a faction.  Reputation score is tied to faction, so all new faction members have 0 reputation.  Then at tiered levels of reputation, more quests become available from like-faction PINK armband NPCs.  Note that multiple clans may belong to your faction, so you may be able to get quests multiple places.  YOUR FACTION AFFECTS HOW AI INTERACT WITH YOU!
 ## LIST OF Joinable FACTIONS
 ### CIVILIAN
-No armbands - Flight response to most players and AI ~ FOES: Raiders, Shamans ~ Join @ Marina Refuge 
+No armbands - Flight response to most players and AI ~ FOES: Mercenaries, Shamans, Raiders ~ Join @ Marina Refuge 
 ### PEACEKEEPERS
 Vigilantes of the land that are generally passive by nature ~ FOES: Mercenaries, Shamans, Raiders ~ Join @ Mountain Refuge
 ### GUARDS
