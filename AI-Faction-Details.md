@@ -20,7 +20,7 @@ When visiting certain server markers, find a PINK armband NPC & accept a quest t
 ### CIVILIAN
 No armbands - Flight response to most players and AI ~ FOES: Raiders, Shamans ~ Join @ Marina Refuge 
 ### PEACEKEEPERS
-Vigilante Citizens of the land that are generally passive by nature ~ FOES: Mercenaries, Shamans, Raiders ~ Join @ Mountain Refuge
+Vigilantes of the land that are generally passive by nature ~ FOES: Mercenaries, Shamans, Raiders ~ Join @ Mountain Refuge
 ### GUARDS
 Police, Sheriffs and Deputies along with Hospitaler Knights guard the locals (at hangouts usually) ~ FRIENDLY: Peacekeepers & other Guards ~ FOE: anyone else that aims a gun or raises melee weapon or fists ~ Join @ Rockenheim Refuge
 ### EAST
