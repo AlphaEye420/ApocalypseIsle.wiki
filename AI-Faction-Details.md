@@ -10,8 +10,7 @@ Factions are how AI (and players should they join a faction) interact with each 
 7. Mercenaries
 8. Raiders - _HARDCORE_
 ### FACTION VS FACTION RULES OF ENGAGEMENT
-![Factions](https://github.com/user-attachments/assets/03cbfbd0-ba1e-47e1-ba66-e4c8ee8ee337)
-
+![Factions](https://github.com/user-attachments/assets/8fe18fc7-a863-491a-b1bf-7ef6b54921f7)
 ### Why did my new recruit attack his old buddy?
 FYI - NO MATTER WHO YOU RECRUIT OF THE AI - THEIR FACTION CHANGES TO YOURS.  _Example of unforeseen consequences:  A Washashore recruits an East Faction AI from a group of 3... the recruit will open fire on the other 2 East when he joins you!  Then they will attack both of you back!!!_
 ### PLAYER FACTION
@@ -34,7 +33,7 @@ Lethal and brutal roamers of the map ~ FOES: Everyone and Everything, including 
 ### SHAMANS
 Taming most zombies, mutants & animals so that they will not attack Shamans, a few Clans employ them ~ FOES: Everyone except Shamans, Zombies, Mutants, and Animals ~ Joining is the biggest mystery on the server
 ### WASHASHORES
-No armbands ~ FOES: Mercenaries, Shamans, Raiders ~ NEW PLAYERS START AS WASHASHORE.  You can join any faction any time; visit the server markers and look for the Pink Armband NPC ~ Leave factions using the same NPC that gave you the faction you want to leave (resulting in Washashore)  ~ GET QUESTS @ the Rocky Lake Refuge
+FOES: East*, West*, Mercenaries, Shamans, Raiders ~ NEW PLAYERS START AS WASHASHORE.  * East and West factions don't reciprocate the hatred.  You can join any faction any time; visit the server markers and look for the Pink Armband NPC ~ Leave factions using the same NPC that gave you the faction you want to leave (resulting in Washashore)  ~ GET QUESTS @ the Rocky Lake Refuge
 ## NON-PLAYER FACTIONS:
 ### TRADERS
 Traders do not belong to a faction themselves, however, they may be employed by clans!  Traders are NEVER combative.
