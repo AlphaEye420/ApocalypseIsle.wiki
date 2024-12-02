@@ -17,7 +17,7 @@ _⚔ PVP/E NO HOLDS BARRED ⚔ Solo gameplay with Roughly 100 mods + DayZ Expans
 * **Steam & MOD Updates:** Happen hourly, if needed, starting a notification countdown at 10 min prior to forced update
 
 ## How does currency work?
-[**Click to see the Currency Page for details**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Currency-%E2%80%90-Gold-&-Silver)
+[**Click to see the Currency Page for details**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#currency-info)
 
 Exchanges are found at Eli's ammo shop in Newhaven and Portland, or see Rolf in Sunset Cross or Francis in Stonington.  Maria, dressed in black, is in the back of these shops ready to trade gold and silver. 
 
