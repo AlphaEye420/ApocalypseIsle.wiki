@@ -65,6 +65,9 @@ Some but not all quests are sequential, and some require a faction, and some als
 ## Where do I find quests?
 You find many at or near the vicinity of non-trader server markers (press 'M' and it is the top several above the bronze traders) ~ When you find the PINK armband NPC's ~ Press 'F' to interact and if they have a quest for you, click it; if they don't have one available they will say so, and you need to try a different NPC at a different location
 
+## How long do quests take?
+No quest timer is longer than 120 minutes, and most are 60 minutes or less. It is wise to start quests at least an hour before a scheduled server restart.
+
 ## How do I end My Quest?
 Some quests end automatically. Some require you to talk to the original NPC that gave you the quest.  You can check the 'O' menu and it will tell you where to go to close out, also for the option to cancel.  F11 will end some quests for you ... lol ... that is the suicide button.
 
