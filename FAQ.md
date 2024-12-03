@@ -66,7 +66,7 @@ Some but not all quests are sequential, and some require a faction, and some als
 You find many at or near the vicinity of non-trader server markers (press 'M' and it is the top several above the bronze traders) ~ When you find the PINK armband NPC's ~ Press 'F' to interact and if they have a quest for you, click it; if they don't have one available they will say so, and you need to try a different NPC at a different location
 
 ## How do I end My Quest?
-Some quests end automatically. Some require you to talk to the original NPC that gave you the quest.  You can check the 'O' menu and it will tell you where to go to close out, also for the option to cancel.
+Some quests end automatically. Some require you to talk to the original NPC that gave you the quest.  You can check the 'O' menu and it will tell you where to go to close out, also for the option to cancel.  F11 will end some quests for you ... lol ... that is the suicide button.
 
 ## Is there 'Item Rarity'?
 NO. _(DayZ Expansion Hardline mod is responsible for the reputation system, and with it servers can limit the items players use by using what is called item rarity)_  Apocalypse Isle only uses the faction reputation persistence of the Hardline mod, and NOT the item rarity. There are no plans to ever begin using this item rarity function.
