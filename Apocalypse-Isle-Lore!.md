@@ -287,8 +287,6 @@ Instead, they sought refuge in the far northern reaches of Deer Isle, where the 
 
 But even in this isolated haven, the weight of their past actions hung heavy. The time travelers were haunted by the knowledge that no matter how far they fled or how deeply they hid, the ghosts of their former sins would follow. All while fortifying their new base, they could not escape the realization that their presence on Deer Isle was a double-edged sword—a chance at redemption, but also a reminder of the destruction they had wrought.
 
-Would another force rise to fill the vacuum left by S.T.A.G., or would the remnants of humanity finally find a way to live in peace? Only time would tell, for on Apocalypse Isle, the end is never truly the end, as there is always another player to take the place of the last, and a ghost to tell the story.
-
 ### Chapter: If at First You Don't Succeed
 _(coming soon)_
 
@@ -299,6 +297,7 @@ _(coming soon)_
 _(coming soon)_
 
 ### Conclusion: Reflections of Yet Another Player
+Would another force rise to fill the vacuum left by S.T.A.G., or would the remnants of humanity finally find a way to live in peace? Only time would tell, for on Apocalypse Isle, the end is never truly the end, as there is always another player to take the place of the last, and a ghost to tell the story.
 
 And so, the story of Deer Isle, the story of Apocalypse Isle, continued, its future uncertain. The clans remained, each vying for control, each seeking to shape the island in their image. But the echoes of S.T.A.G. Industries lingered, a specter that could not be exorcised. The land was a battleground, and its fate rested in the hands of those who remained.
 _________
