@@ -258,7 +258,7 @@ In the end, the Hawk Clan's actions would not only bring suffering and death to 
 _________
 # FINALE: Ghosts of the Jaded
 ![ghosts](https://github.com/user-attachments/assets/a9833914-f7f8-447b-a567-42ded6203b24)
-## part i
+## Ghosts of the Jaded ~ Part 1
 ### Chapter: Twilight of Nightmares
 
 The year 2033 marked the twilight of an era for Deer Isle, a land once teeming with human life, now a fractured remnant of civilization. As the chemical dust settled over the island’s beautiful landscapes, the various clans that had staked their claims stood as testaments to humanity's relentless will to survive.
@@ -287,7 +287,7 @@ Instead, they sought refuge in the far northern reaches of Deer Isle, where the 
 
 But even in this isolated haven, the weight of their past actions hung heavy. The time travelers were haunted by the knowledge that no matter how far they fled or how deeply they hid, the ghosts of their former sins would follow. All while fortifying their new base, they could not escape the realization that their presence on Deer Isle was a double-edged sword—a chance at redemption, but also a reminder of the destruction they had wrought.
 
-## part ii
+## Ghosts of the Jaded ~ Part 2
 ### Chapter: Veil of the North
 
 The northern reaches of Deer Isle were a land of stark isolation, where snow-laden forests stretched endlessly into the horizon, and jagged cliffs loomed over icy waters. It was here, amidst the natural desolation, that S.T.A.G. found their sanctuary. Not through any advanced technology or intricate deception, but by sheer coincidence and careful planning. The clans, preoccupied with their rivalries and the constant battles of the south, had little reason to venture into the frozen wilderness. This neglect, combined with S.T.A.G.'s calculated choice of location, allowed them to operate unchallenged.
