@@ -12,8 +12,6 @@ Factions are how AI (and players should they join a faction) interact with each 
 ### FACTION VS FACTION RULES OF ENGAGEMENT
 ![Factions](https://github.com/user-attachments/assets/ff2d32a1-d2c6-4b7b-a2a3-7ca6d547b497)
 
-### Why did my new recruit attack his old buddy?
-FYI - NO MATTER WHO YOU RECRUIT OF THE AI - THEIR FACTION CHANGES TO YOURS.  _Example of unforeseen consequences:  A Washashore recruits an East Faction AI from a group of 3... the recruit will open fire on the other 2 East when he joins you!  Then they will attack both of you back!!!_
 ### PLAYER FACTION
 When visiting certain server markers, find a PINK armband NPC & accept a quest to join a faction.  Reputation score is tied to faction, so all new faction members have 0 reputation.  Then at tiered levels of reputation, more quests become available from like-faction PINK armband NPCs.  Note that multiple clans may belong to your faction, so you may be able to get quests multiple places.  YOUR FACTION AFFECTS HOW AI INTERACT WITH YOU!
 ## LIST OF Joinable FACTIONS
