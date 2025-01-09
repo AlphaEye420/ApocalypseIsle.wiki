@@ -3,7 +3,7 @@ Factions are how AI (and players should they join a faction) interact with each 
 ### FACTION VS FACTION RULES OF ENGAGEMENT
 _Notice the column "Viewed Negatively By", as this shows who will kill on sight_
 
-CLANS & FACTIONS LISTED BY LEVEL OF DIFFICULTY:
+CLANS & FACTIONS LISTED BY LEVEL OF DIFFICULTY (updated Jan 2025):
 ![Factions](https://github.com/user-attachments/assets/0a235020-5d74-44ed-aa30-14887a5bd94c)
 
 ### PLAYER FACTION
