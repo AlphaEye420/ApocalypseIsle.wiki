@@ -3,7 +3,7 @@ NOTE: ARMBAND COLORS correlate with server marker and keycard colors.
 * Multiple clans can belong to a single faction, and a single clan can belong to multiple factions depending on their solidarity within the clan.
 * Players join factions using clans.  [Click here for more information on factions.](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details)
 * Visit the matching server markers to find Pink Armband NPC, who may have a quest for you to join the faction (if "Joinable" in pic).  It may require a reputation minimum.  Each faction is joinable in some way through the clans.
-* CLANS & FACTIONS LISTED BY LEVEL OF DIFFICULTY:
+* CLANS & FACTIONS LISTED BY LEVEL OF DIFFICULTY (updated Jan 2025):
 ![Factions](https://github.com/user-attachments/assets/0a235020-5d74-44ed-aa30-14887a5bd94c)
 
 ## ARMBAND COLOR
