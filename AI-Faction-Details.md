@@ -10,7 +10,7 @@ Factions are how AI (and players should they join a faction) interact with each 
 7. Mercenaries
 8. Raiders - _HARDCORE_
 ### FACTION VS FACTION RULES OF ENGAGEMENT
-![Factions](https://github.com/user-attachments/assets/ff2d32a1-d2c6-4b7b-a2a3-7ca6d547b497)
+![Factions](https://github.com/user-attachments/assets/0a235020-5d74-44ed-aa30-14887a5bd94c)
 
 ### PLAYER FACTION
 When visiting certain server markers, find a PINK armband NPC & accept a quest to join a faction.  Reputation score is tied to faction, so all new faction members have 0 reputation.  Then at tiered levels of reputation, more quests become available from like-faction PINK armband NPCs.  Note that multiple clans may belong to your faction, so you may be able to get quests multiple places.  YOUR FACTION AFFECTS HOW AI INTERACT WITH YOU!
