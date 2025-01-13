@@ -4,7 +4,7 @@ Factions are how AI (and players should they join a faction) interact with each 
 _Notice the column "Viewed Negatively By", as this shows who will kill on sight_
 
 CLANS & FACTIONS LISTED BY LEVEL OF DIFFICULTY (updated Jan 2025):
-![faction](https://github.com/user-attachments/assets/942bf46a-5f34-4503-94d5-1cc6433c7223)
+![faction](https://github.com/user-attachments/assets/b2d9b678-f816-48e0-a96b-dff0879744ab)
 
 ### PLAYER FACTION
 When visiting certain server markers, find a PINK armband NPC & accept a quest to join a faction.  Reputation score is tied to faction, so all new faction members have 0 reputation.  Then at tiered levels of reputation, more quests become available from like-faction PINK armband NPCs.  Note that multiple clans may belong to your faction, so you may be able to get quests multiple places.  YOUR FACTION AFFECTS HOW AI INTERACT WITH YOU!
