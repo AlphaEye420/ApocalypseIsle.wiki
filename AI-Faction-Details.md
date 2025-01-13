@@ -3,7 +3,7 @@ Factions are how AI (and players should they join a faction) interact with each 
 
 The [clans](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info) are another level of organization below faction meaning multiple clans can be part of one faction.
 
-### CLANS & FACTIONS (updated Jan 2025):
+### CLANS & FACTIONS CHART (updated Jan 2025):
 
 **Notice the column "Viewed Negatively By" showing who will kill on sight** - Dark Arts mean zombies & animals will not attack
 ![faction](https://github.com/user-attachments/assets/b2d9b678-f816-48e0-a96b-dff0879744ab)
