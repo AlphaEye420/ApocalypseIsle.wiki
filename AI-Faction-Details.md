@@ -64,7 +64,7 @@ These are listed in the order of the difficulty playing within the faction or en
 * **FOES:** Everyone except Shamans & STAG
 * **JOIN & QUESTS:** ?🤔?
 ### BIRDS
-* **TENDANCY:** Stole the STAG INDUSTRIES and DARK KNIGHTS Technology and hoard resources and protect both
+* **TENDANCY:** Stole the STAG INDUSTRIES and DARK KNIGHTS Technology and hoards resources and protects both
 * **FOES:** Everyone except BIRDS
 * **JOIN:** NOT ALLOWED
 ### RAIDERS
