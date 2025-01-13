@@ -20,8 +20,8 @@ INVINCIBLE - Diverse Loadouts - Press F to interact with them, and the quest dia
 ### AI with NO ARMBAND - CIVILIANS
 PEACEFUL - Scientists, Thrill-Seekers, Hunters & Civilians - No Specializations - Random Unarmed to Small Arms - Plentiful
 ### ZENITH STAR - Authorities
-DEFENSIVE - POLICE & GUARDS - Handgun Specializations - Mostly Guarding Civilians - Rarely Roams Map
-HOSTILE - SHERIFF & DEPUTIES - Shotgun & PDW Specializations - Mostly Hunting Raiders & Shamans - Roams Map
+* DEFENSIVE - POLICE & GUARDS - Handgun Specializations - Mostly Guarding Civilians - Rarely Roams Map
+* HOSTILE - SHERIFF & DEPUTIES - Shotgun & PDW Specializations - Mostly Hunting Raiders & Shamans - Roams Map
 ### WHITE - The Peacekeepers 
 DEFENSIVE - Armed civilians that formed a clan promoting peace on the islands between all clans.  They have been all but killed off completely, with only a handful of clansmen left. Shows what being nice will do for you in Apocalypse Isle.
 
