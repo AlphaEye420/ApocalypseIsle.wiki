@@ -23,7 +23,7 @@ Also found in game in the book, the very detailed lore that goes with the server
 
 Please note that over the course of time, the lore evolves ever so slightly.
 
-~ [Click for a DayZ Audiobook complete with this original lore _(released May 2023)_
+~ [**Click for a DayZ Audiobook complete with this original lore** _(released May 2023)_
 ![Youtube logo](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/1e946786-7164-45c4-8a12-62cfb3c7a2d0)](https://youtu.be/AkWqUiy1ECg)
 
 ## CREDITS
