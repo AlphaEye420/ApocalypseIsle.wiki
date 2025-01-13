@@ -1,8 +1,7 @@
 Factions are how AI (and players should they join a faction) interact with each other, generally speaking, the rules of engagement is set by faction.  The [clans](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info) are another level of organization below 'faction' meaning multiple clans can be part of one faction, or multiple factions per one clan.  There are two factions that only the AI can be, that is Boss (badass one-offs) & Infected (citizens w/ Kuru), totaling 10 factions on the server.
 
 ### FACTION VS FACTION RULES OF ENGAGEMENT
-* **Notice the column "Viewed Negatively By" showing what other faction will kill on sight**
-* Dark Arts mean zombies and animals will fight for them and not attack them
+**Notice the column "Viewed Negatively By" showing who will kill on sight** - Dark Arts mean zombies and animals will not attack
 
 CLANS & FACTIONS LISTED BY LEVEL OF DIFFICULTY (updated Jan 2025):
 ![faction](https://github.com/user-attachments/assets/b2d9b678-f816-48e0-a96b-dff0879744ab)
