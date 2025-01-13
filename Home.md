@@ -39,7 +39,7 @@ Please note that over the course of time, the lore evolves ever so slightly.
 * The music you hear when playing the in-game guitar was played/written by these artists: orangery, American Legion, Luiz Murá, William King, Many Moons Ago, Peter Lainson, Martin Kiem, Dan Barracuda, J. S. Bach
 * All music and sounds have permissions granted royalty free for non-monetized use
 * Visit our [Discord](discord.gg/BdkSUQENhM) for more information
-
+### Don't forget to press B in game to access most of this wiki's information 
 ![AprilBook](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/a6c233fb-89a1-4e16-8bae-6b7c4185af36)
 _____
 
