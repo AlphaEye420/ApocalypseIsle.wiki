@@ -7,6 +7,7 @@
 ## WIKI TOPICS
 * [Server RULES](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
 * [Gameplay Features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features)
+* [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
 * [Server Markers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers)
 * [AI Clan & Armband Color Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info)
 * [AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details)
@@ -17,7 +18,6 @@
 * [Currency Information](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
 * [Server Event Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-Info)
 * [Mod-Specific Crafting/Hints/Spoilers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers)
-* [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
 ## [Apocalypse Isle Lore!](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!)
 Also found in game in the book, the very detailed lore that goes with the server's AI setup, written by AlphaEye using ChatGPT
 
