@@ -18,7 +18,7 @@
 * [Server Event Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-Info)
 * [Mod-Specific Crafting/Hints/Spoilers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers)
 ### [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
-### [Apocalypse Isle Lore!](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!)
+## [Apocalypse Isle Lore!](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!)
 Also found in game in the book, the very detailed lore that goes with the server's AI setup, written by AlphaEye using ChatGPT
 
 Please note that over the course of time, the lore evolves ever so slightly.
