@@ -31,7 +31,7 @@ Please note that over the course of time, the lore evolves ever so slightly.
 ![Youtube logo](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/1e946786-7164-45c4-8a12-62cfb3c7a2d0)](https://youtu.be/AkWqUiy1ECg)
 
 ## CREDITS
-* Server was created by admin, Alpha Eye, with no repacking of mods and no monetization whatsoever.  Every player has access to the same perks and items with no priority
+* Server was created by admin, Alpha Eye
 * Detailed Lore was written by ChatGPT, guided and filtered by Alpha Eye (75% of the lore is AI written for sure) - then, edited by Alpha Eye
 * Alpha & Beta Testing done by Ace Ironsight & Alpha Eye
 * CHEERS to all the mod developers that made the mods we use!!  _Especially to the dayz expansion team, and to John McLane for Deer Isle map!_
