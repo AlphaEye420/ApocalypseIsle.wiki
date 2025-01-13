@@ -1,7 +1,7 @@
 ### FACTION VS FACTION RULES OF ENGAGEMENT
 Factions are how AI (and players should they join a faction) interact with each other; the rules of engagement is set by faction.  
 
-The [clans](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info) are another level of organization below 'faction' meaning multiple clans can be part of one faction.
+The [clans](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info) are another level of organization below faction meaning multiple clans can be part of one faction.
 
 **Notice the column "Viewed Negatively By" showing who will kill on sight** - Dark Arts mean zombies & animals will not attack
 
