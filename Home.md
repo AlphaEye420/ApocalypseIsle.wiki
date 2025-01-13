@@ -2,7 +2,7 @@
 * This wiki contains details about specific things a player can do on the server
 * **Navigate using the right-hand panel or topic list below** or the [index below](https://github.com/AlphaEye420/ApocalypseIsle/wiki#index-of-server-related-terms)
 * You can find some of this information [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
-* APOCALYPSE ⚔ ISLE - DAYZ -  EXPANSION - DEER ISLE - [IP: 192.169.86.149:2302](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
+* APOCALYPSE ⚔ ISLE - DAYZ -  EXPANSION - DEER ISLE - [IP: 192.169.86.149:2302](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303) - [_**DZSA: Server Status & Mods**_](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
 ## WIKI TOPICS
 * [Server RULES](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
 * [Gameplay Features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features)
@@ -18,7 +18,6 @@
 * [Mod-Specific Crafting/Hints/Spoilers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers)
 
 ### [**_DEER ISLE WEB-MAP_**](https://dayz.ginfo.gg/deerIsle)
-### [_**DZSA: Server Status & Mods**_](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
 ### [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
 ### [Apocalypse Isle Lore!](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!)
 Also found in game in the book, the very detailed lore that goes with the server's AI setup, written by AlphaEye using ChatGPT
