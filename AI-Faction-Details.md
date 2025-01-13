@@ -5,7 +5,7 @@ The [clans](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband
 
 **Notice the column "Viewed Negatively By" showing who will kill on sight** - Dark Arts mean zombies & animals will not attack
 
-CLANS & FACTIONS LISTED BY LEVEL OF DIFFICULTY (updated Jan 2025):
+### CLANS & FACTIONS LISTED BY LEVEL OF DIFFICULTY (updated Jan 2025):
 ![faction](https://github.com/user-attachments/assets/b2d9b678-f816-48e0-a96b-dff0879744ab)
 
 ### PLAYER FACTION
