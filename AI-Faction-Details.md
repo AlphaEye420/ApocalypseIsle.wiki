@@ -16,9 +16,11 @@ NEW PLAYERS START AS WASHASHORE ~ "LEAVE FACTION" Quests lead back to Washashore
 ### CIVILIAN
 Flight response to most players and AI ~ FOES: Mercenaries, Shamans, Raiders ~ Join @ Marina Refuge 
 ### PEACEKEEPERS
-Vigilantes of the land that are generally passive by nature ~ FOES: Mercenaries, Shamans, Raiders ~ Join @ Mountain Refuge
+Vigilantes of the land that are generally passive by nature ~ FOES: Mercenaries, Shamans, Birds, Raiders ~ Join @ Mountain Refuge
 ### GUARDS
-Police, Sheriffs and Deputies along with Hospitaler Knights guard the locals ~ FRIENDLY: Peacekeepers and other Guards ~ FOE: anyone else that aims a gun or raises melee weapon or fists ~ Join @ Rockenheim Refuge
+Police guard the locals ~ FRIENDLY: Peacekeepers and other Guards ~ FOE: anyone else that aims a gun or raises melee weapon or fists ~ Join @ Rockenheim Refuge
+### SHERIFF
+Sheriffs and Deputies hunt the criminals of the land ~ FOES: Mercenaries, Shamans, Raiders ~ Join @ Mountain Refuge
 ### EAST
 GREEN armband DEER CLAN ONLY - Military folks from North America located in the far east of Deer Isle ~ FOES: WEST, Mercenaries, Shamans, Raiders, Washashores ~ Join @ the Deer Clan Base
 ### WEST
