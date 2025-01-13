@@ -22,6 +22,8 @@
 ### [Frequently Asked Questions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
 ### [Apocalypse Isle Lore!](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!)
 Also found in game in the book, the very detailed lore that goes with the server's AI setup, written by AlphaEye using ChatGPT
+
+Please note that over the course of time, the lore evolves ever so slightly.
 ### [Apocalypse Isle Discord](discord.gg/BdkSUQENhM)
 
 
