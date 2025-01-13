@@ -9,12 +9,17 @@ Detailed information and links to related wiki pages ~ _NOTE: INCOMPLETE!_
 
 [Click Here to Learn More about CLANS by Armband](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info)
 ### Civilian Faction AI
+### Peacekeepers Faction AI
 ### Guards Faction AI
+### Brawlers Faction AI
+### Sheriff Faction AI
+### Washashore Faction AI
 ### East/West Faction AI
 ### Mercenaries Faction AI
 ### Shamans Faction AI
+### STAG Faction AI
+### Birds Faction AI
 ### Raiders Faction AI
-### Washashore Faction AI
 # Static NPC's 
 ### Traders
 ### Quest Givers
