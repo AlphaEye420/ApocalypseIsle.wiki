@@ -10,9 +10,9 @@ The [clans](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband
 
 ### PLAYER FACTION
 When visiting certain server markers, find a PINK armband NPC & accept a quest to join a faction.  Reputation score is tied to faction, so all new faction members have 0 reputation.  Then at tiered levels of reputation, more quests become available from like-faction PINK armband NPCs.  Note that multiple clans may belong to your faction, so you may be able to get quests multiple places.  YOUR FACTION AFFECTS HOW AI INTERACT WITH YOU!
-## LIST OF Joinable FACTIONS
+## LIST OF FACTIONS
 ### WASHASHORE
-FOES: East*, West*, Mercenaries, Shamans, Raiders ~ * East and West factions don't reciprocate the hatred.  You can join any faction any time; visit the server markers and look for the Pink Armband NPC ~ Leave factions using the same NPC that gave you the faction you want to leave (resulting in Washashore)  ~ GET QUESTS @ the Rocky Lake Refuge
+FOES: Mercenaries, STAG, Shamans, Birds, Raiders ~ * East and West factions don't reciprocate the hatred.  You can join any faction any time; visit the server markers and look for the Pink Armband NPC ~ Leave factions using the same NPC that gave you the faction you want to leave (resulting in Washashore)  ~ GET WASHASHORE QUESTS @ the Rocky Lake Refuge
 
 NEW PLAYERS START AS WASHASHORE ~ "LEAVE FACTION" Quests lead back to Washashore
 ### CIVILIAN
