@@ -31,10 +31,9 @@ Please note that over the course of time, the lore evolves ever so slightly.
 ![Youtube logo](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/1e946786-7164-45c4-8a12-62cfb3c7a2d0)](https://youtu.be/AkWqUiy1ECg)
 
 ## CREDITS
-* Server was created by admin, Alpha Eye
-* Detailed Lore was written by ChatGPT, guided and filtered by Alpha Eye - then, edited by Alpha Eye
-* Alpha & Beta Testing done by Ace Ironsight & Alpha Eye
-* CHEERS to all the mod developers that made the mods we use!!  _Especially to the dayz expansion team, and to John McLane for Deer Isle map!_
+* Server was created by admin, AlphaEye - Alpha & Beta Testing done by AceIronsight & AlphaEye
+* Detailed Lore was written by ChatGPT, guided and filtered by Alpha Eye - then, edited by AlphaEye & AceIronsight
+* CHEERS to all the mod developers that made the mods we use!!  _Especially to the DayzExpansion team, and to JohnMcLane for DeerIsle map!_
 * The main menu music was written by Steve Oxen and is called 'Behind You'
 * The music found at our traders was written by these artists: AmbientAUDIOVISION, TheoJT, LightningTraveler, Enmel_, SamuelFJohanns, Steve Oxen, Myuu, YVHNII, David Fesliyan, MoozE, Serge Quadrado, Tim Kulig, Klangsegler, Dez
 * The music you hear when playing the in-game guitar was played/written by these artists: orangery, American Legion, Luiz Murá, William King, Many Moons Ago, Peter Lainson, Martin Kiem, Dan Barracuda, J. S. Bach
