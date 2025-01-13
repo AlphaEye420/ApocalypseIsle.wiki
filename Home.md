@@ -19,7 +19,7 @@
 * [Server Event Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-Info)
 * [Mod-Specific Crafting/Hints/Spoilers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers)
 ## [Apocalypse Isle Lore!](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!)
-Also found in game in the book, the very detailed lore that goes with the server's AI setup, written by AlphaEye using ChatGPT
+Also found in game in the book, the very detailed [lore](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!) that goes with the server's AI setup, written by AlphaEye using ChatGPT
 
 _Please note that over the course of time, the lore slightly evolves. [Click here to get to the start of this evolution](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#lore-rise-of-the-snake-clan)_
 
