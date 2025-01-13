@@ -34,7 +34,7 @@ These are listed in the order of the difficulty playing within the faction or en
 * **FOES:** STAG, Shamans, Birds, Raiders
 * **JOIN & QUESTS:** @ The Station _(requires being a Reputable Guard to join)_
 ### BRAWLERS
-* **TENDANCY:** Mostly Friendly, Roams Aimlessly
+* **TENDANCY:** Mostly Friendly, Roams Aimlessly - Has knockback in melee attacks
 * **FOES:** STAG, Shamans, Birds, Raiders
 * **JOIN:** NOT ALLOWED
 ### WASHASHORE
