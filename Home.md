@@ -1,7 +1,7 @@
 # APOCALYPSE ⚔ ISLE
 * This wiki contains details about specific things a player can do on the server
 * **Navigate using the right-hand panel or topic list below** or the [index below](https://github.com/AlphaEye420/ApocalypseIsle/wiki#index-of-server-related-terms)
-* You can find this information in the server book [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
+* You can find some of this information [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
 * APOCALYPSE ⚔ ISLE - DAYZ -  EXPANSION - DEER ISLE - [IP: 192.169.86.149:2302](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
 ## WIKI TOPICS
 * [Server RULES](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
