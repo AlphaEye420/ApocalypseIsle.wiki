@@ -3,7 +3,7 @@
 * **Navigate using the right-hand panel or topic list below** or the [index below](https://github.com/AlphaEye420/ApocalypseIsle/wiki#index-of-server-related-terms)
 * You can find some of this information [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
 * APOCALYPSE ⚔ ISLE - DAYZ -  EXPANSION - DEER ISLE - [IP: 192.169.86.149:2302](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303) - [DZSA: Server Status & Mods](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
-* [**DEER ISLE WEB-MAP**](https://dayz.ginfo.gg/deerIsle)
+* [**DEER ISLE WEB-MAP**](https://dayz.ginfo.gg/deerIsle) - [Apocalypse Isle Discord](discord.gg/BdkSUQENhM)
 ## WIKI TOPICS
 * [Server RULES](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
 * [Gameplay Features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features)
@@ -22,8 +22,6 @@
 Also found in game in the book, the very detailed lore that goes with the server's AI setup, written by AlphaEye using ChatGPT
 
 Please note that over the course of time, the lore evolves ever so slightly.
-### [Apocalypse Isle Discord](discord.gg/BdkSUQENhM)
-
 
 ~ [Click for a DayZ Audiobook complete with this original lore _(released May 2023)_
 ![Youtube logo](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/1e946786-7164-45c4-8a12-62cfb3c7a2d0)](https://youtu.be/AkWqUiy1ECg)
