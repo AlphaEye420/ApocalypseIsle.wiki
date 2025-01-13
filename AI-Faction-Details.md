@@ -3,6 +3,7 @@ Factions are how AI (and players should they join a faction) interact with each 
 ### FACTION VS FACTION RULES OF ENGAGEMENT
 * **Notice the column "Viewed Negatively By" showing what other faction will kill on sight**
 * Dark Arts mean zombies and animals will fight for them and not attack them
+
 CLANS & FACTIONS LISTED BY LEVEL OF DIFFICULTY (updated Jan 2025):
 ![faction](https://github.com/user-attachments/assets/b2d9b678-f816-48e0-a96b-dff0879744ab)
 
