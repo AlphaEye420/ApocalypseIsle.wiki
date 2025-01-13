@@ -32,7 +32,7 @@ Please note that over the course of time, the lore evolves ever so slightly.
 
 ## CREDITS
 * Server was created by admin, Alpha Eye
-* Detailed Lore was written by ChatGPT, guided and filtered by Alpha Eye (75% of the lore is AI written for sure) - then, edited by Alpha Eye
+* Detailed Lore was written by ChatGPT, guided and filtered by Alpha Eye - then, edited by Alpha Eye
 * Alpha & Beta Testing done by Ace Ironsight & Alpha Eye
 * CHEERS to all the mod developers that made the mods we use!!  _Especially to the dayz expansion team, and to John McLane for Deer Isle map!_
 * The main menu music was written by Steve Oxen and is called 'Behind You'
