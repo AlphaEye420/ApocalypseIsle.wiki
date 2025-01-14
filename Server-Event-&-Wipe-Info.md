@@ -1,4 +1,4 @@
-**Server Last Wiped October 15th in conjunction with the DayZ 1.26 Update**
+**Server Last Wiped October 15th, 2024 in conjunction with the DayZ 1.26 Update**
 
 **GENERAL INFO:**
 * Many minor events take place on the server constantly, making for good solo play, however, when an event involves server lore, things are much different - *see [gameplay features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features) for info on minor events*
