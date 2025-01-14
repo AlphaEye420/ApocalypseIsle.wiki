@@ -93,3 +93,8 @@ HOSTILE - Diverse Loadouts - Heavy Arms Specialization - Usually Solitary Woods 
 HOSTILE - RARE newcomers of unknown origin and intent
 
 ![washashoreKinght](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/bdc29bef-2563-47ab-9d9b-bda9dc22a202)
+
+### AI with STAG ARMBAND - STAG Industries & Armies
+HOSTILE - RARE time travelers looking to restore their former glory and repair their legacy
+
+![stag34](https://github.com/user-attachments/assets/5b85727c-135d-496b-b61e-a9e9731514c8)
