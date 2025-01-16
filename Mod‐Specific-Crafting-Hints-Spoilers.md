@@ -37,7 +37,7 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 ### Mining Objects
 * Certain train boxcars & little wrecked boats can now be 'mined' to find random items, including gold & silver
 * Use pickaxe to 'mine for hidden compartments'
-
+____________
 # General Crafting Info
 
 ### Forge Info
