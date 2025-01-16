@@ -56,7 +56,6 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * Gold and Silver
   * Combine 10 silver nuggets with any propane torch to make 1 silver ingot - _(100 nuggets = 10 ingots)_
   * Combine 100 gold nuggets with any propane torch to make 1 gold ingot
-  * _(unfortunately, propane level doesn't decrease)_
   * See [Currency Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Currency-%E2%80%90-Gold-&-Silver)
 * Others: Combine 10 metal nuggets at a **Forge Anvil** to make 1 ingot bar
 ## Craft Items with Metal Bars
