@@ -5,7 +5,7 @@ Start a territory with a flagpole kit - This will provide you and your invited t
   * Don't intercept the pole with objects or building walls, floors
   * The pole can go trough ceilings so long as the ceiling height is well more than the height of a player
 ### Placement Rules
-Max 2 Territories - Max Membership 5 Members - Only you can build within 100m radius from flag - 3 separate locations allowed - Server AUTO-REJECTS places you can't build - If you accept an invite to another player's territory, it counts as 1 of your 2 max territories
+Max 2 Territories - Max Membership 5 Members - Only you can build within 100m radius from flag - 2 separate locations allowed - Server AUTO-REJECTS places you can't build - If you accept an invite to another player's territory, it counts as 1 of your 2 max territories
 ### Base Building
 Build a base to protect your flag from being taken down by rivals - **Territories are not required to create bases**
 ### No guarantee things will stay
