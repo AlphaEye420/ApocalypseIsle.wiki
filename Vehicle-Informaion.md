@@ -5,9 +5,8 @@ You can store up to 2 vehicles in the Virtual Garage.  Access is found by pressi
 Camonetting your vehicle can greatly increase the security of your vehicle and the items inside, mainly against server despawning, but also it can hide vehicles from your adversaries view.
 ## VEHICLE SPAWNS
 There are dozens of possible vehicle types from boats, trucks, cars, bikes, atvs to helicopters.  Look for them at vehicle related parts of towns or at server markers (refuges and bases)
-MAINTENANCE & DAMAGE
 ## MAINTENANCE & DAMAGE
-Vehicle damage is turned off for lag causing wrecks.  However, your character can still suffer damage from wrecks.  You need to keep a working battery, sparkplug, gasoline and radiator, and water will get rid of radiator smoke.  Fill the radiator with bottle or can of water, find the prompt with the hood open.
+You can suffer personal injury from wrecks, and ruined vehicles QUICKLY despawn.  You need to keep a working battery, sparkplug, gasoline and radiator, and water will get rid of radiator smoke.  Fill the radiator with bottle or can of water, find the prompt with the hood open.
 # HELI FLYING TRICK
 'F' when in first person view in the cockpit of a heli will toggle auto-hover.  This alone is helpful, but turns off when you move the heli controls again.  You can goto escape menu and select options, and find the vehicle settings for expansion.  There set the auto-hover to stay on at all times, where you accel slower, but fly stable at all times.
 
