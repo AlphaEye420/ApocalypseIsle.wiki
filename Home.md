@@ -101,8 +101,6 @@ _____
 
 [NPC](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-diff-ai-and-npc)
 
-[Quest Guide](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#quests---overview) | [Quest FAQ](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#why-do-quests--salary)
-
 [Recipes](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#is-there-a-recipe-list)
 
 [Reputation Score](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#what-is-the-reputation-score)
