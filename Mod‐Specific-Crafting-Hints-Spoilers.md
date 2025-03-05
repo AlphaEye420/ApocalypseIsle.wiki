@@ -77,25 +77,3 @@ ____________
 
 **FIND MOST CRAFTING HELP IN GAME BY PRESSING 'B' (THE BOOK)**
 ![Screenshot 2024-07-17 222615](https://github.com/user-attachments/assets/5a3174c5-14d8-47a5-8bde-a1799eed751d)
-
-____
-
-# QUESTS - OVERVIEW
-* This is an overview of the available quests at the various server markers
-* Individual quest information is given by the NPC via text, it's important to read it all
-* This section of the Wiki is intended to help players choose a new path on the server
-* This section of the Wiki is NOT intended as tutorials for individual quests
-* The information below is NOT available in the in-game 'B' book
-## SPOILER ALERT!
-**If you would like to experience the server's quests organically, then DO NOT look at the pic's below!**
-![AI_LOGO](https://github.com/user-attachments/assets/181f85ca-9e34-4599-955e-da45865dac70)
-
-
-### Find Work at the Refuges
-![FINDWORK](https://github.com/user-attachments/assets/552f7ec4-a4d8-41f8-83c9-7ed28a266db1)
-
-### Join the Deer-Wolf War
-![QUEST-GUIDE 1](https://github.com/user-attachments/assets/0be053f0-dc35-4a61-bc37-6b5d70c5ef5c)
-
-### Miscellaneous Mayhem
-![FINDWORK3](https://github.com/user-attachments/assets/e7d6e9bf-90b7-4bfb-9093-bb68d2002f7f)
