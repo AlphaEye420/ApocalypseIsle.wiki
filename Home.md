@@ -1,5 +1,5 @@
-# APOCALYPSE ⚔ ISLE
 ![AI graveyard logo](https://github.com/user-attachments/assets/7f9aa93e-dca9-4087-afc2-d6ef05d1ea9d)
+# APOCALYPSE ⚔ ISLE
 * This wiki contains details about specific things a player can do on the server
 * **Navigate using the right-hand panel or topic list below** or the [index below](https://github.com/AlphaEye420/ApocalypseIsle/wiki#index-of-server-related-terms)
 * You can find some of this information [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
