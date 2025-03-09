@@ -81,6 +81,3 @@ Found at the bottom of the left-hand-side list (when first pressing B) - coming 
 
 ## How do I fly a helicopter?
 [Click here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion#heli-flying-trick) for details on the best practice for Expansion heli's.
-
-## Bags in Armband Slot?
-Visit clothing traders to see what bags you can put in the armband slot, as there is a market category dedicated to them.  The max size is 5x7 or 35 slots.
