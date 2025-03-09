@@ -11,6 +11,9 @@ _⚔ PVP/E NO HOLDS BARRED ⚔ Solo gameplay with Roughly 100 mods + DayZ Expans
 * Exchanges are found at Eli's ammo shop in Newhaven and Portland, or see Rolf in Sunset Cross or Francis in Stonington
 * Maria, dressed in black, is in the back of these shops ready to trade gold and silver
 
+## DISEASE & HEALTH
+![dayz illness](https://github.com/user-attachments/assets/d3aef741-7194-48d4-82c3-4267c535484f)
+
 # FREQUENTLY ASKED QUESTIONS
 ## When are server restarts?
 * **SERVER RESTARTS** every 3hrs synced to Midnight US Central Time, with 10m, 5m, 2m, 1m-final warnings
