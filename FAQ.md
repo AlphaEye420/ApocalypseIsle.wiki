@@ -34,9 +34,6 @@ A DayZ Expansion update made it to where some code locks won't work on some item
 
 [Click Here for a detailed video on using codelocks](https://youtu.be/rdjFNHbVztg)
 
-## Do I have to sleep?
-Yes, sleep by a fire in a tent or cabin at night, and you will get to 100% energy, otherwise your max is capped when you sleep.  To sleep hold period key and select poses then lie down ~ Some drinks or meds may replenish your energy without sleeping.  You can find more information on sleep under "Tiredness" in the Illness section of the book.
-
 ## Are all AI threatening?
 No! [Click Here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info) to learn more details but in general:
 * AI belong to [factions](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details), which determines their reaction to another player's or AI's faction
