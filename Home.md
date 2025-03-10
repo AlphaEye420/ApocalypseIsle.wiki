@@ -12,7 +12,7 @@
 * [Server Markers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers)
 * [AI Clan & Armband Color Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info)
 * [AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details)
-* [Illness & Treatment](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Illness-&-Treatments)
+* [Illness & Treatment](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#disease--health)
 * [Territories & Building Bases](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
 * [Vehicle Information](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion)
 * [Diving & Boating](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
@@ -90,11 +90,11 @@ _____
 
 [Helicopters](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion#heli-flying-trick)
 
-[Illness](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Illness-&-Treatments)
+[Illness](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#disease--health)
 
 [Item Rarity ](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#is-there-item-rarity)
 
-[Medical Treatment](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Illness-&-Treatments)
+[Medical Treatment](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#disease--health)
 
 [Mining](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers#-dayz-mining-system-mod)
 
