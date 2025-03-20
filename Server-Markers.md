@@ -4,7 +4,7 @@ NOTES:
 * Compasses 'I' Key and GPS units 'N' key need to be looted or bought to use (and 9v battery for GPS)
 * Holding 'N' and tapping 'N' have two different functions on the GPS unit
 
-_**MARKERS IN ORDER AS THEY APPEAR IN MAP LEFT HAND LIST**_:
+____**MARKERS IN ORDER AS THEY APPEAR IN MAP LEFT HAND LIST**____:
 ## MULTI-COLORED MARKERS
 **AI CLAN BASES** colorized by armband, with some bases also having a quest giving NPC (pink armband) - heavily guarded
 ## SILVER SERVER MARKERS
