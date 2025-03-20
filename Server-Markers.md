@@ -2,6 +2,7 @@ NOTES:
 * Server Markers are not 3D on our server, however, you can make a 3D personal marker at a server marker
 * Use 'M' key for map ingame with NO NEED to loot map items for your inventory 
 * Compasses 'I' Key and GPS units 'N' key need to be looted or bought to use (and 9v battery for GPS)
+* Holding 'N' and tapping 'N' have two different functions on the GPS unit
 
 _MARKERS IN ORDER AS THEY APPEAR IN MAP LEFT HAND LIST_:
 ## MULTI-COLORED MARKERS
