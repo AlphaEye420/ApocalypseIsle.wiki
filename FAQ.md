@@ -10,7 +10,7 @@ _⚔ PVP/E NO HOLDS BARRED ⚔ Solo gameplay with Roughly 100 mods + DayZ Expans
 ## Trading Silver for Gold
 * Exchanges are found in Northaven, Deep Water, Portland, Rockenheim, Old Town, Sunset Cross, Oceanville and Stonington
 * Maria, dressed in black in the back of shops, or the change machine on the wall are ready to trade gold and silver
-* Buy bars to consolidate nuggets, and but gold to consolidate silver
+* Buy bars to consolidate nuggets, and buy gold to consolidate silver
 ________
 # DISEASE & HEALTH
 ![dayz illness](https://github.com/user-attachments/assets/d3aef741-7194-48d4-82c3-4267c535484f)
