@@ -24,10 +24,10 @@ ________
 [**Click to see the Currency Section at the top of page for details**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#currency-info)
 
 ## Where is the Black-Market?
-This server has no safe markets, therefor it'd be wise to treat all of the dozens of our traders as if they were black markets!
+This server has no safe markets, therefor it'd be wise to treat all of the dozens of the traders as if they were black markets!
 
 ## How do I see the in-game time?
-Buy or loot the alarm clock, or the desk clock.  The time on these is correct for in-game.
+Buy or loot the alarm clock, or the desk clock.  The time on these is correct for in-game. You can also see time in the pop-up when entering a city's limit.
 
 ## Why 2 codelock types?
 
