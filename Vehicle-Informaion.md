@@ -12,7 +12,7 @@ You can suffer personal injury from wrecks, and ruined vehicles QUICKLY despawn.
 **DayZ 1.26 update broke boats - please ignore the in this section until further notice**
 * Boats are found at docks and in coves of water, all over the map, you can also buy them.
 * Use them like you use a car, sit using prompt, and make sure you have all of the needed resources to run the engine.
-* ~~The 'Z' Key toggles your anchor rope if you have one. This may be the reason you can't move forward!~~
+* The 'Z' Key toggles your anchor rope
 ### DIVING
 * You can loot or buy supplies for snorkeling and diving like an air tank
 * If you use a full suit you can just walk on the sea floor
