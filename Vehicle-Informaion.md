@@ -2,7 +2,7 @@
 Cars, trucks, motorcycles, atvs, and more are available to loot throughout the map, and you can sell them but you cannot buy them.  Look around places where you see broken down cars, and also you can find vehicles on farms and houses at the ends of dead end roads.
 ### VIRTUAL GARAGE
 You can store up to 2 vehicles in the Virtual Garage.  Access is found by pressing 'F' when looking at a city limits sign on the edge of towns.
-### CAMONETS ARE YOUR FRIEND
+### CAMONETS PROTECT
 Camonetting your vehicle can greatly increase the security of your vehicle and the items inside, mainly against server despawning, but also it can hide vehicles from your adversaries view.
 ### VEHICLE SPAWNS
 There are dozens of possible vehicle types from boats, trucks, cars, bikes, atvs to helicopters.  Look for them at vehicle related parts of towns or at server markers (refuges and bases)
