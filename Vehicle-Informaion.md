@@ -7,7 +7,7 @@ Camonetting your vehicle can greatly increase the security of your vehicle and t
 There are dozens of possible vehicle types from boats, trucks, cars, bikes, atvs to helicopters.  Look for them at vehicle related parts of towns or at server markers (refuges and bases)
 ## MAINTENANCE & DAMAGE
 You can suffer personal injury from wrecks, and ruined vehicles QUICKLY despawn.  You need to keep a working battery, sparkplug, gasoline and radiator, and water will get rid of radiator smoke.  Fill the radiator with bottle or can of water, find the prompt with the hood open.
-## DIVING & BOATING
+## BOATING & DIVING
 ### DIVING
 * You can loot or buy supplies for snorkeling and diving like an air tank
 * If you use a full suit you can just walk on the sea floor
