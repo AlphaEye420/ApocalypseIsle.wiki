@@ -23,7 +23,7 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 * There are quests at many of the upper server markers, but none are more secretive and coveted as the quest to join the Shamans faction.  The Shamans are not attacked by non-human creatures and use the creatures to thier advantage in stealthy ambush attacks. The two pink Armband NPC's you need to meet are Daria and Tabitha. Go find them! (_quest updated 3/1/24_)
 * The Raven Clan and Snake Clan bases are not marked by a server marker, and the Ravens have a hidden Washashore only trader ~ some of the other clans also have hidden Faction Traders
 * Wolf, Raven and Hawk Clan Base buildings, and some other map-wide hidden buildings are specific to our server
-* There are some shark infested waters - visit the oil rigs to possible meet a great white shark! ~ There is also a hidden Dinosaur Park
+* There is a hidden Dinosaur Park as well as a zoo from hell.  Then, you may find the cemeteries interesting in the dark hours.
 * Trains can dynamically spawn in various places on the map with great loot and challenges - Train boxcars sometimes have hidden compartments you can use a pickaxe to find - there are random trains that spawn with either AI or zombie guarding them
 * 4 DNA Strongrooms are stationary, but the Purple one has a 50% chance to spawn in 1 of 2 locations - 5 DNA crates lie somewhere in the map unguarded and ready for a key of the same color - There is also a hidden DNA supplies trader somewhere on the map without a server marker
 * There is an X-wing hidden with a possible Jedi Spawn
