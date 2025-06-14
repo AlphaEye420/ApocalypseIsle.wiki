@@ -1,3 +1,4 @@
+# INFORMATION
 Cars, trucks, motorcycles, atvs, and more are available to loot throughout the map, and you can sell them but you cannot buy them.  Look around places where you see broken down cars, and also you can find vehicles on farms and houses at the ends of dead end roads.
 ## VIRTUAL GARAGE
 You can store up to 2 vehicles in the Virtual Garage.  Access is found by pressing 'F' when looking at a city limits sign on the edge of towns.
@@ -7,7 +8,7 @@ Camonetting your vehicle can greatly increase the security of your vehicle and t
 There are dozens of possible vehicle types from boats, trucks, cars, bikes, atvs to helicopters.  Look for them at vehicle related parts of towns or at server markers (refuges and bases)
 ## MAINTENANCE & DAMAGE
 You can suffer personal injury from wrecks, and ruined vehicles QUICKLY despawn.  You need to keep a working battery, sparkplug, gasoline and radiator, and water will get rid of radiator smoke.  Fill the radiator with bottle or can of water, find the prompt with the hood open.
-## BOATING & DIVING
+# BOATING & DIVING
 ### BOATS
 **DayZ 1.26 update broke boats - please ignore the in this section until further notice**
 * Boats are found at docks and in coves of water, all over the map, you can also buy them.
