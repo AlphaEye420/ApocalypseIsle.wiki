@@ -5,7 +5,7 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 * **NUMEROUS AI TYPES** -- Check the ARMBAND section (right menu -->) to learn the clans' color coordination
 * Helis, Cars, Boats, ATV's, Bikes, Loot, Zombies, Mutants & MANY Animal types spawn map-wide 
 * Some **Dynamic AI Helicopters** can be shot down before it reaches its destination
-* **TRADERS:** 50+ NPC's located at every single town market on the map (both the small and large stores); The traders carry a small stock of all types of items.  Remember, traders are friendly, but their neighbors might try to kill you!
+* **TRADERS:** 50+ NPC's located at every single town market on the map (both the small and large stores); The traders carry a small stock of all types of items.  Apocalypse Isle Server has it's own method of restocking the inventories of each trader individually. Remember, traders are friendly, but their neighbors might try to kill you!  
 * **QUESTS:** Found at non-trader server markers - PINK ARMBAND NPC's will give you quests to help build your gear collection & get you involved in the Deer Isle Lore.  Also you can change your faction which greatly changes the difficulty of the game.
 * **AI RECRUITS**: make your group by pressing 'F' to recruit or dismiss, and hold 'T' to give commands
 * **AI MISSIONS:** kill all of the mission targets, get their loot + a nearby reward appears when complete
