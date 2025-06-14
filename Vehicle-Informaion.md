@@ -3,7 +3,7 @@ Cars, trucks, motorcycles, atvs, and more are available to loot throughout the m
 ### VIRTUAL GARAGE
 You can store up to 2 vehicles in the Virtual Garage.  Access is found by pressing 'F' when looking at a city limits sign on the edge of towns.
 ### CAMONETS PROTECT
-Camonetting your vehicle can greatly increase the security of your vehicle and the items inside, mainly against server despawning, but also it can hide vehicles from your adversaries view.
+Camonetting your vehicle can greatly increase the security of your vehicle and the items inside, mainly against server despawning, but also it can lessen your vehicles from gaining your adversaries' attention.
 ### VEHICLE SPAWNS
 There are dozens of possible vehicle types from boats, trucks, cars, bikes, atvs to helicopters.  Look for them at vehicle related parts of towns or at server markers (refuges and bases)
 ### MAINTENANCE & DAMAGE
