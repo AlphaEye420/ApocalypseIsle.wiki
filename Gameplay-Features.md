@@ -16,7 +16,7 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 * **NO RULES against base raiding/camping** - NO PvP conduct rules 
 * **BEWARE! - Many ways to die - Hardcore survival** - Friendly & Hostile AI - Loot is plentiful - Use stealth visiting the dozens of server markers - Travel quietly in cover & pause movement only in hiding - It is truly No Holds Barred!
 ## Server Tourism
-* **DEER ISLE** - The Deer Isle Map itself has an immense quest line to check out, Google it!
+* **DEER ISLE** - The Deer Isle Map, itself very immense, has a quest line to check out, Google it!
 * **CUSTOM BUILDS** - This server has many things placed in the Deer Isle map that you will only find here - Wolf, Raven and Hawk Clan Base buildings, and some other map-wide hidden buildings are specific to our server
 * **SERVER EVENTS** - Server events always leave the remnants of the [server lore](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!) behind for you to visit, so if you read something in the lore, chances are you can visit much of it - OR - be a part of the events when they rerun in the next announced server event
 * **MARKED MAP** - There are quests at many of the upper server markers, but none are more secretive and coveted as the quest to join the Shamans faction.  The Shamans are not attacked by non-human creatures and use the creatures to thier advantage in stealthy ambush attacks. The two pink Armband NPC's you need to meet are Daria and Tabitha. Go find them! (_quest updated 3/1/24_)
