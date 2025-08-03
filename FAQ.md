@@ -12,7 +12,9 @@ _⚔ PVP/E NO HOLDS BARRED ⚔ Solo gameplay with Roughly 100 mods + DayZ Expans
 * Maria, dressed in black in the back of shops, or the change machine on the wall are ready to trade gold and silver
 * Buy bars to consolidate nuggets, and buy gold to consolidate silver
 ________
-# DISEASE & HEALTH
+# SLEEP, DISEASE & HEALTH
+For information related to sleeping and the half moon icon [click here](https://steamcommunity.com/sharedfiles/filedetails/?id=3468961047).
+For disease and other health info, see below:
 ![dayz illness](https://github.com/user-attachments/assets/d3aef741-7194-48d4-82c3-4267c535484f)
 
 # FREQUENTLY ASKED QUESTIONS
