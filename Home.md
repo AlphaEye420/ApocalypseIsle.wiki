@@ -118,7 +118,7 @@ _____
 
 [Time Travelers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#history-lore-aliens--time-travelers)
 
-[Trader Markets](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers#bronze-server-markers) | [Trader Music](https://steamcommunity.com/sharedfiles/filedetails/?id=2974554379)
+[Trader Markets](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Traders) | [Trader Music](https://steamcommunity.com/sharedfiles/filedetails/?id=2974554379)
 
 [Under-Sea Crates](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating#under-sea-crates)
 
