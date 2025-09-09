@@ -11,4 +11,4 @@ _______
 _______
 ### Personal Markers
 * Make as many as you wish
-* Death Markers appear hear on player respawn
+* Death Markers appear here on player respawn
