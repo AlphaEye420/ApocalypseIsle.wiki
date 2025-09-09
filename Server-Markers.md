@@ -7,7 +7,7 @@ _______
 ### SERVER MARKERS
 * **AI CLAN BASES** colorized by armband, with some bases also having a quest giving NPC (pink armband) - heavily guarded
 * **CIVILIAN HANGOUTS (refuges)** - Many AI to interact & possibly recruit - police protected
-* **AI MISSIONS** & **AIRDROPS**: Some but not all AI MISSIONS and AIRDROPS provide markers, and these can QUICKLY gear up players - ALWAYS FOUND LAST IN THE LIST below the server markers IF one currently exists AND gives away its location - Otherwise listen for the sounds from these events to locate or use a helicopter
+* **AI MISSIONS** & **AIRDROPS**: Some but not all AI MISSIONS and AIRDROPS provide RED markers, and these can QUICKLY gear up players - ALWAYS FOUND LAST IN THE LIST below the server markers IF one currently exists AND gives away its location - Otherwise listen for the sounds from these events to locate or use a helicopter
 _______
 ### PERSONAL MARKERS
 * Make as many as you wish by click somewhere in the map
