@@ -7,6 +7,7 @@ _______
 ### SERVER MARKERS
 * **AI CLAN BASES** colorized by armband, with some bases also having a quest giving NPC (pink armband) - heavily guarded
 * **CIVILIAN HANGOUTS (refuges)** - Many AI to interact & possibly recruit - police protected
+* **The AUTHORITIES'** Locations denoted by a star
 * **AI MISSIONS**, **INVASIONS**, & **AIRDROPS**: Some but not all provide RED markers, and these can QUICKLY gear up players
   *  Found last in the list _IF_ one currently exists AND gives away its location
   *  Otherwise listen for the sounds from these events to locate or use a helicopter to scout
