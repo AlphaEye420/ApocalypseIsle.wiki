@@ -2,7 +2,7 @@
 * Use 'M' key for map ingame with NO NEED to loot map items for your inventory 
 * Compasses 'I' Key and GPS units 'N' key need to be looted or bought to use (and 9v battery for GPS)
 * Holding 'N' and tapping 'N' have two different functions on the GPS unit
-* Map Markers have 2D (on map) and 3D (in HUD) toggles
+* Map Markers have 2D (on map) and 3D (in HUD) toggles found in map, and the 'K' key toggles HUD in-game
 _______
 ### SERVER MARKERS
 * **AI CLAN BASES** colorized by armband, with some bases also having a quest giving NPC (pink armband) - heavily guarded
