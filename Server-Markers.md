@@ -10,5 +10,5 @@ _______
 * **AI MISSIONS** & **AIRDROPS**: Some but not all AI MISSIONS and AIRDROPS provide markers, and these can QUICKLY gear up players - ALWAYS FOUND LAST IN THE LIST below the server markers IF one currently exists AND gives away its location - Otherwise listen for the sounds from these events to locate or use a helicopter
 _______
 ### Personal Markers
-* Make as many as you wish
+* Make as many as you wish by click somewhere in the map
 * **Death Markers** appear here on player respawn
