@@ -1,4 +1,6 @@
 ![AI graveyard logo](https://github.com/user-attachments/assets/7f9aa93e-dca9-4087-afc2-d6ef05d1ea9d)
+
+
 <img width="1920" height="1080" alt="AI-Nuked" src="https://github.com/user-attachments/assets/806f2d05-8ef6-47ee-b7a1-bddbf5082f5a" />
 
 # APOCALYPSE ⚔ ISLE
