@@ -1,7 +1,4 @@
 ![AI graveyard logo](https://github.com/user-attachments/assets/7f9aa93e-dca9-4087-afc2-d6ef05d1ea9d)
-![AI ls logo](https://github.com/user-attachments/assets/806f2d05-8ef6-47ee-b7a1-bddbf5082f5a)
-
-
 # APOCALYPSE ⚔ ISLE
 * This wiki contains details about specific things a player can do on the server
 * **Navigate using the right-hand panel or topic list below** or the [index below](https://github.com/AlphaEye420/ApocalypseIsle/wiki#index-of-server-related-terms)
