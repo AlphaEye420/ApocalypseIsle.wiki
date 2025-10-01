@@ -1,7 +1,7 @@
 **Server Last Wiped October 15th, 2024 in conjunction with the DayZ 1.26 Update**
 # NEXT WIPE COMES WITH THE DAYZ 1.29 STABLE RELEASE!
 ________
-**GENERAL INFO:**
+**GENERAL EVENT INFO:**
 * Many minor events take place on the server constantly, making for good solo play, however, when an event involves server lore, things are much different - *see [gameplay features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features) for info on minor events*
 * When a server *LORE* event is running, the login screen and discord channels will let you know.  You can also find info on whether a lore event is running in the escape menu news in-game
 * Changes on the server during events include: AI patrols and loadouts dastrically different than the normal non-event server mode; loot and map events are different as well
