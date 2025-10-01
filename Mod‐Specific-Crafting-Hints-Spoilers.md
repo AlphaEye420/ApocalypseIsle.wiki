@@ -3,7 +3,7 @@ Crafting help is featured in the lower left of the in-game ('B' key) book.
 # @ DNA KEYCARDS
 ### General Information
 * _The small (1 inventory spot) keycards go to Deer Isle Map Hidden Quests ~ secrets for players to find out elsewhere_
-* **The Larger Keycards colors**: (6 inventory spot card) Green, Red, Blue, Yellow, and Purple ~ open specific vaults in Clan Strongrooms, as well as hidden crates
+* **The Larger Keycards colors**: (6 inventory spot card) Red, Green, Blue, Yellow, and Purple Keycards open specific vaults in Clan Strongrooms, as well as some hidden crates - NOTE: Colors listed by difficulty and loot quality - On this server Red is least hard, and Purple is hardest
 * **Strongroom Vault & Crate Locations**: Some HIDDEN in plain sight, others deep in the map ~ They are NOT found at the clan bases (no server marker); there are no clues given except for the Scout's Camp Quest... more quests to come in 2024.
 * **Activation:** You need to setup an electronics workbench to activate inactive keycards.  You also need the corresponding colored chip-pack to your card
 
