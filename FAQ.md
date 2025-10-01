@@ -51,7 +51,7 @@ The lower right hand corner of the HUD, and in the 'B' book under player status 
 
 **What rep levels are important?**
 
-Not all factions change levels at the same reputation, but generally: 100, 250, 500, 1000, 2500, 5000 are the possible levels new Lore Quests will emerge ~ 5k is max reputation and may earn a salary depending on your faction 
+Not all factions change levels at the same reputation, but generally: 100, 250, 500, 1000, 2500, 5000 are the possible levels new Lore Quests will emerge
 
 ## Why do quests?  _SALARY!_
 If you do the quests in some factions enough, they will start PAYING YOU A WEEKLY SALARY! ~ Otherwise, even if they don't do a salary, you will get better rewards as you take on more lore quests
