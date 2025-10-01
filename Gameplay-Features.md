@@ -27,7 +27,7 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 * **FACTION QUESTS** - Part of the point of taking faction quests is to be led towards the custom locations for our server that you won't find anywhere else - Perhaps the most secret Easter Egg of all is figuring out the line to join the Shamans Faction, there are no hints and only the most seasoned server vets will be able to figure out what to do
 ## Creatures
 * **ANIMALS:** Wide Variety of different animal types ~ Beware some rare animals are quite strong and will take a lot of bullets to kill; bring 50cal or larger to that fight
-* **ZOMBIES** come in 3 classes - Vanilla, Gorey Vanilla, [STAG Industries] - ALL zombies are slow and you can outrun them - STAG zombies are incredibly armored and can take a lot of damage
+* **ZOMBIES** come in many varieties as well, and some are incredibly armored and can take a lot of damage
 * **MUTANTS** run as fast or faster than you ~ Radioactively mutated, they come in the form of zombies, animals, and wtf is that ~ Many are a easy fight, though some are hard to kill and need good head shots to do the job ~ Mutants look very little like the original form of creature they were before the radiation took hold
 * **ALIENS** are hard to find - but there is no telling what you might run into at a space-craft landing or crash - many of the aliens have travelled forward or backward in time to get here ~ [Aliens' Lore](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#history-lore-aliens--time-travelers)
 ## Weather
