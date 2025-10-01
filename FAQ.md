@@ -22,11 +22,8 @@ ________
 * **SERVER RESTARTS** every 3hrs synced to Midnight US Central Time, with 10m, 5m, 2m, 1m-final warnings
 * **Steam & MOD Updates:** Happen hourly, if needed, starting a notification countdown at 10 min prior to forced update
 
-## How does currency work?
-[**Click to see the Currency Section at the top of page for details**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#currency-info)
-
 ## Where is the Black-Market?
-This server has no safe markets, therefor it'd be wise to treat all of the dozens of traders as if they were black markets!
+This server has no safe markets, therefor it'd be wise to treat all of the dozens of traders as if they were black markets!  Traders exist in all of the town market icon buildings on your map.  There are also hidden traders on the map that have more black market like gear.
 
 ## How do I see the in-game time?
 Buy or loot the alarm clock, or the desk clock.  The time on these is correct for in-game. You can also see time in the pop-up when entering a city's limit.
