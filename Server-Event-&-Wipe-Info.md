@@ -7,7 +7,7 @@
 * The subjects and locations in the lore match the map, and sometimes the map items stay permanently beyond the events, and other times you will only see these things on your journey during the event (for example bonfires, camps of AI, or Christmas Trees)
 * The details of the individual server events based on the server's lore can be found in other sections of the book
 
-## PAST LIVE EVENTS
+## PAST LIVE LORE ADDING EVENTS
 * [Ghosts of the Jaded Part 2](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#ghosts-of-the-jaded--part-2) - December 2024 *- Lore Finale*
 * [Ghosts of the Jaded Part 1](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#ghosts-of-the-jaded--part-1) - September 2024
 * [Rise of the Snake Clan Part 2](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#appendix-rise-of-the-snake-clan) - March-April 2024
