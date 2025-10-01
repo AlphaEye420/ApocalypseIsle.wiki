@@ -1,7 +1,7 @@
 ## Role Play Overview
 Assuming the body of a Deer Isle resident, you join the natives on a quest to rid Deer Isle of the terrible war machines & zombies that litter the land. Everyone on the islands has a cache of weapons & an unknown motive, making for a perpetual apocalypse. Clans & natives are all quite unpredictable, so be on alert!  Some folks will want to help; others will want you dead. Beware that some clans know the dark arts, teaming up with zombies & animals.  The landscape is beautiful, but don't be fooled, the amount of devastating consequences awaiting you is staggering! Gear up fast, be militaristic, take a stance in the chaos and see what quests lie ahead for you! Can you stay alive long enough to take on all that Apocalypse Isle has to offer?
 ## Apocalypse Isle Features
-* Several random loadouts for fresh spawns - GOOD CHANCE TO START GEARED!
+* Traditional DayZ events like crash-sites and toxic zones
 * **NUMEROUS AI TYPES** -- Check the ARMBAND section (right menu -->) to learn the clans' color coordination
 * Helis, Cars, Boats, ATV's, Bikes, Loot, Zombies, Mutants & MANY Animal types spawn map-wide 
 * **TRADERS:** 50+ NPC's located at every single town market on the map (both the small and large stores); The traders carry a small stock of all types of items.  Apocalypse Isle Server has it's own method of restocking the inventories of each trader individually. Remember, traders are friendly, but their neighbors might try to kill you!  NO SAFE ZONES!
