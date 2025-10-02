@@ -3,6 +3,7 @@
 ## No Holds Barred
 Kill or Be Killed - Shoot/trap anything or anyone you desire! 
 ## No Safe Zones!
+Recruit some AI to help deal with the Hard Core nature of the server
 ## The Goal - _whatever_
 Do whatever you want, but the goal of this server's game is to join a faction and make it to 5000 reputation (quests become available at rep-levels).   The Raiders faction's goal is total mayhem & the Washashore faction's goal is simply to survive! 
 ## SandBox ~ Base Building & Territory Rules
