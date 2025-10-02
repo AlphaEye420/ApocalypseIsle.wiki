@@ -25,9 +25,9 @@
 * **DayZ 1.29 items**  ◄
 * **Furniture**  ◄
 * **MaharlikaPH_Boats**  ◄
-* **ZombieNun**
 * **MVS_Slotfix**  ◄
 * **ZenFireplaceStick**  ◄
+* **ZombieNun**
 * **Doc's MVS Re-Texture**
 ### CHANGES
 * **REINSTATED: Some SNAFU, Deer Isle, Expansion & Vanilla Guns** *(with TF gone now + new v1.29 vanilla sounds)*
