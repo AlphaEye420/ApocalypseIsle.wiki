@@ -1,4 +1,4 @@
-**Server Last Wiped October 15th, 2024 in conjunction with the DayZ 1.26 Update**
+**Server Last Wiped March '25**
 # NEXT WIPE
 **Server Version 7 COMES WITH THE DAYZ 1.29 STABLE RELEASE!** - *Some items have already been instated*  
 *(yet to come)*   ◄ 
