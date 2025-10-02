@@ -38,7 +38,7 @@
 * **REMOVED: Deer Isle ATVs**  ◄
 * **LIMITED: Little Bird Skins** to only ARMA2 mod *(no doors anymore)*  ◄
 * **LIMITED: Crown Vic Skins** to only Black or Police skins  ◄
-* **UPDATED: Traders** with new categorical arrangements and additional radio tracks _(added DayZ's game music as spacial radio)_  ◄
+* **UPDATED: Traders** categorical arrangements and added radio tracks _(added DayZ's game music as spacial radio)_  ◄
 * **UPDATED: DNA Vault Loot**
 * **UPDATED: DNA Strongroom Enemies**
 * **UPDATED: Zen Car Workbench to accept gas cans correctly, and will also accept Expansion Heli Items
