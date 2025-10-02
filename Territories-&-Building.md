@@ -40,4 +40,4 @@ NOTE that on our Apocalypse Isle Server:
 * Check to see if you need to raise your flag periodically
 * Very lenient 45d grace period to re-raise flag - if missed all territory items despawn
 ________
-<img width="1920" height="1080" alt="BBPdownload" src="https://github.com/user-attachments/assets/9698fa12-f897-41a4-85cf-d697efec5a18" />
+<img width="960" height="540" alt="BBPdownload" src="https://github.com/user-attachments/assets/9698fa12-f897-41a4-85cf-d697efec5a18" />
