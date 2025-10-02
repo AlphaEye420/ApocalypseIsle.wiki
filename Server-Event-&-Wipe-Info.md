@@ -1,5 +1,65 @@
 **Server Last Wiped October 15th, 2024 in conjunction with the DayZ 1.26 Update**
-# NEXT WIPE COMES WITH THE DAYZ 1.29 STABLE RELEASE!
+# NEXT WIPE
+**Server Version 7 COMES WITH THE DAYZ 1.29 STABLE RELEASE!**  
+*(yet to come)*   ◄
+### REMOVED MODS
+* TacticalFlava  ◄
+* TF Re-textures  ◄
+* MuchStuffPack  ◄
+* MuchStuff Framework  ◄
+* WindstridesClothingPack  ◄
+* BMWs  ◄
+* DeerIsle Road Signs #2  ◄
+* BlackoutScorpions  ◄
+* PrehistoricFishMod  ◄
+* Animal Heads  ◄
+* Waterfall  ◄
+* Zen Notes  ◄
+* Zen Split UI  ◄
+* RF Watercraft  ◄
+* Alien Invasions
+* DayZ-Cat
+* Ambient Animals
+* Shooting Range Targets
+### ADDED MODS & ITEMS
+* **DayZ 1.29 items**  ◄
+* **Furniture**  ◄
+* **MaharlikaPH_Boats**  ◄
+* **ZombieNun**
+* **MVS_Slotfix**  ◄
+* **ZenFireplaceStick**  ◄
+* **Doc's MVS Re-Texture**
+### CHANGES
+* **REINSTATED: Some SNAFU, Deer Isle, Expansion & Vanilla Guns** *(with TF gone now + new v1.29 vanilla sounds)*
+* **REINSTATED: AI Missions** - *simpler this time and less loot, just a sure place to find geared foes*
+* **REINSTATED: Ability to use 3D server markers** in HUD
+* **REMOVED: City map markers** for less markers in HUD
+* **REMOVED: Virtual Garage** *(for now - signs removed, JMC added his own)*  ◄
+* **REMOVED: Deer Isle ATVs**  ◄
+* **LIMITED: Little Bird Skins** to only ARMA2 mod *(no doors anymore)*  ◄
+* **LIMITED: Crown Vic Skins** to only Black or Police skins  ◄
+* **UPDATED: Traders** with new categorical arrangements and additional radio tracks _(added DayZ's game music as spacial radio)_  ◄
+* **UPDATED: DNA Vault Loot**
+* **UPDATED: DNA Strongroom Enemies**
+* **UPDATED: Zen Car Workbench to accept gas cans correctly, and will also accept Expansion Heli Items
+* **UPDATED: AI Loadouts to be more single ammo-centric** so they carry more of the correct ammo for their possible gun
+  * Affects WEST, EAST, GUARDS, SHERIFF, STAG, SHAMANS, BIRDS, PEACEKEEPERS faction AI spawns
+  * Civilian, Brawlers, Raiders, and Mercenaries still pretty random like before
+* **UPDATED: Increased Map Loot** to account for AI looting buildings so much more now
+* **UPDATED: Secondary spawned items & Attachments chance for weapons, clothes and containers**
+  * **Fixed:** many missing entries - all vanilla clothing & bag loot now have a chance to contain inventory items
+  * **Fixed:** a few zombie types missing loot inventory
+  * **Fixed:** a few weapons - all should now have a chance to spawn with their attachments - *(including trader purchases)*
+  * **Updated:** Select MVS, BlackOps & STAG loot now have chance to contain inventory items
+  * *Chances for secondary items in map loot range from <1% to 50% depending on the item and/or host*
+* **UPDATED: FRESH SPAWNS now only get vanilla gear & Fresh Spawn Locations**
+* **UPDATED: Server Building Restrictions**
+* **UPDATED: AI Spawn locations**
+* **UPDATED: Animal Spawns & Zombie Spawns & Alien Invasions**
+* UPDATED: InGame Book and Wiki pages
+* WIP: All Server Marked Bases & Refuges - placing forever fireplace stoves & bins  ◄
+
+
 ________
 **GENERAL EVENT INFO:**
 * Many minor events take place on the server constantly, making for good solo play, however, when an event involves server lore, things are much different - *see [gameplay features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features#apocalypse-isle-features) for info on minor events*
