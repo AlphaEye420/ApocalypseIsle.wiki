@@ -1,4 +1,4 @@
-<img width="960" height="540" alt="AI-Nuked" src="https://github.com/user-attachments/assets/9a6822db-4f1c-4b4a-bedb-885ff5956c39" />
+
 ## No Holds Barred
 Kill or Be Killed - Shoot/trap anything or anyone you desire! 
 ## No Safe Zones!
