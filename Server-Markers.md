@@ -15,3 +15,5 @@ _______
 ### PERSONAL MARKERS
 * Make as many as you wish by click somewhere in the map
 * **Death Markers** appear here on player respawn
+________
+<img width="960" height="540" alt="Servermarkers" src="https://github.com/user-attachments/assets/670c8941-d63e-4700-aad4-8892772b0e67" />
