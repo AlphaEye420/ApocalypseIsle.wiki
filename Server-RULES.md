@@ -14,3 +14,5 @@ Use radios and proximity chat in game only - GLOBAL CHAT IS OFF TO PREVENT SPAMM
 ## RISK of LOSS ~ EXPERIENCE MAY VARY
 No admin refunded items.  MODS on this server are NUMEROUS, often encountering bugs or mod removals -  By playing, you accept the risk of losing ANYTHING in game, ANY TIME, without notice (as well as server wipes at DayZ base game version updates) ~ THIS IS ONE REASON WHY LOOT AND GEAR IS EASY TO GET HERE, NO NEED TO STOCKPILE MOST ITEMS AT BASE
 ## Cheaters=Banned
+________
+<img width="1920" height="1080" alt="AI-Nuked" src="https://github.com/user-attachments/assets/9a6822db-4f1c-4b4a-bedb-885ff5956c39" />
