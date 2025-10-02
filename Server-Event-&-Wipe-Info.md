@@ -41,7 +41,7 @@
 * **UPDATED: Traders** categorical arrangements and added radio tracks _(added DayZ's game music as spacial radio)_  ◄
 * **UPDATED: DNA Vault Loot**
 * **UPDATED: DNA Strongroom Enemies**
-* **UPDATED: Zen Car Workbench to accept gas cans correctly, and will also accept Expansion Heli Items
+* **UPDATED: Zen Car Workbench** to accept gas cans correctly, and will also accept Expansion Heli Items
 * **UPDATED: AI Loadouts to be more single ammo-centric** so they carry more of the correct ammo for their possible gun
   * Affects WEST, EAST, GUARDS, SHERIFF, STAG, SHAMANS, BIRDS, PEACEKEEPERS faction AI spawns
   * Civilian, Brawlers, Raiders, and Mercenaries still pretty random like before
