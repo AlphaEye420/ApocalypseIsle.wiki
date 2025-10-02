@@ -7,7 +7,7 @@ Start a territory with a flagpole kit - This will provide you and your invited t
 ### Placement Rules
 Max 2 Territories - Max Membership 5 Members - Only you can build within 100m radius from flag - 2 separate locations allowed - Server AUTO-REJECTS places you can't build - If you accept an invite to another player's territory, it counts as 1 of your 2 max territories
 ### Base Building
-Build a base to protect your flag from being taken down by rivals - **Territories are not required to create bases**
+Build a base to protect your flag from being taken down by rivals - **Territories are not required to create bases** - Sticks and rope to build DayZ expansion bases - Use BaseBuildingPlus Workbench and Blueprint to build more complex structures
 ### No guarantee things will stay
 Cover vehicles with camonets (use only the dark camo net that says 'camonet') or use the virtual garage to keep them from despawning, however, there is no guarantee things will not despawn; Sh%# happens ON ANY DAYZ SERVER
 ### Cement Mixers and Forge
