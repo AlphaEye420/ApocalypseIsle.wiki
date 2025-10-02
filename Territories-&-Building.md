@@ -38,6 +38,6 @@ NOTE that on our Apocalypse Isle Server:
 * Invite friends to spawn there using B book when they ARE IN YOUR TERRITORY with you
 * A territory is not needed for building, though it can greatly reduce item despawning
 * Check to see if you need to raise your flag periodically
-* Very lenient 45d grace period to re-raise flag - if missed all territory items despawn
+* Very lenient 45d grace period to re-raise flag - if missed all territory items despawn faster
 ________
 <img width="960" height="540" alt="BBPdownload" src="https://github.com/user-attachments/assets/9698fa12-f897-41a4-85cf-d697efec5a18" />
