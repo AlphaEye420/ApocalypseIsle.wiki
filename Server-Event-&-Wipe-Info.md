@@ -55,7 +55,6 @@
 * **UPDATED: FRESH SPAWNS now only get vanilla gear & Fresh Spawn Locations**
 * **UPDATED: Server Building Restrictions**
 * **UPDATED: AI Spawn locations**
-* **UPDATED: Trying a DayZ 0.63 style night darkness** - increases night difficulty
 * **UPDATED: Animal Spawns & Zombie Spawns & Alien Invasions**
 * WIP: InGame Book and Wiki pages  ◄
 * WIP: All Server Marked Bases & Refuges - placing forever fireplace stoves & bins  ◄
