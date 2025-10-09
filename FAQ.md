@@ -11,6 +11,7 @@ _⚔ PVP/E NO HOLDS BARRED ⚔ Solo gameplay with more than 100 mods + DayZ Expa
 * Exchanges are found in Northaven, Deep Water, Portland, Rockenheim, Old Town, Sunset Cross, Oceanville and Stonington
 * Maria, dressed in black in the back of shops, or the change machine on the wall are ready to trade gold and silver
 * Buy bars to consolidate nuggets, and buy gold to consolidate silver
+<img width="821" height="820" alt="Exchanges" src="https://github.com/user-attachments/assets/da56b976-c8a6-4547-a321-af04a8153eb4" />
 ________
 # SLEEP, DISEASE & HEALTH
 * For information related to sleeping and the half moon icon [click here](https://steamcommunity.com/sharedfiles/filedetails/?id=3468961047).
