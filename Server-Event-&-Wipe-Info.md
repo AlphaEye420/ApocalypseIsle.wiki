@@ -30,7 +30,7 @@
 * **ZombieNun**
 * **Doc's MVS Re-Texture**
 ### CHANGES
-* **REINSTATED: Some SNAFU, Deer Isle, Expansion & Vanilla Guns** *(with TF gone now + new v1.29 vanilla sounds)*
+* **REINSTATED: Some SNAFU, Deer Isle, Expansion & Vanilla Guns & Attachments** *(with TF gone now + new v1.29 vanilla sounds)*
 * **REINSTATED: AI Missions** - *simpler this time and less loot, just a sure place to find geared foes*
 * **REINSTATED: Ability to use 3D server markers** in HUD
 * **REMOVED: City map markers** for less markers in HUD
