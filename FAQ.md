@@ -79,7 +79,7 @@ NO. _(DayZ Expansion Hardline mod is responsible for the reputation system, and 
 However, we use an 18 tier map system to spread the loot from easy to get to hard to get.  Airdrops, quests, keycards, and missions can get you even better loot.
 
 ## What is STAG Industries?
-*(LORE: A now defunct clan, and only their crafted gear remains, except for a few really hard to kill zombies)*  The gear is sought after by a hidden trader, as well as players that like to collect the STAG armor set as it is hard to come by. 
+*(LORE: A defunct clan, only their crafted gear remained until they learned how to time travel. They are back to reclaim their dominance.)*  The gear is sought after by a hidden trader, as well as players that like to collect the STAG armor set as it is hard to come by. 
 
 ## Is there a recipe list?
 Found at the bottom of the left-hand-side list (when first pressing B) - coming soon to wiki
