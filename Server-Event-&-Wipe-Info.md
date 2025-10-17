@@ -24,6 +24,7 @@
 ### ADDED MODS & ITEMS
 * **DayZ 1.29 items**  ◄
 * **Furniture**  ◄
+* **ON_Grenade_Pack**  ◄
 * **MaharlikaPH_Boats**  ◄
 * **MVS_Slotfix**  ◄
 * **ZenFireplaceStick**  ◄
