@@ -27,6 +27,7 @@
 * **ON_Grenade_Pack**  ◄
 * **MaharlikaPH_Boats**  ◄
 * **MVS_Slotfix**  ◄
+* **MVS_Flecktarn Camo**  ◄
 * **ZenFireplaceStick**  ◄
 * **ZombieNun**
 * **Doc's MVS Re-Texture**
