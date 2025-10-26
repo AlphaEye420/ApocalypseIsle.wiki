@@ -17,10 +17,6 @@
 * Zen Notes  ◄
 * Zen Split UI  ◄
 * RF Watercraft  ◄
-* Alien Invasions
-* DayZ-Cat
-* Ambient Animals
-* Shooting Range Targets
 ### ADDED MODS & ITEMS
 * **DayZ 1.29 items**  ◄
 * **Furniture**  ◄
@@ -31,7 +27,6 @@
 * **MVS_RealTree Camo**  ◄
 * **ZenFireplaceStick**  ◄
 * **AdminBarrels**  ◄
-* **ZombieNun**
 ### CHANGES
 * **REINSTATED: Some SNAFU, Deer Isle, Expansion & Vanilla Guns & Attachments** *(with TF gone now + new v1.29 vanilla sounds)*
 * **REINSTATED: AI Missions** - *simpler this time and less loot, just a sure place to find geared foes*
