@@ -1,6 +1,5 @@
 **Server Last Wiped March '25**
-# NEXT WIPE
-**Server Version 7 COMES WITH THE DAYZ 1.29 STABLE RELEASE!** - *Some items have already been instated*  
+# SERVER WIPE has begun!
 ### REMOVED MODS
 * TacticalFlava
 * TF Re-textures
