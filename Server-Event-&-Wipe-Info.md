@@ -1,32 +1,32 @@
 **Server Last Wiped March '25**
 # NEXT WIPE
 **Server Version 7 COMES WITH THE DAYZ 1.29 STABLE RELEASE!** - *Some items have already been instated*  
-*(yet to come)*   ◄ 
 ### REMOVED MODS
-* TacticalFlava  ◄
-* TF Re-textures  ◄
-* MuchStuffPack  ◄
-* MuchStuff Framework  ◄
-* WindstridesClothingPack  ◄
-* BMWs  ◄
-* DeerIsle Road Signs #2  ◄
-* BlackoutScorpions  ◄
-* PrehistoricFishMod  ◄
-* Animal Heads  ◄
-* Waterfall  ◄
-* Zen Notes  ◄
-* Zen Split UI  ◄
-* RF Watercraft  ◄
+* TacticalFlava
+* TF Re-textures
+* MuchStuffPack
+* MuchStuff Framework
+* WindstridesClothingPack
+* BMWs
+* Lads Lighting Overhaul
+* DeerIsle Road Signs #2
+* BlackoutScorpions
+* PrehistoricFishMod
+* Animal Heads
+* Waterfall
+* Zen Notes
+* Zen Split UI
+* RF Watercraft
 ### ADDED MODS & ITEMS
-* **DayZ 1.29 items**  ◄
-* **Furniture**  ◄
-* **ON_Grenade_Pack**  ◄
-* **MaharlikaPH_Boats**  ◄
-* **MVS_Slotfix**  ◄
-* **MVS_Flecktarn Camo**  ◄
-* **MVS_RealTree Camo**  ◄
-* **ZenFireplaceStick**  ◄
-* **AdminBarrels**  ◄
+* **DayZ 1.29 items**
+* **Furniture**
+* **ON_Grenade_Pack**
+* **MaharlikaPH_Boats**
+* **MVS_Slotfix**
+* **MVS_Flecktarn Camo**
+* **MVS_RealTree Camo**
+* **ZenFireplaceStick**
+* **AdminBarrels**
 ### CHANGES
 * **REINSTATED: Some SNAFU, Deer Isle, Expansion & Vanilla Guns & Attachments** *(with TF gone now + new v1.29 vanilla sounds)*
 * **REINSTATED: AI Missions** - *simpler this time and less loot, just a sure place to find geared foes*
