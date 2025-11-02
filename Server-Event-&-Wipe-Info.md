@@ -55,8 +55,7 @@ ______________
   * *Chances for secondary items in map loot range from <1% to 50% depending on the item and/or host*
 * **UPDATED: FRESH SPAWNS** now only get vanilla gear
 * **UPDATED: Server Building Restrictions**
-* **UPDATED: AI Spawn locations**
-* **UPDATED: Animal Spawns & Zombie Spawns & Alien Invasions**
+* **UPDATED: AI Spawn locations & Animal Spawns & Zombie Spawns & Alien Invasions**
 * **FIXED:** Hologram collision issues
 * WIP: InGame Book and Wiki pages  ◄
 * WIP: All Server Marked Bases & Refuges - placing forever fireplace stoves & bins  ◄
