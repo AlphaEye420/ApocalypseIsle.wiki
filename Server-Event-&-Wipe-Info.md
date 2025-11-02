@@ -1,5 +1,9 @@
 **Server Last Wiped March '25**
-# SERVER WIPE has begun!
+# SERVER EVENT HAPPENING
+## The Deer Wolf War - War Breaks on Swans Island
+Log in to game or visit [our discord](http://discord.gg/BdkSUQENhM) to find out more
+______________
+# SERVER RE-CONSTRUCTION has begun!
 ### REMOVED MODS
 * TacticalFlava
 * TF Re-textures
