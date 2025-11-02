@@ -34,7 +34,7 @@ ______________
 * **REINSTATED: AI Missions** - *simpler this time and less loot, just a sure place to find geared foes*
 * **REINSTATED: Ability to use 3D server markers** in HUD
 * **REMOVED: City map markers** for less markers in HUD
-* **REMOVED: Virtual Garage** *(for now - signs removed, JMC added his own)*
+* **REMOVED: Virtual Garage**
 * **LIMITED: Little Bird Skins** to only ARMA2 mod *(no doors anymore)*
 * **LIMITED: Crown Vic Skins** to only Black or Police skins
 * **UPDATED: Traders** categorical arrangements and added radio tracks _(added DayZ's game music as spacial radio)_
