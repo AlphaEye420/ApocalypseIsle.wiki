@@ -42,6 +42,7 @@
 * **UPDATED: AI Loadouts to be more single ammo-centric** so they carry more of the correct ammo for their possible gun
   * Affects WEST, EAST, GUARDS, SHERIFF, STAG, SHAMANS, BIRDS, PEACEKEEPERS faction AI spawns
   * Civilian, Brawlers, Raiders, and Mercenaries still pretty random like before
+* **UPDATED: Raiding** so that walls can be hit, not just doors anymore
 * **UPDATED: Increased Map Loot** to account for AI looting buildings so much more now
 * **UPDATED: Secondary spawned items & Attachments chance for weapons, clothes and containers**
   * **Fixed:** many missing entries - all vanilla clothing & bag loot now have a chance to contain inventory items
@@ -53,6 +54,7 @@
 * **UPDATED: Server Building Restrictions**
 * **UPDATED: AI Spawn locations**
 * **UPDATED: Animal Spawns & Zombie Spawns & Alien Invasions**
+* **FIXED:** Hologram collision issues
 * WIP: InGame Book and Wiki pages  ◄
 * WIP: All Server Marked Bases & Refuges - placing forever fireplace stoves & bins  ◄
 
