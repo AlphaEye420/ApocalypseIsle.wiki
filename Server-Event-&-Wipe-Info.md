@@ -30,7 +30,7 @@ ______________
 * **ZenFireplaceStick**
 * **AdminBarrels**
 ### CHANGES
-* **REINSTATED: Some SNAFU, Deer Isle, Expansion & Vanilla Guns & Attachments** *(with TF gone now + new v1.29 vanilla sounds)*
+* **REINSTATED: Some SNAFU, Deer Isle, Expansion & Vanilla Guns & Attachments** *(TF gone now + new v1.29 vanilla sounds)*
 * **REINSTATED: Ability to use 3D server markers** in HUD
 * **REMOVED: City map markers**
 * **REMOVED: Virtual Garage**
