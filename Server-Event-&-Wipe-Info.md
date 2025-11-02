@@ -33,7 +33,7 @@ ______________
 * **REINSTATED: Some SNAFU, Deer Isle, Expansion & Vanilla Guns & Attachments** *(with TF gone now + new v1.29 vanilla sounds)*
 * **REINSTATED: AI Missions** - *simpler this time and less loot, just a sure place to find geared foes*
 * **REINSTATED: Ability to use 3D server markers** in HUD
-* **REMOVED: City map markers** for less markers in HUD
+* **REMOVED: City map markers**
 * **REMOVED: Virtual Garage**
 * **LIMITED: Little Bird Skins** to only ARMA2 mod *(no doors anymore)*
 * **LIMITED: Crown Vic Skins** to only Black or Police skins
