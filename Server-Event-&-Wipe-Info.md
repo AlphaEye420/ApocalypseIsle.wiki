@@ -53,7 +53,7 @@ ______________
   * **Fixed:** a few weapons - all should now have a chance to spawn with their attachments - *(including trader purchases)*
   * **Updated:** Select MVS, BlackOps & STAG loot now have chance to contain inventory items
   * *Chances for secondary items in map loot range from <1% to 50% depending on the item and/or host*
-* **UPDATED: FRESH SPAWNS now only get vanilla gear & Fresh Spawn Locations**
+* **UPDATED: FRESH SPAWNS now only get vanilla gear**
 * **UPDATED: Server Building Restrictions**
 * **UPDATED: AI Spawn locations**
 * **UPDATED: Animal Spawns & Zombie Spawns & Alien Invasions**
