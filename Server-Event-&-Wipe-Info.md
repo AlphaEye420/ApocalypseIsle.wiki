@@ -1,7 +1,7 @@
 ______________
 # SERVER RE-CONSTRUCTION has begun!
-The server will be doing a short run until the release of DayZ 1.29.  Until then the mod list will be limited.  
-When the final stable release of 1.29 drops the server will have these changes verses the server setup prior to the short run:
+_The server will be doing a short run until the release of DayZ 1.29.  Until then the mod list will be limited.  _
+_When the final stable release of 1.29 drops the server will have these changes verses the server setup prior to the short run:_
 ### REMOVED MODS
 * TacticalFlava
 * TF Re-textures
