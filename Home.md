@@ -1,7 +1,3 @@
-# SERVER EVENT HAPPENING
-## The Deer Wolf War - War Breaks on Swans Island
-Log in to game or visit [our discord](http://discord.gg/BdkSUQENhM) to find out more
-______________
 # SERVER UNDER RE-CONSTRUCTION!!
 [Click here for details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info#next-wipe)
 ______________
