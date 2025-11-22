@@ -1,6 +1,3 @@
-# SERVER UNDER RE-CONSTRUCTION!!
-[Click here for details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-&-Wipe-Info#next-wipe)
-______________
 ![AI graveyard logo](https://github.com/user-attachments/assets/7f9aa93e-dca9-4087-afc2-d6ef05d1ea9d)
 # APOCALYPSE ⚔ ISLE
 * This wiki contains details about specific things a player can do on the server
