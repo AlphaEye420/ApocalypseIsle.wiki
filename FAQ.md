@@ -73,6 +73,9 @@ No quest timer is longer than 120 minutes, and most are 60 minutes or less. **It
 ## How do I end My Quest?
 Some quests end automatically. Some require you to talk to the original NPC that gave you the quest.  You can check the 'O' menu and it will tell you where to go to close out, also for the option to cancel.  F11 will end some quests for you ... lol ... that is the suicide button.
 
+## Why didn't I get credit for a quest kill?
+If you would normally be friendly with a target, then you must agro them first.  You could join the Raiders faction, as there are no friendly AI, then you would always get credit.  For example, Washashores are friendly with East and West, so to join one of the sides, you will need to agro the targets until you earn your East or West faction status.
+
 ## Is there 'Item Rarity'?
 NO. _(DayZ Expansion Hardline mod is responsible for the reputation system, and with it servers can limit the items players use by using what is called item rarity)_  Apocalypse Isle only uses the faction reputation persistence of the Hardline mod, and NOT the item rarity. There are no plans to ever begin using this item rarity function.
 
