@@ -12,7 +12,7 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 * **AIRDROPS** spawn a variety of random loot items - Several locations - Ferocity of AI/NPC defense is random
 * **CRATES and STRONGROOMS** spawn a variety of high level loot items - Several locations - DNA Keycard needed for most, or Deer Isle GPS needed for undersea crates
 * **TERRITORIES**- Flags give you custom fresh spawn locations ~ NOT NEEDED for building
-* **BASE BUILD ANYWHERE** except: (server auto-disallows near server markers) - Some special houses are placed on our server for players to make their home
+* **BASE BUILD ANYWHERE** except: (server auto-disallows near server markers) - Some special houses are placed in picturesque locations on our server for players to make their home
 * **NO RULES against base raiding/camping** - NO PvP conduct rules 
 * **BEWARE! - Many ways to die - Hardcore survival** - Friendly & Hostile AI - Loot is plentiful - Use stealth visiting the dozens of server markers - Travel quietly in cover & pause movement only in hiding - It is truly No Holds Barred!
 ## Server Tourism
