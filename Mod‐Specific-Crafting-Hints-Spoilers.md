@@ -22,15 +22,18 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * [Nitno video part 2](https://www.youtube.com/watch?v=tPHDux1cxno) - Tiers 2 and 3
 
 # @ DayZ MINING SYSTEM MOD
-### Mining Metal Ore Rocks
+### Mining & Refining Metal Ore Rocks
 * Silver, Tin, Iron, and Copper Ore Rocks found around the entire map, spawning in random places each server restart
 * The mountains and swamps are a good place to start looking for nodes, and then of course the industrial mine
 * Use pickaxe to mine - chance to get the corresponding metal ore or vanilla stones
 * There is a very rare chance to get metals when mining for stone the old vanilla way
+* Find a smelter, 4 ore stones smelts to 4 nuggets
+* Next to that is an anvil, 10 nuggets (hold in hand) forges into 1 bar of the metal
 
-### Mining Gemstones
+### Mining & Grinding Gemstones 
 * Gemstones can found and mined in secretive places - _(only find gemstone rocks there, no ore rocks present)_
 * Use pickaxe to mine - chance to get the corresponding gemstones or vanilla stones
+* Find a grindstone to refine your gems
 * Some gems may be needed for a specific quest - _(no need to go to the grinder for quests)_
 * Gems when grinded to a fine cut can be sold to hero-level traders _(requires a minimum reputation and/or a specific faction)_
 
