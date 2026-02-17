@@ -24,7 +24,7 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 # @ DayZ MINING SYSTEM MOD
 ### Mining Metal Ore Rocks
 * Silver, Tin, Iron, and Copper Ore Rocks found around the entire map, spawning in random places each server restart
-* Uranium and Gold Ore Rocks found in KMCU & Crotch Mine
+* The mountains and swamps are a good place to start looking for nodes, and then of course the industrial mine in the southeast
 * Use pickaxe to mine - chance to get the corresponding metal ore or vanilla stones
 * There is a very rare chance to get metals when mining for stone the old vanilla way
 
