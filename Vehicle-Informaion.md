@@ -25,10 +25,5 @@ You can suffer personal injury from wrecks, and ruined vehicles QUICKLY despawn.
 * Make sure you have plenty of air in your tank(s)
 * Watch out for the Great White Sharks and Salt-Water Crocodiles _(amphibious)_!
 
-# HELI FLYING TRICK
-'F' when in first person view in the cockpit of a heli will toggle auto-hover.  This alone is helpful, but turns off when you move the heli controls again.  You can goto escape menu and select options, and find the vehicle settings for expansion.  There set the auto-hover to stay on at all times, where you accel slower, but fly stable at all times.
-![Heli](https://github.com/AlphaEye420/ApocalypseIsle/assets/124981604/f96c496a-794a-4f95-b6c4-e670966ba74b)
-
-
 # NO ADMIN REFUNDS !!!
 You WILL have issues with vehicles, logout before you get killed!  Then, just go loot another, they are plentiful here.
