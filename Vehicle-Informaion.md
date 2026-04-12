@@ -24,6 +24,8 @@ You can suffer personal injury from wrecks, and ruined vehicles QUICKLY despawn.
 * Use the number pad 8 and 2 to change your depth in the water when time to get to the ocean floor
 * Make sure you have plenty of air in your tank(s)
 * Watch out for the Great White Sharks and Salt-Water Crocodiles _(amphibious)_!
-
+### Helicopters
+* Much different in 1.29 than before
+* Brand new system that works best with no autohover - less use of Q and E and more A and D to turn while pulling up
 # NO ADMIN REFUNDS !!!
 You WILL have issues with vehicles, logout before you get killed!  Then, just go loot another, they are plentiful here.
