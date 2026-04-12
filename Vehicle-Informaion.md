@@ -27,5 +27,6 @@ You can suffer personal injury from wrecks, and ruined vehicles QUICKLY despawn.
 ### Helicopters
 * Much different in 1.29 than before
 * Brand new system that works best with no autohover - less use of Q and E and more A and D to turn while pulling up
+* Demo: [Test Flight](https://youtu.be/B76Yr-PSZYM)
 # NO ADMIN REFUNDS !!!
 You WILL have issues with vehicles, logout before you get killed!  Then, just go loot another, they are plentiful here.
