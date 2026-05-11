@@ -12,7 +12,7 @@
 * [Server Markers](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers)
 * [AI Clan & Armband Color Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info)
 * [AI Faction Details](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Faction-Details)
-* [Illness & Treatment](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#disease--health)
+* [Disease & Health](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#disease--health)
 * [Territories & Building Bases](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
 * [Vehicle Information](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion)
 * [Diving & Boating](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Diving-&-Boating)
