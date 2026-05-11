@@ -17,9 +17,8 @@ ________
 
 ________
 
-# SLEEP, DISEASE & HEALTH
-* For information related to sleeping and the half moon icon [click here](https://steamcommunity.com/sharedfiles/filedetails/?id=3468961047).
-* For disease and other health info, see below:
+# DISEASE & HEALTH
+For disease and other health info, see below:
 ![dayz illness](https://github.com/user-attachments/assets/d3aef741-7194-48d4-82c3-4267c535484f)
 
 # FREQUENTLY ASKED QUESTIONS
