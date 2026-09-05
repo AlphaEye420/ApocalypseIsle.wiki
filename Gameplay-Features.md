@@ -33,6 +33,6 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 ## Weather
 * Complete Overhaul to Weather - Custom Server Side Only Mod 
 * More than 50 different conditions possible, chosen at random to last random amount of time (x/2 to x)
-* The weather will last less than x=10 minutes if rain or snow or fog, then, x=8 minutes for a storm
+* The weather will last less than x=10 minutes if rain or snow or fog, then, x=7 minutes for a storm
 * If clear skies is chosen, x=30 minutes is the max time
 * Otherwise, x=20 minute max to other conditions
