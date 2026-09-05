@@ -36,3 +36,4 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 * The weather will last less than x=10 minutes if rain or snow or fog, then, x=7 minutes for a storm
 * If clear skies is chosen, x=30 minutes is the max time
 * Otherwise, x=20 minute max to other conditions
+* Do to randomness, conditions can be picked to repeat
