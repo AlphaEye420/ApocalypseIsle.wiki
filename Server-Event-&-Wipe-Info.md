@@ -8,7 +8,7 @@
 * The details of the individual server events based on the server's lore can be found in other sections of the book
 
 # PAST LIVE LORE EVENTS
-* **Battle for Swan's Island** - A battle royale between Deer and Wolf clans, with added shamans and bandit raiders - used temporary Swan's Island map *(happened when rebuilding main server)*
+* **Battle for Swan's Island** - A battle royale between Deer and Wolf clans, with added shamans and bandit raiders - used temporary Swan's Island map *(happened when rebuilding main server)* - January 2026
 * [Ghosts of the Jaded Part 2](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#ghosts-of-the-jaded--part-2) - December 2024 *- Lore Finale*
 * [Ghosts of the Jaded Part 1](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#ghosts-of-the-jaded--part-1) - September 2024
 * [Rise of the Snake Clan Part 2](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#appendix-rise-of-the-snake-clan) - March-April 2024
