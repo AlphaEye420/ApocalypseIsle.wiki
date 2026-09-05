@@ -32,4 +32,5 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 * **ALIENS** are hard to find - but there is no telling what you might run into at a space-craft landing or crash - many of the aliens have traveled forward or backward in time to get here ~ [Aliens' Lore](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#history-lore-aliens--time-travelers)
 ## Weather
 * Complete Overhaul to Weather - Custom Server Side Only Mod 
-* The weather will chime to you what to expect in lower left text
+* The weather will last less than 10min if rain, snow or storm
+* Otherwise, 20 minute max to other conditions
