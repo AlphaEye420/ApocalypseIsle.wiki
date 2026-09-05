@@ -8,6 +8,7 @@
 * The details of the individual server events based on the server's lore can be found in other sections of the book
 
 # PAST LIVE LORE EVENTS
+* **Temple Madness** - Daria casts new spells conjuring many new horrors at the Southwest Temple - soft event - May-July 2026
 * **Battle for Swan's Island** - A battle royale between Deer and Wolf clans, with added shamans and bandit raiders - used temporary Swan's Island map *(happened when rebuilding main server)* - January 2026
 * **Rise of the Snake Clan** - Replay - September-October 2025
 * [Ghosts of the Jaded Part 2](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Apocalypse-Isle-Lore!#ghosts-of-the-jaded--part-2) - December 2024 *- Lore Finale*
