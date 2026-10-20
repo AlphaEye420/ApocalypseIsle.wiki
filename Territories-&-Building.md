@@ -1,43 +1,167 @@
-## Place a Flagpole Kit
-Start a territory with a flagpole kit - This will provide you and your invited territory members a custom respawn location - To build a flag pole you need 10 wooden logs, 32 stones, 60 nails, metal wire, rope and a flag - once set up correctly, it prompts F key for starting a territory
-* **To avoid making a spawn point that gets you stuck:**
-  * Leave a few meters **360 degrees** around the base of the flag open
-  * Don't intercept the pole with objects or building walls, floors
-  * The pole can go trough ceilings so long as the ceiling height is well more than the height of a player
-### Placement Rules
-Max 2 Territories - Max Membership 5 Members - Only you can build within 100m radius from flag - 2 separate locations allowed - Server AUTO-REJECTS places you can't build - If you accept an invite to another player's territory, it counts as 1 of your 2 max territories
-### Base Building
-Build a base to protect your flag from being taken down by rivals - **Territories are not required to create bases** - Sticks and rope to build DayZ expansion bases - Use BaseBuildingPlus Workbench and Blueprint to build more complex structures
-### No guarantee things will stay
-Cover vehicles with camonets (use only the dark camo net that says 'camonet') or use the virtual garage to keep them from despawning, however, there is no guarantee things will not despawn; Sh%# happens ON ANY DAYZ SERVER
-### Cement Mixers and Forge
-Base Building Plus Cement Mixers are not marked on the map for camping reasons.  The exact locations are never shared, however, here are the FIVE (5) areas to look:  Westbrook, Swanville, Stonington Industrial, Threepwood, Deep Water Industrial.  You will also find a forge there to use with your mined goods.
-### CODELOCKS
-You can switch between the two types by combining one with a screwdriver! ~ Dark colored icon with light colored GUI is EXPANSION code locks for doors you create with sticks and rope.  Light colored icon with RED colored GUI is Codelock mod for BBP doors and tents.  [Click Here for details on using codelocks](https://youtu.be/rdjFNHbVztg)
+Currently no territories are being used, and you can build anywhere the server doesn't auto reject (reason given).
 
-# HOW TO MAKE A TERRITORY
+We use Rag's Base Building and Items, and here is the provided instructions that comes with the mod:
+# Building Instructions
 
-Collect: 
-* 2 ropes / 3 sticks / 1 metal wire / 60 nails
-* shovel / hammer / ax or hatchet / sledgehammer _(an additional pickaxe helps)_
-* 10 Logs _(get logs by cutting down trees with ax or hatchet)_
-* 32 Stones _(get large stones using pickaxe or sledgehammer on ground rock)_
+__**Normal Crafting**__
 
-1.  Craft and Place kit _(craft kit with 3 sticks and a rope)_
-2.  Build: 1 log w/ Sledgehammer 
-3.  Build: 6 logs + 32 stones w/ Shovel 
-4.  Build: 3 logs + wire + rope + 60 nails w/ Hammer
-5.  SCROLL PROMPT TO "CREATE TERRITORY"!!! Then hold 'F'
-6.  Pick your FREE flag then select 'Create Territory'
-7.  Name Territory and confirm when ready
-8.  Hold 'F' to "Raise Flag" until it stops 
+**Small Metal Sheets(needed for Workbench)**
 
-Done 
-NOTE that on our Apocalypse Isle Server:
-* Nobody else can build within 100m of your flag
-* Invite friends to spawn there using B book when they ARE IN YOUR TERRITORY with you
-* A territory is not needed for building, though it can greatly reduce item despawning
-* Check to see if you need to raise your flag periodically
-* Very lenient 45d grace period to re-raise flag - if missed all territory items despawn faster
-________
-<img width="960" height="540" alt="BBPdownload" src="https://github.com/user-attachments/assets/9698fa12-f897-41a4-85cf-d697efec5a18" />
+```
+Hacksaw + Metal Plate = 60 Small Metal Sheets / Be aware that you will need Sharpening stones as it will ruin the Hacksaw really fast!
+```
+
+**Small Plastic Sheets(needed for Workbench)**
+
+```
+Pliers + Water Bottle = 10 Small Plastic Sheets
+```
+
+
+
+
+__**Workbench Crafting**__
+
+*Everything gets crafted with a Hammer! You will always see the desired result as a preview before you craft it!*
+
+**Crates**
+
+*There are 3 different "Categories" of crates. Small, Medium and Large which need different amounts of the following:*
+
+```
+Requirements to craft:
+
+- Wooden Planks ( Small:4 // Medium: 8 // Large: 16 )
+- Small Metal Sheets ( Small:20 // Medium: 40 // Large: 80 )
+- Nails ( Small:20 // Medium: 40 // Large: 80 )
+```
+
+**Metal Ammo Boxes**
+
+*There are 3 different Colours to craft. Red - Green - Black*
+
+```
+Requirements to craft:
+
+- Small Metal Sheets - 60
+```
+
+**Plants**
+
+*There are 6 different Plants to craft.*
+
+```
+Requirements to craft:
+
+- Crop/Plant Material (needs to be full quantity!)
+- Plantnarok Seedspack
+```
+
+**Fishing Tackle Box**
+
+```
+Requirements to craft:
+
+- Small Plastic Sheets - 50
+```
+
+**Beachball & Volleyball**
+
+```
+Requirements to craft:
+
+- Small Plastic Sheets - 50
+```
+
+**Waterbarrel**
+
+```
+Requirements to craft:
+
+- Wooden Planks - 16
+- Small Metal Sheets - 80
+- Nails - 80
+```
+
+**Flamingo**
+
+```
+Requirements to craft:
+
+- Small Plastic Sheets - 50
+```
+
+**Wall Painting**
+
+```
+Requirements to craft:
+
+- Nails - 20
+- Wooden Planks - 4
+```
+
+**To paint, use the Red Paintcan. To clean, use the White Paintcan.**
+
+**Grindstone**
+
+```
+Requirements to craft:
+
+- 32 Stones (The big ones)
+```
+
+**Trashcan**
+
+```
+Requirements to craft:
+
+- Nails - 20
+- Wooden Planks - 4
+```
+
+**Watering Can**
+
+```
+Requirements to craft:
+
+- Small Metal Sheets - 60
+```
+
+**Ammo Cleaner**
+
+```
+Requirements to craft:
+
+- Small Metal Sheets - 40
+- Small Plastic Sheets - 40
+```
+
+**Firewood Holder**
+
+```
+Requirements to craft:
+
+- Small Metal Sheets - 100
+```
+
+**Barrel Furnace**
+
+```
+Requirements to craft:
+
+- Small Metal Sheets - 100
+- Nails - 40
+- Planks - 20
+```
+
+**Carpets**
+
+```
+Requirements to craft:
+
+- Tarp - 4
+```
+
+<img width="1326" height="1363" alt="paint" src="https://github.com/user-attachments/assets/e2a3f1c4-0037-4480-a8a7-683a080c1815" />
+
+<img width="2080" height="1351" alt="workbench" src="https://github.com/user-attachments/assets/2d3c5b00-d4a2-4ae2-bca1-82c26dd9f9fe" />
