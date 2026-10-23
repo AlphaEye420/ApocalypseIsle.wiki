@@ -3,9 +3,8 @@
 * When a flag is hoisted on a fully built flag pole, it prevents items within a 60-meter radius from despawning. This refreshes the lifetime of these items, allowing them to remain in the game longer
 * Build anywhere the server doesn't auto reject (reason given)
 
-We use Rag's Base Building and Items, and here is the provided instructions that comes with the mod:
 # Building Instructions
-
+We use Rag's Base Building and Items, and here is the provided instructions that comes with the mod:
 __**Normal Crafting**__
 
 **Small Metal Sheets(needed for Workbench)**
