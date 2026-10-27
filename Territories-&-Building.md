@@ -4,6 +4,11 @@
 * Only the owner of the flag can manipulate items within the radius, except for placing traps and raiding doors
 * Build anywhere the server doesn't auto reject (reason given)
 
+# Problems with page-up/page-down or key bindings when building
+* Go to options/controls/keybindings and reset all to default
+* You should be good to make new bindings, it is the 1.30 update that caused some issues for some players
+* The only fix is to redo your bindings.
+
 # Building Instructions
 We use Rag's Base Building and Items, and here is the provided instructions that comes with the mod:
 __**Normal Crafting**__
