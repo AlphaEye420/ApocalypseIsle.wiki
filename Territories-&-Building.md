@@ -7,7 +7,7 @@
 # Problems with key bindings
 * Go to options/controls/keybindings and reset all to default
 * You should be good to make new bindings, it is the 1.30 update that caused some issues for some players
-* The only fix is to redo your bindings.
+* The only fix is to redo your bindings
 
 # Building Instructions
 We use Rag's Base Building and Items, and here is the provided instructions that comes with the mod:
