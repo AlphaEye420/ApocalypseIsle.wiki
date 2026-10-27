@@ -4,7 +4,7 @@
 * Only the owner of the flag can manipulate items within the radius, except for placing traps and raiding doors
 * Build anywhere the server doesn't auto reject (reason given)
 
-# Problems with key bindings when building
+# Problems with key bindings
 * Go to options/controls/keybindings and reset all to default
 * You should be good to make new bindings, it is the 1.30 update that caused some issues for some players
 * The only fix is to redo your bindings.
