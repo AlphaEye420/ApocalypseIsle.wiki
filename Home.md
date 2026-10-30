@@ -8,7 +8,7 @@
  
 **What makes the server a "Solo Experience"?**
 * The Faction Lore and quests give a solo player things to do while aiming at goals
-* Though players my play together, Group Chat and Group Base Amenities do not exist
+* Though ___players my play together___, Group Chat and Group Base Amenities do not exist
 * Global Chat, Killfeeds or anything to reveal your id does not exist - you can remain anonymous here
 * You can recruit friendly AI to aid your travels, and you may need to at first until you get used to the server
 ## WIKI TOPICS
