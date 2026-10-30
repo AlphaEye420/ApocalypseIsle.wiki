@@ -1,10 +1,16 @@
 ![AI graveyard logo](https://github.com/user-attachments/assets/7f9aa93e-dca9-4087-afc2-d6ef05d1ea9d)
 # APOCALYPSE ⚔ ISLE
-* This wiki contains details about specific things a player can do on the server
+**This wiki contains details about specific things a player can do on the server**
 * **Navigate using the right-hand panel or topic list below** or the [index below](https://github.com/AlphaEye420/ApocalypseIsle/wiki#index-of-server-related-terms)
 * You can find some of this information [on our discord](http://discord.gg/BdkSUQENhM) as well as using 'B' key in game to access the book.
 * APOCALYPSE ⚔ ISLE - DAYZ -  EXPANSION - DEER ISLE - [IP: 192.169.86.149:2302](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303) - [DZSA: Server Status & Mods](https://dayzsalauncher.com/#/servercheck/192.169.86.149:2303)
 * [**DEER ISLE WEB-MAP**](https://dayz.ginfo.gg/deerIsle) - [Apocalypse Isle Discord](discord.gg/BdkSUQENhM)
+ 
+**What makes the server a "Solo Experience"?**
+* The Faction Lore and quests give a solo player things to do while aiming at goals
+* Though players my play together, Group Chat and Group Base Amenities do not exist
+* Global Chat, Killfeeds or anything to reveal your id does not exist - you can remain anonymous here
+* You can recruit friendly AI to aid your travels, and you may need to at first until you get used to the server
 ## WIKI TOPICS
 * [Server RULES](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
 * [Gameplay Features](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features)
