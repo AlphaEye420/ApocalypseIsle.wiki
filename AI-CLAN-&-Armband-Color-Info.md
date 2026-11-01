@@ -49,7 +49,8 @@ HOSTILE - Dark Loadouts - Stealth Specialization - Animal-Zombie-Friendly - Guar
 
 ### UEC - Raven Clan
 HOSTILE - Camo Loadouts - Mosin Specialization - Animal-Zombie-Friendly - Rare and secretive
-<img width="1920" height="1080" alt="Screenshot 2026-11-01 015244" src="https://github.com/user-attachments/assets/7fbac8e3-b6b4-4e53-b1ab-afec66a4f473" />
+
+<img width="1080" height="1080" alt="Screenshot 2026-11-01 015244" src="https://github.com/user-attachments/assets/13453ea7-58cf-4d38-b4bd-ee6a904a10fa" />
 
 ### RSTA TARGET - Castle Clan
 HOSTILE - Diverse Loadouts - Explosives Specialization - Guards ALL of Archipelago Castle Island - Rarely elsewhere
