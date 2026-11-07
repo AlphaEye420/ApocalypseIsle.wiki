@@ -7,7 +7,7 @@ Click the Link above to learn more about how vehicle repair and manipulation wor
 Camonetting your vehicle can greatly increase the security of your vehicle and the items inside, mainly against server despawning, but also it can help hide your vehicles.
 ### MAINTENANCE & DAMAGE
 You can suffer personal injury from wrecks, and ruined vehicles QUICKLY despawn.  You need to keep a working battery, sparkplug, gasoline and radiator, and water will get rid of radiator smoke.  Fill the radiator with bottle or can of water, find the prompt with the hood open.
-# BOATING & DIVING
+### BOATING & DIVING
 * Boats are found at docks and in coves of water, all over the map, you can also buy them.
 * You can loot or buy supplies for snorkeling and diving like an air tank
 * If you use a full suit you can just walk on the sea floor
