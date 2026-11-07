@@ -2,6 +2,7 @@
 Cars, trucks, motorcycles, atvs, and more are available to loot throughout the map as well as buy at traders. Look around places where you see broken down cars, and also you can find vehicles on farms and houses at the ends of dead end roads.
 ### [VEHICLE MASTER](https://steamcommunity.com/sharedfiles/filedetails/?id=3825405170)
 Click the Link above to learn more about how vehicle repair and manipulation works.
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/be1561ac-2508-4a7a-b781-07f26967f73b" />
 ### CAMONETS PROTECT
 Camonetting your vehicle can greatly increase the security of your vehicle and the items inside, mainly against server despawning, but also it can help hide your vehicles.
 ### MAINTENANCE & DAMAGE
