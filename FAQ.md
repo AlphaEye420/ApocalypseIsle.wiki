@@ -30,13 +30,11 @@ For disease and other health info, see below:
 This server has no safe markets, therefor it'd be wise to treat all of the dozens of traders as if they were black markets!  Traders exist in all of the town market icon buildings on your map.  There are also hidden traders on the map that have more black market like gear.
 
 ## How do I see the in-game time?
-Buy or loot the alarm clock, or the desk clock.  The time on these is correct for in-game. You can also see time in the pop-up when entering a city's limit.
+Buy or loot a clock, some require a 9v battery.  The time on these is correct for in-game. You can also see time in the pop-up when entering a city's limit, as well as the DayZ launcher or web apps that find the server.
 
-## Why 2 codelock types?
+## What Codelock to Use?
 
-A DayZ Expansion update made it to where some code locks won't work on some items, **but we made it to where you can switch between the two types by combining one with a screwdriver!**
-
-[Click Here for a detailed video on using codelocks](https://youtu.be/rdjFNHbVztg)
+Currently we use the vanilla DIGITAL CODE LOCK
 
 ## Are all AI threatening?
 No! [Click Here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/AI-Clan-&-Armband-Color-Info) to learn more details but in general:
@@ -84,7 +82,4 @@ However, we use an 18 tier map system to spread the loot from easy to get to har
 *(LORE: A defunct clan, only their crafted gear remained until they learned how to time travel. They are back to reclaim their dominance.)*  The gear is sought after by a hidden trader, as well as players that like to collect the STAG armor set as it is hard to come by. 
 
 ## Is there a recipe list?
-Found at the bottom of the left-hand-side list (when first pressing B) - coming soon to wiki
-
-## How do I fly a helicopter?
-[Click here](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion#heli-flying-trick) for details on the best practice for Expansion heli's.
+Found at the bottom of the left-hand-side list (when first pressing B)
