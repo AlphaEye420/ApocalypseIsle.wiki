@@ -71,5 +71,9 @@ These are listed in the order of the difficulty playing within the faction or en
 * **TENDANCY:** Lethal and brutal roamers of the map
 * **FOES:** Everyone and Everything, including other Raiders
 * **JOIN:** @ Starks Castle
+### CONVOY DRIVER
+* **TENDANCY:** Driving Civilian & Industrial Vehicles in AI Convoys
+* **FOES:** Everyone and Everything, EXCEPT other Convoy Drivers, Guards and Sheriff Factions
+* **JOIN:** NOT ALLOWED
 ### YEET BRIGADE
 * **TENDANCY:** ?🤔? - Saved for Bosses of Server Events - can yeet opponents in melee
