@@ -16,62 +16,13 @@ This quest line is a tutorial on building a workbench; by taking hit contracts t
 * Then add wooden planks, metal plates, metal wire, laptop, card-reader, and bolts and build the workbench with a hammer
 * **Using Workbench**: To use the bench, open the left hand drawers.  Then, add the battery, solder, flux, and chip.  When you have everything installed, put the inactive card in your hand and look at the card reader for a prompt to activate (adds one use). YouTube has great video how-to's for 'DNA Keycards'
 
-# @ DayZ MINING SYSTEM MOD
-### Mining & Refining Metal Ore Rocks
-* Silver, Tin, Iron, and Copper Ore Rocks found around the entire map, spawning in random places each server restart
-* The mountains and swamps are a good place to start looking for nodes, and then of course the industrial mine
-* Use pickaxe to mine - chance to get the corresponding metal ore or vanilla stones
-* There is a very rare chance to get metals when mining for stone the old vanilla way
-* Find a smelter, 4 ore stones smelts to 4 nuggets
-* Next to that is an anvil, 10 nuggets (hold in hand) forges into 1 bar of the metal
-
-### Mining & Grinding Gemstones 
-* Gemstones can found and mined in secretive places - _(only find gemstone rocks there, no ore rocks present)_
-* Use pickaxe to mine - chance to get the corresponding gemstones or vanilla stones
-* Find a grindstone to refine your gems (hold in hand)
-* Some gems may be needed for a specific quest - _(no need to go to the grinder for quests)_
-* Gems when grinded to a fine cut can be sold to hero-level traders _(requires a minimum reputation and/or a specific faction)_
-
-### Mining Objects
-* Certain train boxcars & little wrecked boats can now be 'mined' to find random items, including gold & silver
-* Use pickaxe to 'mine for hidden compartments'
 ____________
 # General Crafting Info
-
-### Forge Info
-* _**DO NOT NEED THE FORGE FOR GOLD & SILVER**  -  Use a Propane Torch_
-* **NOTE: To make bars at the forge, for efficiency, only arrive with 12 or more stones of the same ore**
-* 12 stones = 1 bar with 2 nuggets leftover
-* [**Click here**](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building#cement-mixers-and-forge) to learn more about forge locations.
-### Forge Grinding Stone
-* Hold your gemstones in hand and go to the grinding stone to 'cut' your gems into sellable product
-* Mining & Gem Traders are found in various places around the map ~ sell gems for good coin
-### Crafting Nuggets
-* Gold and Silver fall off of ore rock as nuggets when mining with a pickaxe
-* All other metals fall off the ore rock as ore-stones, which then need to be taken to a Forge Furnace and made into nuggets
-* **The Forge Furnace requires 4 stones to activate**, and then returns 4 nuggets in a few seconds
 ### Crafting Bars
 * Gold and Silver
   * Combine 10 silver nuggets with any propane torch to make 1 silver ingot - _(100 nuggets = 10 ingots)_
   * Combine 100 gold nuggets with any propane torch to make 1 gold ingot
   * See [Currency Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Currency-%E2%80%90-Gold-&-Silver)
-* Others: Combine 10 metal nuggets at a **Forge Anvil** to make 1 ingot bar
-## Craft Items with Metal Bars
-* Combine iron ingot bars with any propane torch to make nails
-* Combine copper ingot bars with any propane torch to make metal wire
-* Combine tin ingot bars with any propane torch to make a metal sheets
-* Combine uranium ingot bars with a M67Grenades to make hyper explosive grenades that uncon's a large area
-* Combine uranium ingot bars with any vanilla smoke grenades to make toxic chemical grenades
-* Combine uranium ingot bars with any 40mm smoke projectile grenades to make toxic chemical projectile grenades
-* Combine uranium ingot bars with any M203 smoke projectile grenades to make HE projectile grenades
-## Non-Vanilla Craft-able Items
-* Screwdriver + Expansion Code Lock  =  Regular Code Lock
-* Screwdriver + Regular Code Lock  =  Expansion Code Lock
-* Any Gas Canister + Pipe  =  Blow Torch
-* 70 Nails + Paper  =  Nailbox
-* 4 Nettings + Plant Material  =  Camonet
-* 6 Rags + Sewing Kit  =  Bandage Dressing
-* Metal Plate + Metal Wire or Rope  =  Barrel
 
 **FIND MOST CRAFTING HELP IN GAME BY PRESSING 'B' (THE BOOK)**
 ![Screenshot 2024-07-17 222615](https://github.com/user-attachments/assets/5a3174c5-14d8-47a5-8bde-a1799eed751d)
