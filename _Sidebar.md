@@ -14,6 +14,6 @@
 * [DNA & CRAFTING](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Mod%E2%80%90Specific-Crafting-Hints-Spoilers)
 * [SERVER EVENTS](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Event-Info)
 * [MAP MARKERS](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-Markers)
-* [RULES](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
 * [FREQUENTLY ASKED QUESTIONS](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
+* [RULES](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
 * [HOME](https://github.com/AlphaEye420/ApocalypseIsle/wiki)
