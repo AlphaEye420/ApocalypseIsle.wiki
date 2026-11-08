@@ -3,15 +3,15 @@ Assuming the body of a Deer Isle resident, you join the natives on a quest to ri
 ## Apocalypse Isle Features
 * Traditional DayZ events like crash-sites and toxic zones
 * **NUMEROUS AI TYPES** -- Check the ARMBAND section (right menu -->) to learn the clans' color coordination
-* Helis, Cars, Boats, ATV's, Bikes, Loot, Zombies, Mutants & MANY Animal types spawn map-wide 
+* Cars, Boats, ATV's, Bikes, Loot, Zombies, Mutants & MANY Animal types spawn map-wide 
 * **TRADERS:** 50+ NPC's located at every single town market on the map (both the small and large stores); The traders carry a small stock of all types of items.  Apocalypse Isle Server has it's own method of restocking the inventories of each trader individually. Remember, traders are friendly, but their neighbors might try to kill you!  NO SAFE ZONES!
 * **QUESTS:** Found at non-trader server markers - PINK ARMBAND NPC's will give you quests to help build your gear collection & get you involved in the Deer Isle Lore.  Also you can change your faction which greatly changes the difficulty of the game.
 * **AI RECRUITS**: make your group by pressing 'F' to recruit or dismiss, and hold 'T' to give commands
 * **AI MISSIONS:** kill all of the mission targets, get their loot + a nearby reward appears when complete
 * **AIR-RAIDS** happen by bombers and MIG jets, run from the sirens! ~ Also, there are smoke grenades that can call in Artillery Strikes!
-* **AIRDROPS** spawn a variety of random loot items - Several locations - Ferocity of AI/NPC defense is random
+* **AI CONVOYS** spawn a variety of random loot items - Several locations - Ferocity of AI/NPC defense is random
 * **CRATES and STRONGROOMS** spawn a variety of high level loot items - Several locations - DNA Keycard needed for most, or Deer Isle GPS needed for undersea crates
-* **TERRITORIES**- Flags give you custom fresh spawn locations ~ NOT NEEDED for building
+* **TERRITORIES**- Flags give your items within 80 meters 45 days lifetime ~ NOT NEEDED for building
 * **BASE BUILD ANYWHERE** except: (server auto-disallows near server markers) - Some special houses are placed in picturesque locations on our server for players to make their home
 * **NO RULES against base raiding/camping** - NO PvP conduct rules 
 * **BEWARE! - Many ways to die - Hardcore survival** - Friendly & Hostile AI - Loot is plentiful - Use stealth visiting the dozens of server markers - Travel quietly in cover & pause movement only in hiding - It is truly No Holds Barred!
