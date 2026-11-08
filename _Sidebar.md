@@ -1,5 +1,4 @@
 # WELCOME SURVIVORS
-## SERVER WILL BE WIPED WHEN DEER ISLE v6 STABLE RELEASES
 ### Developments & Updated Wiki Pages
 * [BASE BUILDING](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
 * [VEHICLES & USAGE](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion)
@@ -17,3 +16,4 @@
 * [RULES](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Server-RULES)
 * [FREQUENTLY ASKED QUESTIONS](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ)
 * [HOME](https://github.com/AlphaEye420/ApocalypseIsle/wiki)
+## SERVER WILL BE WIPED WHEN DEER ISLE v6 STABLE RELEASES
