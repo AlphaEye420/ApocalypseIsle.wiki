@@ -22,6 +22,6 @@ ____________
 * Gold and Silver
   * Combine 10 silver nuggets with any propane torch to make 1 silver ingot - _(100 nuggets = 10 ingots)_
   * Combine 100 gold nuggets with any propane torch to make 1 gold ingot
-  * See [Currency Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Currency-%E2%80%90-Gold-&-Silver)
+  * See [Currency Info](https://github.com/AlphaEye420/ApocalypseIsle/wiki/FAQ#currency-info)
 
 **FIND MOST CRAFTING HELP IN GAME BY PRESSING 'B' (THE BOOK)**
