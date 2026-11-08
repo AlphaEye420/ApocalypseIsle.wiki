@@ -1,3 +1,2 @@
 # IMPORTANT !!
 ## SERVER WILL BE WIPED WHEN DEER ISLE v6 STABLE RELEASES
-### The lore temporarily suspended
