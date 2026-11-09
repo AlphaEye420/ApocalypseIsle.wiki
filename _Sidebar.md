@@ -1,6 +1,6 @@
 # WELCOME SURVIVORS
 ### Developments & Updated Wiki Pages
-* [BASE BUILDING](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
+* [BASE BUILDING & Territories](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Territories-&-Building)
 * [VEHICLES & USAGE](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Vehicle-Informaion)
 * [GAMEPLAY FEATURES](https://github.com/AlphaEye420/ApocalypseIsle/wiki/Gameplay-Features)
 ## SERVER WILL BE WIPED WHEN DEER ISLE v6 STABLE RELEASES
